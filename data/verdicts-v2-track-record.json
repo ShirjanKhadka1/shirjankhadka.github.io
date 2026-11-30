@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-27T15:55:54+05:45",
+ "updated_at": "2026-11-30T15:55:48+05:45",
  "engine": "verdict-v2",
  "engine_weights_version": "research-baseline",
  "pump_weights": {
@@ -24,27 +24,27 @@
   "note": "Forward prices come from the site's own OHLC mirror. History is thin while the ledger accumulates; treat early rates as provisional."
  },
  "overall": {
-  "warnings_issued": 626,
-  "resolved": 114,
-  "open": 486,
+  "warnings_issued": 642,
+  "resolved": 126,
+  "open": 490,
   "provisional_hits": 26,
-  "hits": 8,
-  "false_positives": 40,
-  "precision_pct": 7.0,
-  "false_positive_rate_pct": 35.1
+  "hits": 10,
+  "false_positives": 42,
+  "precision_pct": 7.9,
+  "false_positive_rate_pct": 33.3
  },
  "by_verdict": {
   "DISTRIBUTION_WARNING": {
-   "warnings": 468,
-   "resolved": 80,
-   "hits": 5,
-   "hit_rate_pct": 6.2
+   "warnings": 477,
+   "resolved": 90,
+   "hits": 6,
+   "hit_rate_pct": 6.7
   },
   "ELEVATED_RISK": {
-   "warnings": 143,
-   "resolved": 34,
-   "hits": 3,
-   "hit_rate_pct": 8.8
+   "warnings": 150,
+   "resolved": 36,
+   "hits": 4,
+   "hit_rate_pct": 11.1
   },
   "EXHAUSTION_RISK": {
    "warnings": 15,
@@ -79,40 +79,71 @@
    "hit_rate_pct": null
   },
   "BOUNCE_SETUP": {
-   "warnings": 47,
+   "warnings": 49,
    "resolved": 10,
    "hits": 1,
    "hit_rate_pct": 10.0
   },
   "WINNER_FADE": {
-   "warnings": 584,
-   "resolved": 114,
-   "hits": 8,
-   "hit_rate_pct": 7.0
+   "warnings": 600,
+   "resolved": 126,
+   "hits": 10,
+   "hit_rate_pct": 7.9
   },
   "CLIMAX": {
-   "warnings": 353,
-   "resolved": 67,
+   "warnings": 361,
+   "resolved": 75,
    "hits": 4,
-   "hit_rate_pct": 6.0
+   "hit_rate_pct": 5.3
   }
  },
  "recent_warnings": [
   {
-   "symbol": "MMKJL",
-   "session_date": "2026-11-27",
+   "symbol": "MAKAR",
+   "session_date": "2026-11-30",
+   "verdict": "ELEVATED_RISK",
+   "flags": [
+    "WINNER_FADE"
+   ],
+   "status": "open",
+   "max_drawdown_20": null
+  },
+  {
+   "symbol": "MHL",
+   "session_date": "2026-11-30",
    "verdict": "DISTRIBUTION_WARNING",
    "flags": [
     "CLIMAX",
-    "WINNER_FADE",
-    "BOUNCE_SETUP"
+    "WINNER_FADE"
+   ],
+   "status": "open",
+   "max_drawdown_20": null
+  },
+  {
+   "symbol": "MHNL",
+   "session_date": "2026-11-30",
+   "verdict": "DISTRIBUTION_WARNING",
+   "flags": [
+    "CLIMAX",
+    "WINNER_FADE"
+   ],
+   "status": "open",
+   "max_drawdown_20": null
+  },
+  {
+   "symbol": "MMKJL",
+   "session_date": "2026-11-30",
+   "verdict": "DISTRIBUTION_WARNING",
+   "flags": [
+    "CLIMAX",
+    "WINNER_FADE"
    ],
    "status": "open",
    "max_drawdown_20": null
   },
   {
    "symbol": "PHCL",
-   "session_date": "2026-11-27",
+   "session_date": "2026-11-30",
    "verdict": "ELEVATED_RISK",
    "flags": [
     "WINNER_FADE"
@@ -122,7 +153,7 @@
   },
   {
    "symbol": "PPCL",
-   "session_date": "2026-11-27",
+   "session_date": "2026-11-30",
    "verdict": "ELEVATED_RISK",
    "flags": [
     "WINNER_FADE"
@@ -132,7 +163,7 @@
   },
   {
    "symbol": "SAHAS",
-   "session_date": "2026-11-27",
+   "session_date": "2026-11-30",
    "verdict": "ELEVATED_RISK",
    "flags": [
     "WINNER_FADE"
@@ -142,7 +173,7 @@
   },
   {
    "symbol": "SGHC",
-   "session_date": "2026-11-27",
+   "session_date": "2026-11-30",
    "verdict": "DISTRIBUTION_WARNING",
    "flags": [
     "CLIMAX",
@@ -153,7 +184,7 @@
   },
   {
    "symbol": "SHL",
-   "session_date": "2026-11-27",
+   "session_date": "2026-11-30",
    "verdict": "DISTRIBUTION_WARNING",
    "flags": [
     "CLIMAX",
@@ -164,19 +195,8 @@
   },
   {
    "symbol": "SHPC",
-   "session_date": "2026-11-27",
-   "verdict": "DISTRIBUTION_WARNING",
-   "flags": [
-    "CLIMAX",
-    "WINNER_FADE"
-   ],
-   "status": "open",
-   "max_drawdown_20": null
-  },
-  {
-   "symbol": "SMFBS",
-   "session_date": "2026-11-27",
-   "verdict": "DISTRIBUTION_WARNING",
+   "session_date": "2026-11-30",
+   "verdict": "ELEVATED_RISK",
    "flags": [
     "WINNER_FADE"
    ],
@@ -185,7 +205,7 @@
   },
   {
    "symbol": "SMH",
-   "session_date": "2026-11-27",
+   "session_date": "2026-11-30",
    "verdict": "ELEVATED_RISK",
    "flags": [
     "WINNER_FADE"
@@ -195,30 +215,9 @@
   },
   {
    "symbol": "SPC",
-   "session_date": "2026-11-27",
+   "session_date": "2026-11-30",
    "verdict": "ELEVATED_RISK",
    "flags": [
-    "WINNER_FADE"
-   ],
-   "status": "open",
-   "max_drawdown_20": null
-  },
-  {
-   "symbol": "TAMOR",
-   "session_date": "2026-11-27",
-   "verdict": "ELEVATED_RISK",
-   "flags": [
-    "WINNER_FADE"
-   ],
-   "status": "open",
-   "max_drawdown_20": null
-  },
-  {
-   "symbol": "USHEC",
-   "session_date": "2026-11-27",
-   "verdict": "DISTRIBUTION_WARNING",
-   "flags": [
-    "CLIMAX",
     "WINNER_FADE"
    ],
    "status": "open",
