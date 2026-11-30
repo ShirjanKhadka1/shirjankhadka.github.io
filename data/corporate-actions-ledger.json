@@ -1,16 +1,37 @@
 {
   "meta": {
-    "built_at_npt": "2026-11-26",
+    "built_at_npt": "2026-11-30",
     "builder": "tools/build-actions-ledger.py",
     "sources": {
-      "corporate_actions_updated": "2026-11-26T13:12:48.678Z",
-      "div_live_asof": "2026-11-25T01:28:52.339Z"
+      "corporate_actions_updated": "2026-11-30T13:12:48.290Z",
+      "div_live_asof": "2026-11-27T14:19:03.502Z"
     },
-    "items_total": 37,
-    "sessions_total": 21,
+    "items_total": 40,
+    "sessions_total": 22,
     "provenance": "sessions group by ANNOUNCED date; recording_runs group by VERIFIED date reconstructed from verifiedAt; no separate run log exists, so earlier runs are not inventable"
   },
   "sessions": [
+    {
+      "date": "2026-11-30",
+      "count": 3,
+      "items": [
+        {
+          "symbol": "KMCDB",
+          "kind": "dividend",
+          "headline": "Dividend Declaration [KMCDB]"
+        },
+        {
+          "symbol": "DDBL",
+          "kind": "dividend",
+          "headline": "Dividend Declaration [DDBL]"
+        },
+        {
+          "symbol": "MEPDL",
+          "kind": "promoter-share",
+          "headline": "Expiry of Lock -In Period of Ordinary Share ( Mutual Fund)- MEPDL [MEPDL]"
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "count": 1,
@@ -325,6 +346,15 @@
   ],
   "recording_runs": [
     {
+      "date": "2026-11-30",
+      "added": [
+        "dividend|KMCDB",
+        "dividend|DDBL",
+        "promoter-share|MEPDL"
+      ],
+      "count": 3
+    },
+    {
       "date": "2026-11-26",
       "added": [
         "promoter-share|SAPIL"
@@ -471,6 +501,42 @@
     }
   ],
   "items": [
+    {
+      "symbol": "KMCDB",
+      "kind": "dividend",
+      "announced": "2026-11-30",
+      "pdf_date": "2026-11-27",
+      "verified_at": "2026-11-30",
+      "sector": "Microfinance",
+      "bookclose": "",
+      "bookclose_source": "none",
+      "status_at_build": "Open",
+      "first_closed_date": null
+    },
+    {
+      "symbol": "DDBL",
+      "kind": "dividend",
+      "announced": "2026-11-30",
+      "pdf_date": "2026-11-27",
+      "verified_at": "2026-11-30",
+      "sector": "Microfinance",
+      "bookclose": "",
+      "bookclose_source": "none",
+      "status_at_build": "Open",
+      "first_closed_date": null
+    },
+    {
+      "symbol": "MEPDL",
+      "kind": "promoter-share",
+      "announced": "2026-11-30",
+      "pdf_date": "2026-11-29",
+      "verified_at": "2026-11-30",
+      "sector": "Hydropower",
+      "bookclose": "",
+      "bookclose_source": "none",
+      "status_at_build": null,
+      "first_closed_date": null
+    },
     {
       "symbol": "SAPIL",
       "kind": "promoter-share",
@@ -920,6 +986,16 @@
   "data_notes": [
     {
       "level": "WARN",
+      "item": "KMCDB 2026-11-30",
+      "message": "no div-live record; card renders figure-less"
+    },
+    {
+      "level": "WARN",
+      "item": "DDBL 2026-11-30",
+      "message": "no div-live record; card renders figure-less"
+    },
+    {
+      "level": "WARN",
       "item": "SMH 2026-11-13",
       "message": "announced-vs-PDF gap 5d; announced = mirror-surface date, not the PDF date"
     },
@@ -1056,6 +1132,13 @@
       "run_date": "2026-11-26",
       "input_hash": "55a20ddeed9e",
       "items_total": 37,
+      "verifier": "skip",
+      "page_rebuilt": true
+    },
+    {
+      "run_date": "2026-11-30",
+      "input_hash": "82265ff13b7b",
+      "items_total": 40,
       "verifier": "skip",
       "page_rebuilt": true
     }
