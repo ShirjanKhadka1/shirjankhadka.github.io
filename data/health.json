@@ -1,41 +1,41 @@
 {
-  "generated_at_npt": "2026-11-30T16:38:57+05:45",
+  "generated_at_npt": "2026-11-30T17:45:12+05:45",
   "pipeline_version": 5,
-  "last_session": "2026-11-27",
+  "last_session": "2026-11-30",
   "market_state": "CLOSED",
-  "manifest_version": 141,
+  "manifest_version": 142,
   "data_tag": null,
   "checks": [
     {
       "name": "live.json valid",
       "status": "ok",
       "detail": "357 quotes, asof 2026-11-30T15:00:00+05:45",
-      "checked_at_npt": "2026-11-30T16:38:57+05:45"
+      "checked_at_npt": "2026-11-30T17:45:12+05:45"
     },
     {
       "name": "manifest version",
       "status": "ok",
-      "detail": "version 141, session 2026-11-27",
-      "checked_at_npt": "2026-11-30T16:38:57+05:45"
+      "detail": "version 142, session 2026-11-30",
+      "checked_at_npt": "2026-11-30T17:45:12+05:45"
     },
     {
       "name": "trending/value fresh",
-      "status": "ok",
-      "detail": "session matches manifest",
-      "checked_at_npt": "2026-11-30T16:38:57+05:45"
+      "status": "warn",
+      "detail": "stale vs manifest session: trending (2026-11-27 vs 2026-11-30); value (2026-11-27 vs 2026-11-30)",
+      "checked_at_npt": "2026-11-30T17:45:12+05:45"
     },
     {
       "name": "sitemap.xml valid",
       "status": "ok",
-      "detail": "122367 bytes",
-      "checked_at_npt": "2026-11-30T16:38:57+05:45"
+      "detail": "123240 bytes",
+      "checked_at_npt": "2026-11-30T17:45:12+05:45"
     },
     {
       "name": "no empty data files",
       "status": "ok",
       "detail": "34 JSON files, none empty",
-      "checked_at_npt": "2026-11-30T16:38:57+05:45"
+      "checked_at_npt": "2026-11-30T17:45:12+05:45"
     }
   ],
-  "overall": "ok"
+  "overall": "warn"
 }

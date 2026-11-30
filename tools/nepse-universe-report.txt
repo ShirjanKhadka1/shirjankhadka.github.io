@@ -1,154 +1,152 @@
-NEPSE universe build — 2026-11-07T06:39:32.571Z
-duration: 278s
-data asof: 2026-11-06
+NEPSE universe build — 2026-11-30T11:59:04.972Z
+duration: 297s
+data asof: 2026-11-30
 
-universe symbols (currently listed): 434
+universe symbols (currently listed): 436
   monthly-only historical symbols excluded: 173
-  new listings vs last build: none
+  new listings vs last build: CZBILP, JBBLPO, MNMF2, NICEF, SADBLP
   with scraper OHLC : 363
-  LTP-only fallback : 71 (files in data/ltp: 71)
-  no data at all    : 0
+  LTP-only fallback : 71 (files in data/ltp: 74)
+  no data at all    : 2
 
 by instrument type:
   Debenture: 73
-  Equity: 281
+  Equity: 280
   Mutual fund: 61
-  Promoter share: 19
+  Promoter share: 17
+  null: 5
 
 by verdict:
-  Strong Buy: 6
-  Buy: 10
-  Hold: 218
-  Exit / Reduce: 132
-  Strong Exit: 48
-  Insufficient history: 20
+  Strong Buy: 5
+  Buy: 13
+  Hold: 170
+  Exit / Reduce: 135
+  Strong Exit: 98
+  Insufficient history: 15
 
 screener fields:
-  symbols with sector (sec) : 346
+  symbols with sector (sec) : 343
   symbols with stop/target (sl/tp): 362
-  symbols with buy-call track record: 210
-  R2-gated daily verdicts (Buy/SB -> Hold): 82
-  symbols with weekly verdict (>=40 weeks): 349
+  symbols with buy-call track record: 211
+  R2-gated daily verdicts (Buy/SB -> Hold): 77
+  symbols with weekly verdict (>=40 weeks): 352
   symbols with monthly verdict (>=36 months): 294
 
 buy-call track record (win = +4xATR before -2xATR within 20 sessions):
-  EVAL (most recent 250 sessions): 210 securities, 5952 decided calls
-    mean hit rate: 11.1% | median: 4.0%
+  EVAL (most recent 250 sessions): 211 securities, 6105 decided calls
+    mean hit rate: 11.6% | median: 3.7%
     42.1%  (57 calls)  Bullish divergence (RSI, hidden)
     40.0%  (10 calls)  Bearish divergence (MACD, hidden)
-    17.0%  (3085 calls)  Double Bottom
+    18.5%  (3176 calls)  Double Bottom
     15.2%  (33 calls)  Bullish divergence (MACD, regular)
-    13.1%  (1543 calls)  Double Top
-    11.5%  (602 calls)  Inverse Head & Shoulders
-    10.4%  (510 calls)  Head & Shoulders
+    14.2%  (1595 calls)  Double Top
+    13.3%  (513 calls)  Head & Shoulders
+    11.7%  (606 calls)  Inverse Head & Shoulders
     5.6%  (18 calls)  Bearish divergence (RSI, hidden)
-    3.4%  (29 calls)  Bullish divergence (RSI, regular)
+    3.6%  (28 calls)  Bullish divergence (RSI, regular)
     0.0%  (26 calls)  Descending Triangle
-  TUNE (250 sessions before eval): 189 securities, 11048 decided calls
-    mean hit rate: 20.4% | median: 17.1%
+  TUNE (250 sessions before eval): 189 securities, 10122 decided calls
+    mean hit rate: 21.5% | median: 17.6%
     35.7%  (14 calls)  Descending Triangle
     35.6%  (45 calls)  Bullish divergence (RSI, hidden)
-    27.7%  (3211 calls)  Double Top
-    25.9%  (2369 calls)  Inverse Head & Shoulders
-    25.3%  (7004 calls)  Double Bottom
-    23.4%  (1309 calls)  Head & Shoulders
+    29.3%  (2918 calls)  Double Top
+    27.3%  (6285 calls)  Double Bottom
+    27.1%  (2264 calls)  Inverse Head & Shoulders
+    23.5%  (1274 calls)  Head & Shoulders
     0.0%  (10 calls)  Bullish divergence (MACD, hidden)
 
-file sizes: universe.json 38.9KB, verdicts.json 213.4KB
+file sizes: universe.json 39.0KB, verdicts.json 214.1KB
 
 LTP-only symbols (71):
   ADBLB86 (3)
-  APHL (98)
-  BENH (12)
-  CSBY (103)
-  EBLD85 (430)
-  EBLEB89 (29)
-  ECL (71)
-  ELIS (118)
-  FMDBLP (32)
-  GBBLPO (90)
-  GBILD84/85 (302)
-  GSYM (137)
-  ICFCD83 (493)
-  KAHL (82)
-  KBLD86 (414)
+  APHL (109)
+  BENH (23)
+  CSBY (108)
+  CZBILP (128)
+  EBLD85 (438)
+  EBLEB89 (31)
+  ECL (82)
+  ELIS (123)
+  FMDBLP (34)
+  GBILD84/85 (308)
+  GSYM (142)
+  ICFCD83 (495)
+  JBBLPO (154)
+  KAHL (93)
+  KBLD86 (416)
   KBLD89 (258)
-  KHPL (107)
-  KSBBLD87 (277)
-  KSLY (103)
+  KHPL (118)
+  KSBBLD87 (279)
+  KSLY (108)
   LBBLD89 (228)
-  LSD92 (25)
-  LSH12 (57)
-  LSLPO (39)
-  MBLD87 (256)
-  MEPDL (53)
+  LSD92 (36)
+  LSH12 (68)
+  LSLPO (40)
+  MBLD87 (258)
+  MEPDL (64)
   MFLD85 (481)
   MNBBLP (197)
-  MND84/85 (191)
-  MSIP (103)
-  NABILP (11)
-  NADDF (106)
-  NBLD85 (556)
-  NCCD86 (478)
-  NFCF (107)
-  NI31 (107)
-  NIBLSF (118)
-  NICD88 (254)
-  NIFRAUR85/86 (363)
-  NIMBD90 (289)
-  NLO (73)
-  NMBD2085 (332)
+  MND84/85 (194)
+  MSIP (108)
+  NADDF (111)
+  NBLD85 (558)
+  NCCD86 (480)
+  NFCF (112)
+  NI31 (112)
+  NIBLSF (123)
+  NICD88 (256)
+  NIFRAUR85/86 (364)
+  NIMBD90 (294)
+  NMBD2085 (336)
   NMBD89/90 (121)
-  NMBSBFE (103)
-  NMBUR93/94 (36)
+  NMBSBFE (108)
+  NMBUR93/94 (39)
   NMFBSP (46)
   NMLBBLP (8)
   PBD84 (204)
-  PBD93 (35)
-  PCBLP (237)
+  PBD93 (46)
+  PCBLP (238)
   PMLIP (53)
   PROFLP (74)
   PRVUPO (294)
-  PSIS (103)
-  RSY2 (55)
-  SAEF2 (57)
-  SAND2085 (400)
-  SAPIL (52)
-  SBD87 (521)
+  PSIS (108)
+  RSY2 (66)
+  SADBLP (79)
+  SAEF2 (68)
+  SAND2085 (401)
+  SAPIL (63)
+  SBD87 (522)
   SBD89 (95)
-  SBLD89 (190)
-  SEF2 (58)
-  SFF (103)
-  SGHL (82)
-  SLK (103)
-  SNORL (86)
-  SOPL (100)
-  SRBLD83 (413)
+  SBLD89 (197)
+  SEF2 (69)
+  SFF (108)
+  SGHL (93)
+  SLK (108)
+  SNORL (97)
+  SOPL (111)
+  SRBLD83 (415)
   SRLIP (24)
-  SSIS (103)
-  TPKHL (90)
-  YMHL (90)
+  SSIS (108)
+  TPKHL (101)
+  YMHL (101)
 
-Insufficient history (20):
+Insufficient history (15):
   ADBLB86 (3)
-  BENH (12)
-  EBLEB89 (29)
-  FMDBLP (32)
+  BENH (23)
+  EBLEB89 (31)
+  FMDBLP (34)
   JBLBP (28)
-  LSD92 (25)
-  LSH12 (57)
-  LSLPO (39)
-  MEPDL (53)
-  NABILP (11)
-  NMBUR93/94 (36)
+  LSD92 (36)
+  LSLPO (40)
+  MNMF2 (0)
+  NICEF (0)
+  NMBUR93/94 (39)
   NMFBSP (46)
   NMLBBLP (8)
-  PBD93 (35)
+  PBD93 (46)
   PMLIP (53)
-  RSY2 (55)
-  SAEF2 (57)
-  SAPIL (52)
-  SEF2 (58)
   SRLIP (24)
 
-Fetch failures — no OHLC and no monthly data (0):
+Fetch failures — no OHLC and no monthly data (2):
+  MNMF2
+  NICEF
