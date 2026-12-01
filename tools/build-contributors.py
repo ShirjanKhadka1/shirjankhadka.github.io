@@ -94,8 +94,13 @@ Usage:
                                    # provisional board, writes nothing
   build-contributors.py --intraday --live live.json --publish
                                    # stage the provisional board on
-                                   # intraday-staging (unchanged by
-                                   # the 2026-11-04 migration)
+                                   # intraday-staging; reads come from
+                                   # a fresh ephemeral checkout of
+                                   # origin/main (2026-12-01
+                                   # migration — the persistent
+                                   # wt-contributors worktree went
+                                   # stale at Nov 3 and its
+                                   # index-history never saw Nov 30)
 """
 import argparse, bisect, datetime as dt, glob, json, os, subprocess, sys
 
@@ -1248,8 +1253,11 @@ def build_local():
 # them; other baking lanes still refresh them on their runs. A
 # single owner for health/status freshness is a remaining gap (see
 # the migration report), not something this lane silently owns.
-# The intraday path is untouched: it stages only the payload on
-# intraday-staging and never touches the ledger or health.
+# The intraday path stages only the payload on intraday-staging and
+# never touches the ledger or health; since 2026-12-01 its reads
+# also come from a fresh ephemeral checkout (+ data-branch seed),
+# the same migration as this daily branch — the persistent
+# wt-contributors worktree went stale at Nov 3.
 import base64 as _base64
 import tempfile as _tempfile
 import time as _time
@@ -1759,27 +1767,47 @@ def main():
         live = json.load(open(args.live))
         if args.publish:
             # 2026-10-30: intraday stages to intraday-staging via
-            # the API (deploy_intraday_staging) — NO worktree sync,
-            # NO git, NO push to main (branch protection 422s it).
-            # build_local_intraday still applies its guards (never
-            # overwrite FINAL, never republish stale quotes) and
-            # writes the local worktree copy; the staging deploy
-            # re-checks both guards against the staged file.
-            # (The daily/final --publish branch below was migrated
-            # 2026-11-04 to the data-branch writer; it shares no
-            # code with this intraday branch.)
-            payload, changed = build_local_intraday(
-                live, args.prev_session)
-            if not changed:
-                return
-            sha = deploy_intraday_staging(payload)
-            if sha:
-                print(f"staged LIVE {payload['asof']} (quotes "
-                      f"{payload['quotes_asof']}) on "
-                      f"{STAGING_BRANCH} as {sha}")
-            else:
-                print(f"RESULT: SILENT (intraday staging skipped "
-                      f"or stalled — see log; next tick retries)")
+            # the API (deploy_intraday_staging) — NO push to main
+            # (branch protection 422s it).
+            # 2026-12-01: reads now come from a FRESH ephemeral
+            # checkout of origin/main (the same migration the
+            # daily/final branch got 2026-11-04) + a data-branch
+            # seed of this component's own payload, so the
+            # worktree guards and history_recent carry over from
+            # the current staged board. The persistent
+            # wt-contributors worktree went stale at Nov 3 (its
+            # index-history maxed at 20261103), so the gate at
+            # compute_intraday failed every tick on "no official
+            # close for the previous session" even though Nov 30's
+            # close is on main. The staging deploy is API-only
+            # and unchanged; the ephemeral checkout is removed on
+            # exit even on failure; wt-contributors is never
+            # touched. build_local_intraday still applies its
+            # guards (never overwrite FINAL, never republish stale
+            # quotes) and the staging deploy re-checks both
+            # guards against the staged file.
+            global WT
+            _saved_wt = WT
+            ephemeral = prepare_ephemeral_worktree()
+            try:
+                WT = ephemeral
+                seed_component_from_data_branch()
+                payload, changed = build_local_intraday(
+                    live, args.prev_session)
+                if not changed:
+                    return
+                sha = deploy_intraday_staging(payload)
+                if sha:
+                    print(f"staged LIVE {payload['asof']} (quotes "
+                          f"{payload['quotes_asof']}) on "
+                          f"{STAGING_BRANCH} as {sha}")
+                else:
+                    print(f"RESULT: SILENT (intraday staging "
+                          f"skipped or stalled — see log; next "
+                          f"tick retries)")
+            finally:
+                WT = _saved_wt
+                remove_ephemeral_worktree(ephemeral)
             return
         payload = build_payload_intraday(live, args.prev_session)
         rec = payload['reconciliation']
@@ -1822,7 +1850,7 @@ def main():
     # ledger seed + data-branch writer. The ephemeral checkout is
     # removed on exit even on failure; a no-change build stages
     # nothing (the data branch already holds these exact bytes).
-    global WT
+    # (global WT is declared once above, in the intraday branch.)
     _saved_wt = WT
     ephemeral = prepare_ephemeral_worktree()
     try:
