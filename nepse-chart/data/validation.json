@@ -1,42 +1,42 @@
 {
-  "ran_at_npt": "2026-12-01T07:38:00+05:45",
-  "expected_session": "2026-11-30",
+  "ran_at_npt": "2026-12-01T21:56:00+05:45",
+  "expected_session": "2026-12-01",
   "passed": false,
   "gates": [
     {
       "gate": "manifest-present",
       "pass": true,
-      "detail": "data/manifest.json session=2026-11-30",
+      "detail": "data/manifest.json session=2026-12-01",
       "severity": "fail"
     },
     {
       "gate": "live-session-current",
       "pass": true,
-      "detail": "live=2026-11-30 expected=2026-11-30",
+      "detail": "live=2026-12-01 expected=2026-12-01",
       "severity": "fail"
     },
     {
       "gate": "universe-session-current",
       "pass": false,
-      "detail": "universe=2026-11-06 expected=2026-11-30",
+      "detail": "universe=2026-11-06 expected=2026-12-01",
       "severity": "fail"
     },
     {
       "gate": "security-count-stable",
       "pass": true,
-      "detail": "quotes=357 baseline=348 (last good tag data-2026-12-01-1) drift=2.6% band=±5%",
+      "detail": "quotes=350 baseline=348 (last good tag data-2026-12-01-73) drift=0.6% band=±5%",
       "severity": "fail"
     },
     {
       "gate": "no-dup-quotes",
       "pass": true,
-      "detail": "357 unique quoted symbols",
+      "detail": "350 unique quoted symbols",
       "severity": "fail"
     },
     {
       "gate": "price-sanity",
       "pass": true,
-      "detail": "357 quotes ok",
+      "detail": "350 quotes ok",
       "severity": "fail"
     },
     {
@@ -48,7 +48,7 @@
     {
       "gate": "quote-math-reconciles",
       "pass": true,
-      "detail": "357 quotes reconcile",
+      "detail": "350 quotes reconcile",
       "severity": "fail"
     },
     {
@@ -66,13 +66,13 @@
     {
       "gate": "session-totals-consistent",
       "pass": true,
-      "detail": "turnover=Rs 3.73B vol=9.4M trades=40196 n=357",
+      "detail": "turnover=Rs 4.79B vol=11.6M trades=41600 n=350",
       "severity": "fail"
     },
     {
       "gate": "universe-membership-stable",
       "pass": true,
-      "detail": "quoted=357 universe=434 (82.3%)",
+      "detail": "quoted=350 universe=434 (80.6%)",
       "severity": "flag"
     },
     {
@@ -96,31 +96,31 @@
     {
       "gate": "signals/momentum.json-fresh",
       "pass": true,
-      "detail": "generated=2026-11-30 expected>=2026-11-30",
+      "detail": "generated=2026-12-01 expected>=2026-12-01",
       "severity": "fail"
     },
     {
       "gate": "signals/trend-relay.json-fresh",
       "pass": true,
-      "detail": "generated=2026-11-30 expected>=2026-11-30",
+      "detail": "generated=2026-12-01 expected>=2026-12-01",
       "severity": "fail"
     },
     {
       "gate": "signals/reversal.json-fresh",
       "pass": true,
-      "detail": "generated=2026-11-30 expected>=2026-11-30",
+      "detail": "generated=2026-12-01 expected>=2026-12-01",
       "severity": "fail"
     },
     {
       "gate": "all-files-parse",
       "pass": true,
-      "detail": "1048 files ok",
+      "detail": "1050 files ok",
       "severity": "fail"
     },
     {
       "gate": "sha256-integrity",
       "pass": true,
-      "detail": "1048 files verified",
+      "detail": "1050 files verified",
       "severity": "fail"
     }
   ]
