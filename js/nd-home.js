@@ -47,6 +47,33 @@
     return false;
   });
 
+  /* Stock-page gate (2026-12-01): a newly listed symbol trades before
+   * its /stocks/ page exists (NICEF: first traded 2026-11-30, a top-3
+   * loser the next session, before the universe refresh + page rebuild
+   * created its page). Ranked rows link only symbols that have a page;
+   * pageless symbols render as plain rows, never a link to a 404. The
+   * list comes from sitemap.xml (the exact page list — the universe
+   * lags new listings). Fail-OPEN: while the list is loading, or if
+   * the fetch fails, links render as before, so a slow sitemap can
+   * never blank or delay the boards; the rows re-render once the list
+   * lands. Same rule as the close baker's stock_href(). */
+  var SITEMAP_URL = '/sitemap.xml';
+  var stockPages = null;
+  function hasStockPage(sym) {
+    if (!stockPages) return true;
+    return stockPages.has(slugSym(sym));
+  }
+  var stockPagesPromise = fetch(SITEMAP_URL).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.text();
+  }).then(function (txt) {
+    var set = new Set(), m, re = /\/stocks\/([A-Za-z0-9][A-Za-z0-9\-]*)\//g;
+    while ((m = re.exec(txt))) set.add(m[1]);
+    stockPages = set;
+    if (typeof currentLive !== 'undefined' && currentLive) renderAll(currentLive);
+    return true;
+  }).catch(function () { return false; });
+
   function $(id) { return document.getElementById(id); }
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;')
@@ -530,12 +557,15 @@
       var pct = Number(q.percent_change);
       var arrow = isUp ? '▲' : '▼';
       var w = maxAbs > 0 ? Math.max(4, Math.round(Math.abs(pct) / maxAbs * 100)) : 0;
-      return '<a class="cx-rank-row" href="/stocks/' + esc(slugSym(q.symbol)) + '/">' +
+      var href = hasStockPage(q.symbol) ? '/stocks/' + esc(slugSym(q.symbol)) + '/' : null;
+      var openT = href ? '<a class="cx-rank-row" href="' + href + '">' : '<span class="cx-rank-row">';
+      var closeT = href ? '</a>' : '</span>';
+      return openT +
         '<span class="cx-rank-n">' + (i + 1) + '</span>' +
         '<span class="cx-rank-sym">' + esc(q.symbol) +
         '<span class="cx-rank-sub">Rs ' + fmtNum(q.ltp) + ' · ' + fmtCrore(q.turnover) + '</span></span>' +
         '<span class="cx-chip ' + (isUp ? 'up' : 'down') + '">' + arrow + ' ' + (pct > 0 ? '+' : '') + pct.toFixed(2) + '%</span>' +
-        '<span class="cx-rank-track"><span class="cx-rank-fill ' + (isUp ? 'up' : 'down') + '" style="--w:' + w + '%"></span></span></a>';
+        '<span class="cx-rank-track"><span class="cx-rank-fill ' + (isUp ? 'up' : 'down') + '" style="--w:' + w + '%"></span></span>' + closeT;
     }
     var gMax = gainers.length ? Math.abs(Number(gainers[0].percent_change)) : 0;
     var lMax = losers.length ? Math.abs(Number(losers[0].percent_change)) : 0;
@@ -575,7 +605,9 @@
       var cls = pct > 0 ? 'up' : pct < 0 ? 'down' : 'flat';
       var topV = Number(top[0] ? (metric === 'turnover' ? top[0].turnover : metric === 'volume' ? top[0].volume : top[0].trades) : 0);
       var share = topV > 0 ? Math.max(3, Math.round(Number(v) / topV * 100)) : 0;
-      return '<tr><td class="sym"><a href="/stocks/' + esc(slugSym(q.symbol)) + '/">' + esc(q.symbol) + '</a></td>' +
+      var symCell = hasStockPage(q.symbol) ?
+        '<a href="/stocks/' + esc(slugSym(q.symbol)) + '/">' + esc(q.symbol) + '</a>' : esc(q.symbol);
+      return '<tr><td class="sym">' + symCell + '</td>' +
         '<td class="num">' + vTxt + '</td>' +
         '<td><span class="cx-prop"><span class="cx-prop-track"><span class="cx-prop-fill" style="--w:' + share + '%"></span></span></span></td>' +
         '<td class="num"><span class="cx-chip ' + cls + '">' + (pct > 0 ? '+' : '') + pct.toFixed(2) + '%</span></td>' +
@@ -638,12 +670,15 @@
         var pct = Number(q.percent_change) || 0;
         var cls = pct > 0 ? 'up' : pct < 0 ? 'dn' : '';
         var share = pulseTop > 0 ? Math.max(3, Math.round(Number(q.turnover) / pulseTop * 100)) : 0;
-        return '<a class="nd-pulse-item cx-pulse-item" href="/stocks/' + esc(slugSym(q.symbol)) + '/">' +
+        var href = hasStockPage(q.symbol) ? '/stocks/' + esc(slugSym(q.symbol)) + '/' : null;
+        var openT = href ? '<a class="nd-pulse-item cx-pulse-item" href="' + href + '">' : '<span class="nd-pulse-item cx-pulse-item">';
+        var closeT = href ? '</a>' : '</span>';
+        return openT +
           '<span class="rank">' + (i + 1) + '</span>' +
           '<div class="info"><div class="sym">' + esc(q.symbol) + '</div>' +
           '<div class="meta">Rs ' + fmtNum(q.ltp) + ' · <span class="' + cls + '">' +
           (pct > 0 ? '+' : '') + pct.toFixed(2) + '%</span> · ' + fmtCrore(q.turnover) + '</div></div>' +
-          '<span class="cx-prop"><span class="cx-prop-track"><span class="cx-prop-fill" style="--w:' + share + '%"></span></span></span></a>';
+          '<span class="cx-prop"><span class="cx-prop-track"><span class="cx-prop-fill" style="--w:' + share + '%"></span></span></span>' + closeT;
       }).join('');
       var ps = $('ndPulseSub');
       if (ps && sessDate) ps.textContent = 'Ranked by live turnover · session of ' + sessDate;
@@ -899,7 +934,9 @@
         var vCls = /buy/i.test(r.verdict) ? 'buy' : /exit|sell/i.test(r.verdict) ? 'exit' : 'hold';
         var vCell = (/buy/i.test(r.verdict) && !gateOpen) ? '<td>—</td>' :
           '<td><span class="nd-verdict ' + vCls + '">' + esc(r.verdict || '—') + '</span></td>';
-        return '<tr><td class="sym"><a href="/stocks/' + esc(slugSym(r.symbol)) + '/">' + esc(r.symbol) + '</a>' + (r.name ? '<span class="nd-row-name">' + esc(r.name) + '</span>' : '') + '</td>' +
+        var symCell = hasStockPage(r.symbol) ?
+          '<a href="/stocks/' + esc(slugSym(r.symbol)) + '/">' + esc(r.symbol) + '</a>' : esc(r.symbol);
+        return '<tr><td class="sym">' + symCell + (r.name ? '<span class="nd-row-name">' + esc(r.name) + '</span>' : '') + '</td>' +
           '<td class="num">' + (r.ltp != null ? fmtNum(r.ltp) : '—') + (r.traded ? ' <span class="nd-live-dot" title="Live tape">●</span>' : ' <span class="nd-notrade">no trade</span>') + '</td>' +
           '<td class="num"><span class="cx-chip ' + pctCls + '">' + pctTxt + '</span></td>' +
           '<td class="num">' + (r.traded ? fmtCrore(r.turnover) : '—') + '</td>' +
