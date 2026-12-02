@@ -1,5 +1,5 @@
 {
-  "ran_at_npt": "2026-12-02T16:31:00+05:45",
+  "ran_at_npt": "2026-12-03T03:22:00+05:45",
   "expected_session": "2026-12-02",
   "passed": false,
   "gates": [
@@ -11,8 +11,8 @@
     },
     {
       "gate": "live-session-current",
-      "pass": false,
-      "detail": "live=2026-12-01 expected=2026-12-02",
+      "pass": true,
+      "detail": "live=2026-12-02 expected=2026-12-02",
       "severity": "fail"
     },
     {
@@ -23,20 +23,20 @@
     },
     {
       "gate": "security-count-stable",
-      "pass": true,
-      "detail": "quotes=350 baseline=348 (last good tag data-2026-12-02-55) drift=0.6% band=±5%",
-      "severity": "fail"
+      "pass": false,
+      "detail": "quotes=366 baseline=348 (last good tag data-2026-12-02-75) drift=+5.2% — EXPANSION beyond +5% (flag, deploy continues)",
+      "severity": "flag"
     },
     {
       "gate": "no-dup-quotes",
       "pass": true,
-      "detail": "350 unique quoted symbols",
+      "detail": "366 unique quoted symbols",
       "severity": "fail"
     },
     {
       "gate": "price-sanity",
       "pass": true,
-      "detail": "350 quotes ok",
+      "detail": "366 quotes ok",
       "severity": "fail"
     },
     {
@@ -48,7 +48,7 @@
     {
       "gate": "quote-math-reconciles",
       "pass": true,
-      "detail": "350 quotes reconcile",
+      "detail": "366 quotes reconcile",
       "severity": "fail"
     },
     {
@@ -66,13 +66,13 @@
     {
       "gate": "session-totals-consistent",
       "pass": true,
-      "detail": "turnover=Rs 4.79B vol=11.6M trades=41600 n=350",
+      "detail": "turnover=Rs 5.00B vol=13.7M trades=45843 n=366",
       "severity": "fail"
     },
     {
       "gate": "universe-membership-stable",
       "pass": true,
-      "detail": "quoted=350 universe=434 (80.6%)",
+      "detail": "quoted=366 universe=434 (84.3%)",
       "severity": "flag"
     },
     {
@@ -95,33 +95,36 @@
     },
     {
       "gate": "signals/momentum.json-fresh",
-      "pass": false,
-      "detail": "generated=2026-12-01 expected>=2026-12-02",
+      "pass": true,
+      "detail": "generated=2026-12-02 expected>=2026-12-02",
       "severity": "fail"
     },
     {
       "gate": "signals/trend-relay.json-fresh",
-      "pass": false,
-      "detail": "generated=2026-12-01 expected>=2026-12-02",
+      "pass": true,
+      "detail": "generated=2026-12-02 expected>=2026-12-02",
       "severity": "fail"
     },
     {
       "gate": "signals/reversal.json-fresh",
-      "pass": false,
-      "detail": "generated=2026-12-01 expected>=2026-12-02",
+      "pass": true,
+      "detail": "generated=2026-12-02 expected>=2026-12-02",
       "severity": "fail"
     },
     {
       "gate": "all-files-parse",
       "pass": true,
-      "detail": "1050 files ok",
+      "detail": "1051 files ok",
       "severity": "fail"
     },
     {
       "gate": "sha256-integrity",
       "pass": true,
-      "detail": "1050 files verified",
+      "detail": "1051 files verified",
       "severity": "fail"
     }
+  ],
+  "flagged": [
+    "security-count-stable"
   ]
 }
