@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:11:33.918906+05:45",
+  "updated_at": "2026-12-02T19:11:44.431254+05:45",
   "tracking_started": "2026-08-03",
   "method": "Seeded from the engine's verifiable alert history: every distinct BUY alert found in git-committed signal JSONs on origin/main (2026-09-30 commits onward), each traced to its real alert record (system, symbol, signal date, published entry/stop/targets). Exits on real forward OHLC from the owned archive: target 1, stop loss, a trailing stop ratcheted from the stop (never from future-informed levels), or a 20-session time exit. Same-bar precedence is conservative: stop, then trail, then target. P&L net of 0.5% round-trip charges. Ongoing alerts are captured daily by the same logic; nothing here comes from the 2003-2026 backtest replay.",
   "provenance": {
@@ -993,7 +993,7 @@
           "exit_date": "2026-10-30",
           "exit_reason": "Time exit (20 sessions)"
         },
-        "last_updated": "2026-12-01T19:11:33.918725+05:45"
+        "last_updated": "2026-12-02T19:11:44.431091+05:45"
       }
     },
     "trend-relay": {
@@ -1505,7 +1505,7 @@
           "exit_date": "2026-11-03",
           "exit_reason": "Stop loss hit"
         },
-        "last_updated": "2026-12-01T19:11:33.918849+05:45"
+        "last_updated": "2026-12-02T19:11:44.431192+05:45"
       }
     },
     "reversal": {
@@ -1599,6 +1599,24 @@
           "unrealized_pct": -0.99,
           "data_through": "2026-12-01",
           "captured_at": "2026-12-01T19:11:33.619821+05:45"
+        },
+        {
+          "symbol": "UMHL",
+          "system": "reversal",
+          "rule": "RSI(14)<30 + below lower Bollinger Band + bullish rejection",
+          "entry_date": "2026-12-02",
+          "entry_price": 522,
+          "qty": 1916,
+          "stop_loss": 501.27,
+          "trail_stop": 501.27,
+          "target_1": 550.22,
+          "target_2": 563.46,
+          "status": "open",
+          "sessions_held": 0,
+          "current_price": 522,
+          "unrealized_pct": 0.0,
+          "data_through": "2026-12-02",
+          "captured_at": "2026-12-02T19:11:44.211097+05:45"
         }
       ],
       "closed": [
@@ -1881,10 +1899,10 @@
       ],
       "stats": {
         "tracking_started": "2026-08-03",
-        "data_through": "2026-12-01",
-        "open_positions": 5,
+        "data_through": "2026-12-02",
+        "open_positions": 6,
         "closed_trades": 10,
-        "total_signals": 15,
+        "total_signals": 16,
         "wins": 1,
         "losses": 9,
         "win_rate_pct": 10.0,
@@ -1907,7 +1925,7 @@
           "exit_date": "2026-11-05",
           "exit_reason": "Stop loss hit"
         },
-        "last_updated": "2026-12-01T19:11:33.918893+05:45"
+        "last_updated": "2026-12-02T19:11:44.431238+05:45"
       }
     }
   }
