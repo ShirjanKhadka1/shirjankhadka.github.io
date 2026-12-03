@@ -12,6 +12,13 @@
  * (duplicated here so the live-quote script stays untouched).
  *
  * FAIL-SAFE: on any failure exits 0 without touching intraday.json.
+ * SILENT-SKIP (owner order 2026-10-29, same as tools/collect-broker-splits-intraday.py):
+ * the official live floorsheet returns 0 rows on live days (the request-id
+ * derivation stopped being accepted; last proven rows Sep 30) and Chukul
+ * live-day rows carry no buyer/seller codes, so real broker splits are
+ * unobtainable intraday. A 0-row fetch therefore exits 0 and stages nothing
+ * (RESULT: SILENT) — no error, no loud failure, no symbol-only substitute.
+ * Post-close cx-broker-daily remains the broker source of truth.
  * Run from GitHub Actions (nepalstock.com is not reachable from the dev VM).
  *
  * NOTE: the exact floorsheet response field names are resolved defensively
@@ -209,9 +216,13 @@ async function main() {
 
     log('total rows: ' + totalRows + ', mapped: ' + mapped + ', pages: ' + pages);
     if (mapped === 0) {
-      log('FATAL: no rows mapped — API returned data but field mapping failed');
-      log('This means NEPSE changed their API format. Field mapping needs fixing.');
-      process.exit(1);
+      // SILENT-SKIP (owner order 2026-10-29): the official live floorsheet
+      // returns 0 rows on live days and Chukul live-day rows carry no
+      // buyer/seller codes, so broker splits are unobtainable intraday.
+      // Stage nothing, exit 0 — no error, no loud failure. Post-close
+      // cx-broker-daily remains the broker source of truth.
+      log('RESULT: SILENT — official floorsheet returned 0 mapped rows; leaving intraday.json untouched');
+      process.exit(0);
     }
 
     // round for compactness
