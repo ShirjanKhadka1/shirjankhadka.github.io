@@ -416,7 +416,7 @@
             return '<tr><td><a href="/stocks/' + esc(x.sym) + '/">' + esc(x.sym) + '</a></td><td>' + esc(x.date) + '</td><td class="num">' + price + '</td><td class="num">' + (x.sl != null ? x.sl.toFixed(2) : '—') + '</td><td class="num">' + (x.tp != null ? x.tp.toFixed(2) : '—') + '</td><td>' + esc(x.setup || '—') + '</td><td class="num">' + (x.streak != null ? x.streak : '—') + '</td><td class="num">' + (x.sessions_elapsed != null ? x.sessions_elapsed : '—') + '</td><td class="num">' + trackRet(x.last_return) + '</td></tr>';
           }).join('') + '</tbody></table></div>' +
           '<div class="sig-pager"><span>Showing ' + cFrom + ' to ' + cTo + ' of ' + open.length + ' open calls</span>' +
-          '<span style="display:flex;gap:8px;margin-left:auto" id="sc-calls-pager" aria-label="Open calls pagination"></span></div>'
+          '<span style="display:flex;gap:8px;margin-left:auto" id="sc-calls-pager" role="group" aria-label="Open calls pagination"></span></div>'
         : '<p class="sig-sub">No open calls.</p>';
       cb.innerHTML = banner +
         '<p class="sig-sub">' + s.open + ' open (excluded from every rate below) · ' + s.decided + ' decided (n=' + s.decided + '; target ' + s.closed_tp + ' · stop ' + s.closed_sl + ' · expired ' + s.closed_expired + ') · win rate ' + (s.win_rate == null ? '—' : trackPct(s.win_rate) + ' (' + trackCI(Math.round(s.win_rate * s.decided), s.decided) + ')') + ' on decided calls · profit factor ' + trackPF((d.calls || []).filter(function (x) { return x.status === 'closed'; })) + '.</p>' +
