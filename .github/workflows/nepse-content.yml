@@ -180,7 +180,7 @@ jobs:
         id: validate
         run: |
           node tools/build-manifest.js
-          if node tools/validate-build.js; then
+          if node tools/validate-build.js --universe-gate=flag; then
             echo "valid=true" >> "$GITHUB_OUTPUT"
           else
             echo "valid=false" >> "$GITHUB_OUTPUT"
