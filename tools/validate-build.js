@@ -16,7 +16,9 @@
  *  7. sha256-integrity (S3) — every manifest-tracked file with a recorded
  *     SHA-256 matches it (tamper / truncation / half-write detection)
  *
- * Usage: node tools/validate-build.js [--session YYYY-MM-DD]
+* Usage: node tools/validate-build.js [--session YYYY-MM-DD] [--universe-gate=fail|flag]
+ *        --universe-gate=flag records a stale universe without blocking
+ *        (content lane only; market-close keeps the default hard fail).
  * Writes validation results to nepse-chart/data/validation.json for /status/.
  */
 'use strict';
@@ -96,6 +98,11 @@ function main() {
   const argSession = (process.argv.find(a => a.startsWith('--session=')) || '').split('=')[1];
   const overrideCountGate = process.argv.includes('--override-count-gate');
   const overrideCountReason = (process.argv.find(a => a.startsWith('--override-count-reason=')) || '').split('=').slice(1).join('=');
+  const universeGate = (process.argv.find(a => a.startsWith('--universe-gate=')) || '--universe-gate=fail').split('=')[1];
+  if (universeGate !== 'fail' && universeGate !== 'flag') {
+    console.error('FATAL: --universe-gate must be fail or flag');
+    process.exit(2);
+  }
   if (overrideCountGate && !overrideCountReason.trim()) {
     console.error('FATAL: --override-count-gate requires a non-empty --override-count-reason');
     process.exit(2);
@@ -152,7 +159,7 @@ function main() {
   }
   if (universe) {
     const s = sessionOf(universe);
-    gate('universe-session-current', s === expected, `universe=${s} expected=${expected}`);
+    gate('universe-session-current', s === expected, `universe=${s} expected=${expected}`, universeGate);
   }
 
   // Gate 2: quoted count stable vs PREVIOUS build (±5%).
