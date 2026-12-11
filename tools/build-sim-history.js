@@ -16,8 +16,9 @@
  *   row = [YYYYMMDD, open, high, low, close, volume(shares), turnover(Rs)]
  *
  * "updated" is the last bar's SESSION date, never a fetch timestamp.
- * Writes a file only when its last bar advanced (or the file is missing),
- * so daily deploys touch only symbols with new data.
+ * Writes a file only when its rows changed (or the file is missing),
+ * so daily deploys touch only symbols with new data and a backfilled
+  * older session is published even when the last bar did not advance.
  *
  * Node 18+, no npm dependencies.
  */
@@ -72,8 +73,7 @@ function main() {
     let cur = null;
     try { cur = JSON.parse(fs.readFileSync(outPath, 'utf8')); } catch (e) { /* missing */ }
     const curData = cur && Array.isArray(cur.data) ? cur.data : [];
-    const curLast = curData.length ? curData[curData.length - 1][0] : null;
-    if (curLast === lastYmd && cur && cur.symbol === sym) { skipped++; continue; }
+    if (cur && cur.symbol === sym && JSON.stringify(curData) === JSON.stringify(rows)) { skipped++; continue; }
 
     fs.writeFileSync(outPath, JSON.stringify({ symbol: sym, updated: lastIso, data: rows }));
     written++;
