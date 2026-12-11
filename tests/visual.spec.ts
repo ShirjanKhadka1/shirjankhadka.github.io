@@ -96,7 +96,14 @@ const DYNAMIC_SELECTORS = [
   // content-driven regions; the masthead, section headers, topic
   // carousel, nav and footer stay covered. Matches nothing on other pages.
   '.mag-featured',
-  '.mag-rail',
+'.mag-rail',
+  // SCREENER NOTE (2026-12-11): /nepse-screener/ bakes the track-record
+  // figures into the methodology note at build time, so every daily
+  // refresh changes its text and can reflow it by a line on mobile
+  // (hit 2026-12-11, PR #849). Intended content churn, not a
+  // regression. Mask the note; the tables stay covered. Matches
+  // nothing on other pages.
+  '.note[aria-label="Methodology note"]',
 ];
 
 // RETRY (2026-10-09): /blog/ intermittently crashes the CI renderer's
