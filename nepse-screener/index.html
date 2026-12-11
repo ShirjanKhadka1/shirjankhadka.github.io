@@ -50,7 +50,7 @@
 <link rel="stylesheet" href="/css/sig-pro.css?v=1d95ac2e">
 <link rel="stylesheet" href="/css/nepse-logos.css?v=9cbfef10">
 <link rel="stylesheet" href="/css/nd-3d.css?v=03b6eb71">
-<link rel="stylesheet" href="/nepse-screener/screener.css?v=b80d30c6">
+<link rel="stylesheet" href="/nepse-screener/screener.css?v=3a3d54a0">
 </head>
 <body class="nd" data-page="screener">
 
@@ -199,12 +199,12 @@
     </div>
     <div class="sig-pager">
       <span id="sc-range">Showing 1 to 25 of 434 entries</span>
-      <span style="display:flex;gap:8px;margin-left:auto" id="sc-pager" aria-label="Pagination"></span>
+      <span style="display:flex;gap:8px;margin-left:auto" id="sc-pager" role="group" aria-label="Pagination"></span>
     </div>
     <p class="sig-sub sc-repaint-note" id="sc-repaint-note">Batch prices shown (live tape unavailable). Signals, stop-loss, targets and hit rates are daily-batch.</p>
   </section>
 
-  <div class="note" aria-label="Methodology note">
+  <div class="note" role="note" aria-label="Methodology note">
     <p><strong>How to read this table.</strong> Signals come from the Engine Verdict — Nepse Decode's rule-based engine (trend, RSI, MACD, turnover, 52-week position, divergences, chart patterns, market backdrop, support/resistance). Buy signals are gated: no Buy is issued while the price sits below its 200-day average, entries only fire in long-term stock uptrends. The Sector column groups each security honestly: Debentures, Mutual Funds and Promoter Shares are instrument types (from the universe instrument-type field, debenture symbol suffixes, and bond/rinpatra/fund/kosh in the official name), while Banking, Hydropower and the rest are NEPSE sub-indexes inferred from explicit business words in the official company name. Every listed security sits in exactly one group; anything outside the named sub-indexes falls into Others. <!-- sc-perf:start -->Track record, recomputed from the page's own archive on every build (eval window: signal sessions 2025-11-06 to 2026-11-05; batch as of 2026-12-11): equity-only Buy and Strong Buy calls hit 16.9% - about 1,068 of 6,315 decided calls across 213 securities - for an expectancy of -0.99 ATR per call (a win pays +4 ATR, a loss -2 ATR, so breakeven is 33.3%). The NEPSE index returned +1.7% over the same window (2025-11-05 close to 2026-11-05 close).<!-- sc-perf:end --> No older-window figure is shown: the builder does not retain per-symbol older-window results in the shipped archive, so no equity-only older-window figure can be recomputed from it. Stop-loss = last close − 2 × ATR(14); target = last close + 4 × ATR(14), a 1:2 risk-reward frame. “Setup” names the most recent chart pattern or divergence detected. <strong>Hit rate</strong> replays the engine’s past Buy/Strong Buy calls on equity securities over the last 250 sessions: a call is a hit when its own target was touched before its stop within the next 20 sessions. Calls touching neither level are excluded; under 5 decided calls shows “–”. Buy and Strong Buy on this page are ranked setup scores, not recommendations.</p>
     <p style="margin-bottom:0">Rule-based screening for education only, not investment advice. Signals computed from the last close (<span id="sc-asof2">2026-11-06</span>). Securities with under 60 sessions of history get no signal.</p>
   </div>
@@ -277,7 +277,7 @@
 <script src="/js/company-logos.js?v=d8c620a6" defer></script>
 <script src="/js/nepse-logos.js?v=9db38f41" defer></script>
 <script src="../js/nd-master.js" defer></script>
-<script src="../js/nepse-screener.js?v=d7aa2066" defer></script>
+<script src="../js/nepse-screener.js?v=4bdf0793" defer></script>
 <script src="../js/nd-screener-verdict.js?v=0a3f90d5" defer></script>
 <script src="/js/theme-toggle.js?v=6a6a46c6" defer></script>
 <script src="/js/freshness-badge.js?v=9e4228d4" defer></script>
