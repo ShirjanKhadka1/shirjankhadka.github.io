@@ -1,7 +1,7 @@
 {
-  "ran_at_npt": "2026-12-11T20:58:00+05:45",
+  "ran_at_npt": "2026-12-12T11:33:00+05:45",
   "expected_session": "2026-12-11",
-  "passed": false,
+  "passed": true,
   "gates": [
     {
       "gate": "manifest-present",
@@ -17,14 +17,14 @@
     },
     {
       "gate": "universe-session-current",
-      "pass": false,
-      "detail": "universe=2026-11-06 expected=2026-12-11",
-      "severity": "fail"
+      "pass": true,
+      "detail": "universe=2026-12-11 expected=2026-12-11",
+      "severity": "flag"
     },
     {
       "gate": "security-count-stable",
       "pass": true,
-      "detail": "quotes=358 baseline=348 (last good tag data-2026-12-11-70) drift=2.9% band=±5%",
+      "detail": "quotes=358 baseline=348 (last good tag data-2026-12-12-4) drift=2.9% band=±5%",
       "severity": "fail"
     },
     {
@@ -114,13 +114,13 @@
     {
       "gate": "all-files-parse",
       "pass": true,
-      "detail": "1058 files ok",
+      "detail": "1064 files ok",
       "severity": "fail"
     },
     {
       "gate": "sha256-integrity",
       "pass": true,
-      "detail": "1058 files verified",
+      "detail": "1064 files verified",
       "severity": "fail"
     }
   ]
