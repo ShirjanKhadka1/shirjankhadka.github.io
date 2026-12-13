@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-04",
- "session_date": "2026-12-04",
+ "generated_at": "2026-12-11",
+ "session_date": "2026-12-11",
  "kind": "predictive-diagnostics",
  "note": "Educational diagnostics from Nepse Decode's own signal/outcome ledgers. Track records are historical measurements, not predictions or calls. warning_hit_probability is a model score validated out-of-sample (VAL->OOS AUC 0.69; top-tercile precision 51.5% vs 34.2% base) \u2014 evidence, not a guarantee. DIST_STALL is an experimental evidence-only flag (weight 0).",
  "class_track_records": {
   "signals:momentum": {
    "n_firings": 500,
    "n_resolved": 500,
-   "success_rate": 0.298,
+   "success_rate": 0.294,
    "by_era": {
     "IS": {
-     "n": 250,
-     "success_rate": 0.364
+     "n": 247,
+     "success_rate": 0.3603238866396761
     },
     "VAL": {
-     "n": 111,
-     "success_rate": 0.35135135135135137
+     "n": 112,
+     "success_rate": 0.3482142857142857
     },
     "OOS": {
-     "n": 139,
-     "success_rate": 0.1366906474820144
+     "n": 141,
+     "success_rate": 0.1347517730496454
     }
    }
   },
   "signals:reversal": {
-   "n_firings": 257,
-   "n_resolved": 257,
-   "success_rate": 0.45525291828793774,
+   "n_firings": 260,
+   "n_resolved": 260,
+   "success_rate": 0.45,
    "by_era": {
     "IS": {
      "n": 148,
@@ -37,15 +37,15 @@
      "success_rate": 0.6896551724137931
     },
     "OOS": {
-     "n": 80,
-     "success_rate": 0.425
+     "n": 83,
+     "success_rate": 0.40963855421686746
     }
    }
   },
   "signals:trend-relay": {
-   "n_firings": 393,
-   "n_resolved": 393,
-   "success_rate": 0.3155216284987277,
+   "n_firings": 397,
+   "n_resolved": 397,
+   "success_rate": 0.3148614609571788,
    "by_era": {
     "IS": {
      "n": 243,
@@ -56,8 +56,8 @@
      "success_rate": 0.43333333333333335
     },
     "OOS": {
-     "n": 90,
-     "success_rate": 0.1111111111111111
+     "n": 94,
+     "success_rate": 0.11702127659574468
     }
    }
   },
@@ -77,24 +77,24 @@
    }
   },
   "verdicts_v2:DISTRIBUTION_WARNING": {
-   "n_firings": 3496,
-   "n_resolved": 3139,
-   "success_rate": 0.2988212806626314,
+   "n_firings": 3497,
+   "n_resolved": 3217,
+   "success_rate": 0.29219769972023624,
    "by_era": {
     "VAL": {
      "n": 2149,
      "success_rate": 0.30200093066542577
     },
     "OOS": {
-     "n": 990,
-     "success_rate": 0.2919191919191919
+     "n": 1068,
+     "success_rate": 0.27247191011235955
     }
    }
   },
   "verdicts_v2:DIST_STALL": {
    "n_firings": 2616,
-   "n_resolved": 2611,
-   "success_rate": 0.32171581769436997,
+   "n_resolved": 2612,
+   "success_rate": 0.3215926493108729,
    "by_era": {
     "IS": {
      "n": 1844,
@@ -105,30 +105,30 @@
      "success_rate": 0.28017883755588674
     },
     "OOS": {
-     "n": 96,
-     "success_rate": 0.625
+     "n": 97,
+     "success_rate": 0.6185567010309279
     }
    }
   },
   "verdicts_v2:ELEVATED_RISK": {
-   "n_firings": 165,
-   "n_resolved": 48,
-   "success_rate": 0.125,
+   "n_firings": 169,
+   "n_resolved": 58,
+   "success_rate": 0.22413793103448276,
    "by_era": {
     "OOS": {
-     "n": 48,
-     "success_rate": 0.125
+     "n": 58,
+     "success_rate": 0.22413793103448276
     }
    }
   },
   "verdicts_v2:EXHAUSTION_RISK": {
    "n_firings": 100,
-   "n_resolved": 93,
-   "success_rate": 0.5913978494623656,
+   "n_resolved": 97,
+   "success_rate": 0.5670103092783505,
    "by_era": {
     "OOS": {
-     "n": 93,
-     "success_rate": 0.5913978494623656
+     "n": 97,
+     "success_rate": 0.5670103092783505
     }
    }
   }
@@ -136,31 +136,35 @@
  "sector_track_records": {
   "signals:momentum": {
    "Hydropower": {
-    "n": 152,
-    "success_rate": 0.34210526315789475
+    "n": 155,
+    "success_rate": 0.3419354838709677
    },
    "Manufacturing And Processing": {
-    "n": 27,
-    "success_rate": 0.3333333333333333
+    "n": 28,
+    "success_rate": 0.32142857142857145
    },
    "Microfinance": {
-    "n": 110,
-    "success_rate": 0.2727272727272727
+    "n": 111,
+    "success_rate": 0.27927927927927926
    },
    "Banking": {
-    "n": 55,
-    "success_rate": 0.34545454545454546
+    "n": 51,
+    "success_rate": 0.3333333333333333
    },
    "Finance": {
-    "n": 37,
-    "success_rate": 0.24324324324324326
+    "n": 36,
+    "success_rate": 0.25
    },
    "Development Bank": {
-    "n": 25,
-    "success_rate": 0.36
+    "n": 26,
+    "success_rate": 0.3076923076923077
    }
   },
   "signals:reversal": {
+   "Hydropower": {
+    "n": 64,
+    "success_rate": 0.390625
+   },
    "Microfinance": {
     "n": 71,
     "success_rate": 0.4507042253521127
@@ -169,10 +173,6 @@
     "n": 53,
     "success_rate": 0.5094339622641509
    },
-   "Hydropower": {
-    "n": 57,
-    "success_rate": 0.43859649122807015
-   },
    "Non Life Insurance": {
     "n": 26,
     "success_rate": 0.3076923076923077
@@ -180,8 +180,8 @@
   },
   "signals:trend-relay": {
    "Hydropower": {
-    "n": 105,
-    "success_rate": 0.3523809523809524
+    "n": 111,
+    "success_rate": 0.34234234234234234
    },
    "Microfinance": {
     "n": 93,
@@ -216,16 +216,16 @@
     "success_rate": 0.256198347107438
    },
    "Hydropower": {
-    "n": 1343,
-    "success_rate": 0.2851824274013403
+    "n": 1381,
+    "success_rate": 0.278059377262853
    },
    "Finance": {
     "n": 199,
     "success_rate": 0.4020100502512563
    },
    "Investment": {
-    "n": 88,
-    "success_rate": 0.36363636363636365
+    "n": 90,
+    "success_rate": 0.35555555555555557
    },
    "Hotels And Tourism": {
     "n": 60,
@@ -236,12 +236,12 @@
     "success_rate": 0.34
    },
    "Banking": {
-    "n": 333,
-    "success_rate": 0.24024024024024024
+    "n": 365,
+    "success_rate": 0.2191780821917808
    },
    "Manufacturing And Processing": {
-    "n": 108,
-    "success_rate": 0.4444444444444444
+    "n": 110,
+    "success_rate": 0.43636363636363634
    },
    "Non Life Insurance": {
     "n": 126,
@@ -252,8 +252,8 @@
     "success_rate": 0.4489795918367347
    },
    "Development Bank": {
-    "n": 99,
-    "success_rate": 0.40404040404040403
+    "n": 102,
+    "success_rate": 0.4019607843137255
    }
   },
   "verdicts_v2:DIST_STALL": {
@@ -266,8 +266,8 @@
     "success_rate": 0.3878787878787879
    },
    "Hydropower": {
-    "n": 811,
-    "success_rate": 0.344019728729963
+    "n": 812,
+    "success_rate": 0.3435960591133005
    },
    "Life Insurance": {
     "n": 108,
@@ -300,14 +300,14 @@
   },
   "verdicts_v2:ELEVATED_RISK": {
    "Hydropower": {
-    "n": 46,
-    "success_rate": 0.10869565217391304
+    "n": 56,
+    "success_rate": 0.21428571428571427
    }
   },
   "verdicts_v2:EXHAUSTION_RISK": {
    "Hydropower": {
-    "n": 34,
-    "success_rate": 0.5882352941176471
+    "n": 38,
+    "success_rate": 0.5263157894736842
    }
   }
  },
@@ -318,46 +318,46 @@
    "rule": "F1_regime_bear",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 209,
+   "n_skipped": 204,
    "base": {
     "IS": {
-     "n": 250,
-     "win_rate": 0.364,
-     "mean_pnl_pct": 0.05472747894031202
+     "n": 247,
+     "win_rate": 0.3603238866396761,
+     "mean_pnl_pct": 0.05397447767149207
     },
     "VAL": {
-     "n": 111,
-     "win_rate": 0.35135135135135137,
-     "mean_pnl_pct": 0.042118192837149404
+     "n": 112,
+     "win_rate": 0.3482142857142857,
+     "mean_pnl_pct": 0.0352501369857013
     },
     "OOS": {
-     "n": 137,
-     "win_rate": 0.1386861313868613,
-     "mean_pnl_pct": -0.04528151837539009
+     "n": 139,
+     "win_rate": 0.1366906474820144,
+     "mean_pnl_pct": -0.04660127138452645
     }
    },
    "kept": {
     "IS": {
-     "n": 128,
-     "win_rate": 0.3671875,
-     "mean_pnl_pct": 0.04490084045576313
+     "n": 130,
+     "win_rate": 0.36923076923076925,
+     "mean_pnl_pct": 0.04447519226586972
     },
     "VAL": {
-     "n": 105,
-     "win_rate": 0.34285714285714286,
-     "mean_pnl_pct": 0.04139299188439932
+     "n": 106,
+     "win_rate": 0.33962264150943394,
+     "mean_pnl_pct": 0.03414301967298951
     },
     "OOS": {
-     "n": 56,
-     "win_rate": 0.17857142857142858,
-     "mean_pnl_pct": -0.05020562506338179
+     "n": 58,
+     "win_rate": 0.1724137931034483,
+     "mean_pnl_pct": -0.053198684767643056
     }
    },
-   "oos_mean_gain_pp": -0.4924106687991703,
+   "oos_mean_gain_pp": -0.6597413383116604,
    "era_degradation_pp": [
     [
      "IS",
-     -0.9826638484548886
+     -0.9499285405622351
     ]
    ],
    "status": "REJECTED",
@@ -368,23 +368,23 @@
    "type": "signal_filter",
    "rule": "F1_regime_bear",
    "scope": "trend-relay",
-   "n_total": 392,
-   "n_skipped": 171,
+   "n_total": 396,
+   "n_skipped": 174,
    "base": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311117822594
+     "mean_pnl_pct": 0.06428311166403712
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.05695729476927924
+     "mean_pnl_pct": 0.056957294449193195
     },
     "OOS": {
-     "n": 89,
-     "win_rate": 0.11235955056179775,
-     "mean_pnl_pct": -0.04108643573774988
+     "n": 93,
+     "win_rate": 0.11827956989247312,
+     "mean_pnl_pct": -0.04184305654286306
     }
    },
    "kept": {
@@ -396,15 +396,15 @@
     "VAL": {
      "n": 54,
      "win_rate": 0.42592592592592593,
-     "mean_pnl_pct": 0.06306370784889419
+     "mean_pnl_pct": 0.06306370749324303
     },
     "OOS": {
-     "n": 38,
-     "win_rate": 0.13157894736842105,
-     "mean_pnl_pct": -0.03487371654606433
+     "n": 39,
+     "win_rate": 0.1282051282051282,
+     "mean_pnl_pct": -0.03748351158634057
     }
    },
-   "oos_mean_gain_pp": 0.6212719191685547,
+   "oos_mean_gain_pp": 0.43595449565224864,
    "era_degradation_pp": [],
    "status": "PASS",
    "reason": "OOS improves, no era degradation, n adequate",
@@ -421,23 +421,23 @@
    "type": "signal_filter",
    "rule": "F1_regime_bear",
    "scope": "reversal",
-   "n_total": 254,
-   "n_skipped": 162,
+   "n_total": 256,
+   "n_skipped": 164,
    "base": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.44155844155844154,
-     "mean_pnl_pct": -0.018086243086238133
+     "n": 79,
+     "win_rate": 0.43037974683544306,
+     "mean_pnl_pct": -0.01883029723773971
     }
    },
    "kept": {
@@ -449,19 +449,19 @@
     "VAL": {
      "n": 26,
      "win_rate": 0.6538461538461539,
-     "mean_pnl_pct": 0.00568468537557711
+     "mean_pnl_pct": 0.005684685012057217
     },
     "OOS": {
      "n": 15,
      "win_rate": 0.4,
-     "mean_pnl_pct": -0.04321852033753729
+     "mean_pnl_pct": -0.04321851727875022
     }
    },
-   "oos_mean_gain_pp": -2.513227725129916,
+   "oos_mean_gain_pp": -2.438822004101051,
    "era_degradation_pp": [
     [
      "VAL",
-     -0.3232001681158634
+     -0.3232001718764139
     ]
    ],
    "status": "REJECTED",
@@ -472,43 +472,43 @@
    "type": "signal_filter",
    "rule": "F1_regime_bear",
    "scope": "POOLED",
-   "n_total": 1144,
+   "n_total": 1150,
    "n_skipped": 542,
    "base": {
     "IS": {
-     "n": 641,
-     "win_rate": 0.37753510140405616,
-     "mean_pnl_pct": 0.044918361431381844
+     "n": 638,
+     "win_rate": 0.3761755485893417,
+     "mean_pnl_pct": 0.04458071478689844
     },
     "VAL": {
-     "n": 200,
-     "win_rate": 0.425,
-     "mean_pnl_pct": 0.041755705078628386
+     "n": 201,
+     "win_rate": 0.4228855721393035,
+     "mean_pnl_pct": 0.03793053196290526
     },
     "OOS": {
-     "n": 303,
-     "win_rate": 0.2079207920792079,
-     "mean_pnl_pct": -0.03713828883078719
+     "n": 311,
+     "win_rate": 0.2057877813504823,
+     "mean_pnl_pct": -0.03812403364217646
     }
    },
    "kept": {
     "IS": {
-     "n": 308,
-     "win_rate": 0.37012987012987014,
-     "mean_pnl_pct": 0.06372244863776594
+     "n": 310,
+     "win_rate": 0.3709677419354839,
+     "mean_pnl_pct": 0.06342252127953965
     },
     "VAL": {
-     "n": 185,
-     "win_rate": 0.41081081081081083,
-     "mean_pnl_pct": 0.042700033467390375
+     "n": 186,
+     "win_rate": 0.40860215053763443,
+     "mean_pnl_pct": 0.03856130161443817
     },
     "OOS": {
-     "n": 109,
-     "win_rate": 0.1926605504587156,
-     "mean_pnl_pct": -0.04389902786571453
+     "n": 112,
+     "win_rate": 0.1875,
+     "mean_pnl_pct": -0.04638980738903421
     }
    },
-   "oos_mean_gain_pp": -0.6760739034927341,
+   "oos_mean_gain_pp": -0.8265773746857753,
    "era_degradation_pp": [],
    "status": "REJECTED",
    "reason": "kept subset does not beat baseline OOS"
@@ -519,42 +519,42 @@
    "rule": "F2_t2_recent",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 190,
+   "n_skipped": 195,
    "base": {
     "IS": {
-     "n": 250,
-     "win_rate": 0.364,
-     "mean_pnl_pct": 0.05472747894031202
+     "n": 247,
+     "win_rate": 0.3603238866396761,
+     "mean_pnl_pct": 0.05397447767149207
     },
     "VAL": {
-     "n": 111,
-     "win_rate": 0.35135135135135137,
-     "mean_pnl_pct": 0.042118192837149404
+     "n": 112,
+     "win_rate": 0.3482142857142857,
+     "mean_pnl_pct": 0.0352501369857013
     },
     "OOS": {
-     "n": 137,
-     "win_rate": 0.1386861313868613,
-     "mean_pnl_pct": -0.04528151837539009
+     "n": 139,
+     "win_rate": 0.1366906474820144,
+     "mean_pnl_pct": -0.04660127138452645
     }
    },
    "kept": {
     "IS": {
-     "n": 144,
-     "win_rate": 0.3472222222222222,
-     "mean_pnl_pct": 0.05602275150574947
+     "n": 138,
+     "win_rate": 0.34057971014492755,
+     "mean_pnl_pct": 0.056214090131696856
     },
     "VAL": {
-     "n": 58,
-     "win_rate": 0.3793103448275862,
-     "mean_pnl_pct": 0.08285736284967558
+     "n": 59,
+     "win_rate": 0.3728813559322034,
+     "mean_pnl_pct": 0.07255137307262914
     },
     "OOS": {
      "n": 106,
      "win_rate": 0.16037735849056603,
-     "mean_pnl_pct": -0.03480945997849243
+     "mean_pnl_pct": -0.03480945990346242
     }
    },
-   "oos_mean_gain_pp": 1.047205839689766,
+   "oos_mean_gain_pp": 1.1791811481064034,
    "era_degradation_pp": [],
    "status": "PASS",
    "reason": "OOS improves, no era degradation, n adequate",
@@ -571,43 +571,43 @@
    "type": "signal_filter",
    "rule": "F2_t2_recent",
    "scope": "trend-relay",
-   "n_total": 392,
-   "n_skipped": 118,
+   "n_total": 396,
+   "n_skipped": 119,
    "base": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311117822594
+     "mean_pnl_pct": 0.06428311166403712
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.05695729476927924
+     "mean_pnl_pct": 0.056957294449193195
     },
     "OOS": {
-     "n": 89,
-     "win_rate": 0.11235955056179775,
-     "mean_pnl_pct": -0.04108643573774988
+     "n": 93,
+     "win_rate": 0.11827956989247312,
+     "mean_pnl_pct": -0.04184305654286306
     }
    },
    "kept": {
     "IS": {
      "n": 162,
      "win_rate": 0.345679012345679,
-     "mean_pnl_pct": 0.06676547508923202
+     "mean_pnl_pct": 0.06676547553723215
     },
     "VAL": {
      "n": 41,
      "win_rate": 0.3902439024390244,
-     "mean_pnl_pct": 0.05670727956652931
+     "mean_pnl_pct": 0.05670727909811072
     },
     "OOS": {
-     "n": 71,
-     "win_rate": 0.1267605633802817,
-     "mean_pnl_pct": -0.03696791027979531
+     "n": 74,
+     "win_rate": 0.13513513513513514,
+     "mean_pnl_pct": -0.03679428871376096
     }
    },
-   "oos_mean_gain_pp": 0.4118525457954568,
+   "oos_mean_gain_pp": 0.5048767829102095,
    "era_degradation_pp": [],
    "status": "PASS",
    "reason": "OOS improves, no era degradation, n adequate",
@@ -624,43 +624,43 @@
    "type": "signal_filter",
    "rule": "F2_t2_recent",
    "scope": "reversal",
-   "n_total": 254,
+   "n_total": 256,
    "n_skipped": 4,
    "base": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.44155844155844154,
-     "mean_pnl_pct": -0.018086243086238133
+     "n": 79,
+     "win_rate": 0.43037974683544306,
+     "mean_pnl_pct": -0.01883029723773971
     }
    },
    "kept": {
     "IS": {
      "n": 147,
      "win_rate": 0.4217687074829932,
-     "mean_pnl_pct": -0.003988792109107505
+     "mean_pnl_pct": -0.0039887921860272835
     },
     "VAL": {
      "n": 28,
      "win_rate": 0.7142857142857143,
-     "mean_pnl_pct": 0.014233564357070632
+     "mean_pnl_pct": 0.014233564019516446
     },
     "OOS": {
-     "n": 75,
-     "win_rate": 0.44,
-     "mean_pnl_pct": -0.020111698617833046
+     "n": 77,
+     "win_rate": 0.42857142857142855,
+     "mean_pnl_pct": -0.020822469616604916
     }
    },
-   "oos_mean_gain_pp": -0.2025455531594913,
+   "oos_mean_gain_pp": -0.19921723788652068,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "insufficient evidence \u2014 the rule fires on only 4 archived trades; a PASS/REJECT on that count would be noise"
@@ -670,51 +670,51 @@
    "type": "signal_filter",
    "rule": "F2_t2_recent",
    "scope": "POOLED",
-   "n_total": 1144,
-   "n_skipped": 312,
+   "n_total": 1150,
+   "n_skipped": 318,
    "base": {
     "IS": {
-     "n": 641,
-     "win_rate": 0.37753510140405616,
-     "mean_pnl_pct": 0.044918361431381844
+     "n": 638,
+     "win_rate": 0.3761755485893417,
+     "mean_pnl_pct": 0.04458071478689844
     },
     "VAL": {
-     "n": 200,
-     "win_rate": 0.425,
-     "mean_pnl_pct": 0.041755705078628386
+     "n": 201,
+     "win_rate": 0.4228855721393035,
+     "mean_pnl_pct": 0.03793053196290526
     },
     "OOS": {
-     "n": 303,
-     "win_rate": 0.2079207920792079,
-     "mean_pnl_pct": -0.03713828883078719
+     "n": 311,
+     "win_rate": 0.2057877813504823,
+     "mean_pnl_pct": -0.03812403364217646
     }
    },
    "kept": {
     "IS": {
-     "n": 453,
-     "win_rate": 0.3708609271523179,
-     "mean_pnl_pct": 0.04039057558773666
+     "n": 447,
+     "win_rate": 0.3691275167785235,
+     "mean_pnl_pct": 0.04023981884532386
     },
     "VAL": {
-     "n": 127,
-     "win_rate": 0.4566929133858268,
-     "mean_pnl_pct": 0.059285553618164295
+     "n": 128,
+     "win_rate": 0.453125,
+     "mean_pnl_pct": 0.0547192909910478
     },
     "OOS": {
-     "n": 252,
-     "win_rate": 0.23412698412698413,
-     "mean_pnl_pct": -0.031043261047314058
+     "n": 257,
+     "win_rate": 0.23346303501945526,
+     "mean_pnl_pct": -0.031190312354334265
     }
    },
-   "oos_mean_gain_pp": 0.6095027783473129,
+   "oos_mean_gain_pp": 0.6933721287842195,
    "era_degradation_pp": [
     [
      "IS",
-     -0.4527785843645181
+     -0.43408959415745796
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but IS degrades -0.45pp"
+   "reason": "OOS improves but IS degrades -0.43pp"
   },
   {
    "id": "F3_lockin_near@momentum",
@@ -725,36 +725,36 @@
    "n_skipped": 0,
    "base": {
     "IS": {
-     "n": 250,
-     "win_rate": 0.364,
-     "mean_pnl_pct": 0.05472747894031202
+     "n": 247,
+     "win_rate": 0.3603238866396761,
+     "mean_pnl_pct": 0.05397447767149207
     },
     "VAL": {
-     "n": 111,
-     "win_rate": 0.35135135135135137,
-     "mean_pnl_pct": 0.042118192837149404
+     "n": 112,
+     "win_rate": 0.3482142857142857,
+     "mean_pnl_pct": 0.0352501369857013
     },
     "OOS": {
-     "n": 137,
-     "win_rate": 0.1386861313868613,
-     "mean_pnl_pct": -0.04528151837539009
+     "n": 139,
+     "win_rate": 0.1366906474820144,
+     "mean_pnl_pct": -0.04660127138452645
     }
    },
    "kept": {
     "IS": {
-     "n": 250,
-     "win_rate": 0.364,
-     "mean_pnl_pct": 0.05472747894031202
+     "n": 247,
+     "win_rate": 0.3603238866396761,
+     "mean_pnl_pct": 0.05397447767149207
     },
     "VAL": {
-     "n": 111,
-     "win_rate": 0.35135135135135137,
-     "mean_pnl_pct": 0.042118192837149404
+     "n": 112,
+     "win_rate": 0.3482142857142857,
+     "mean_pnl_pct": 0.0352501369857013
     },
     "OOS": {
-     "n": 137,
-     "win_rate": 0.1386861313868613,
-     "mean_pnl_pct": -0.04528151837539009
+     "n": 139,
+     "win_rate": 0.1366906474820144,
+     "mean_pnl_pct": -0.04660127138452645
     }
    },
    "oos_mean_gain_pp": 0.0,
@@ -767,43 +767,43 @@
    "type": "signal_filter",
    "rule": "F3_lockin_near",
    "scope": "trend-relay",
-   "n_total": 392,
+   "n_total": 396,
    "n_skipped": 2,
    "base": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311117822594
+     "mean_pnl_pct": 0.06428311166403712
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.05695729476927924
+     "mean_pnl_pct": 0.056957294449193195
     },
     "OOS": {
-     "n": 89,
-     "win_rate": 0.11235955056179775,
-     "mean_pnl_pct": -0.04108643573774988
+     "n": 93,
+     "win_rate": 0.11827956989247312,
+     "mean_pnl_pct": -0.04184305654286306
     }
    },
    "kept": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311117822594
+     "mean_pnl_pct": 0.06428311166403712
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.05695729476927924
+     "mean_pnl_pct": 0.056957294449193195
     },
     "OOS": {
-     "n": 87,
-     "win_rate": 0.11494252873563218,
-     "mean_pnl_pct": -0.04049539923623882
+     "n": 91,
+     "win_rate": 0.12087912087912088,
+     "mean_pnl_pct": -0.04129462869647586
     }
    },
-   "oos_mean_gain_pp": 0.0591036501511058,
+   "oos_mean_gain_pp": 0.05484278463871936,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "insufficient evidence \u2014 the rule fires on only 2 archived trades; a PASS/REJECT on that count would be noise"
@@ -813,43 +813,43 @@
    "type": "signal_filter",
    "rule": "F3_lockin_near",
    "scope": "reversal",
-   "n_total": 254,
+   "n_total": 256,
    "n_skipped": 1,
    "base": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.44155844155844154,
-     "mean_pnl_pct": -0.018086243086238133
+     "n": 79,
+     "win_rate": 0.43037974683544306,
+     "mean_pnl_pct": -0.01883029723773971
     }
    },
    "kept": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 76,
-     "win_rate": 0.4473684210526316,
-     "mean_pnl_pct": -0.01600382926827372
+     "n": 78,
+     "win_rate": 0.4358974358974359,
+     "mean_pnl_pct": -0.016810817801665427
     }
    },
-   "oos_mean_gain_pp": 0.2082413817964413,
+   "oos_mean_gain_pp": 0.20194794360742818,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "insufficient evidence \u2014 the rule fires on only 1 archived trades; a PASS/REJECT on that count would be noise"
@@ -859,43 +859,43 @@
    "type": "signal_filter",
    "rule": "F3_lockin_near",
    "scope": "POOLED",
-   "n_total": 1144,
+   "n_total": 1150,
    "n_skipped": 3,
    "base": {
     "IS": {
-     "n": 641,
-     "win_rate": 0.37753510140405616,
-     "mean_pnl_pct": 0.044918361431381844
+     "n": 638,
+     "win_rate": 0.3761755485893417,
+     "mean_pnl_pct": 0.04458071478689844
     },
     "VAL": {
-     "n": 200,
-     "win_rate": 0.425,
-     "mean_pnl_pct": 0.041755705078628386
+     "n": 201,
+     "win_rate": 0.4228855721393035,
+     "mean_pnl_pct": 0.03793053196290526
     },
     "OOS": {
-     "n": 303,
-     "win_rate": 0.2079207920792079,
-     "mean_pnl_pct": -0.03713828883078719
+     "n": 311,
+     "win_rate": 0.2057877813504823,
+     "mean_pnl_pct": -0.03812403364217646
     }
    },
    "kept": {
     "IS": {
-     "n": 641,
-     "win_rate": 0.37753510140405616,
-     "mean_pnl_pct": 0.044918361431381844
+     "n": 638,
+     "win_rate": 0.3761755485893417,
+     "mean_pnl_pct": 0.04458071478689844
     },
     "VAL": {
-     "n": 200,
-     "win_rate": 0.425,
-     "mean_pnl_pct": 0.041755705078628386
+     "n": 201,
+     "win_rate": 0.4228855721393035,
+     "mean_pnl_pct": 0.03793053196290526
     },
     "OOS": {
-     "n": 300,
-     "win_rate": 0.21,
-     "mean_pnl_pct": -0.0364765292512334
+     "n": 308,
+     "win_rate": 0.2077922077922078,
+     "mean_pnl_pct": -0.03748906403363112
     }
    },
-   "oos_mean_gain_pp": 0.06617595795537848,
+   "oos_mean_gain_pp": 0.06349696085453382,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "insufficient evidence \u2014 the rule fires on only 3 archived trades; a PASS/REJECT on that count would be noise"
@@ -909,47 +909,47 @@
    "n_skipped": 76,
    "base": {
     "IS": {
-     "n": 250,
-     "win_rate": 0.364,
-     "mean_pnl_pct": 0.05472747894031202
+     "n": 247,
+     "win_rate": 0.3603238866396761,
+     "mean_pnl_pct": 0.05397447767149207
     },
     "VAL": {
-     "n": 111,
-     "win_rate": 0.35135135135135137,
-     "mean_pnl_pct": 0.042118192837149404
+     "n": 112,
+     "win_rate": 0.3482142857142857,
+     "mean_pnl_pct": 0.0352501369857013
     },
     "OOS": {
-     "n": 137,
-     "win_rate": 0.1386861313868613,
-     "mean_pnl_pct": -0.04528151837539009
+     "n": 139,
+     "win_rate": 0.1366906474820144,
+     "mean_pnl_pct": -0.04660127138452645
     }
    },
    "kept": {
     "IS": {
-     "n": 206,
-     "win_rate": 0.3592233009708738,
-     "mean_pnl_pct": 0.05139347772039814
+     "n": 204,
+     "win_rate": 0.35784313725490197,
+     "mean_pnl_pct": 0.051289237919915374
     },
     "VAL": {
      "n": 103,
      "win_rate": 0.3592233009708738,
-     "mean_pnl_pct": 0.03874689276360172
+     "mean_pnl_pct": 0.03192976982929671
     },
     "OOS": {
-     "n": 113,
-     "win_rate": 0.1415929203539823,
-     "mean_pnl_pct": -0.04770703447846363
+     "n": 115,
+     "win_rate": 0.1391304347826087,
+     "mean_pnl_pct": -0.049260031313801106
     }
    },
-   "oos_mean_gain_pp": -0.24255161030735453,
+   "oos_mean_gain_pp": -0.2658759929274654,
    "era_degradation_pp": [
     [
      "VAL",
-     -0.3371300073547683
+     -0.33203671564045883
     ],
     [
      "IS",
-     -0.3334001219913882
+     -0.26852397515766957
     ]
    ],
    "status": "REJECTED",
@@ -960,47 +960,47 @@
    "type": "signal_filter",
    "rule": "F4_thin_turnover",
    "scope": "trend-relay",
-   "n_total": 392,
-   "n_skipped": 74,
+   "n_total": 396,
+   "n_skipped": 75,
    "base": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311117822594
+     "mean_pnl_pct": 0.06428311166403712
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.05695729476927924
+     "mean_pnl_pct": 0.056957294449193195
     },
     "OOS": {
-     "n": 89,
-     "win_rate": 0.11235955056179775,
-     "mean_pnl_pct": -0.04108643573774988
+     "n": 93,
+     "win_rate": 0.11827956989247312,
+     "mean_pnl_pct": -0.04184305654286306
     }
    },
    "kept": {
     "IS": {
      "n": 181,
      "win_rate": 0.3370165745856354,
-     "mean_pnl_pct": 0.043636887776359615
+     "mean_pnl_pct": 0.04363688842858125
     },
     "VAL": {
      "n": 58,
      "win_rate": 0.4482758620689655,
-     "mean_pnl_pct": 0.06082718731719516
+     "mean_pnl_pct": 0.06082718698607166
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.11392405063291139,
-     "mean_pnl_pct": -0.03996574804797371
+     "n": 82,
+     "win_rate": 0.12195121951219512,
+     "mean_pnl_pct": -0.04064338484365587
     }
    },
-   "oos_mean_gain_pp": 0.11206876897761689,
+   "oos_mean_gain_pp": 0.11996716992071846,
    "era_degradation_pp": [
     [
      "IS",
-     -2.064622340186632
+     -2.0646223235455867
     ]
    ],
    "status": "STAGED",
@@ -1011,47 +1011,47 @@
    "type": "signal_filter",
    "rule": "F4_thin_turnover",
    "scope": "reversal",
-   "n_total": 254,
-   "n_skipped": 69,
+   "n_total": 256,
+   "n_skipped": 71,
    "base": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.44155844155844154,
-     "mean_pnl_pct": -0.018086243086238133
+     "n": 79,
+     "win_rate": 0.43037974683544306,
+     "mean_pnl_pct": -0.01883029723773971
     }
    },
    "kept": {
     "IS": {
      "n": 100,
      "win_rate": 0.45,
-     "mean_pnl_pct": 0.0006723177384823226
+     "mean_pnl_pct": 0.0006723176254102475
     },
     "VAL": {
      "n": 24,
      "win_rate": 0.625,
-     "mean_pnl_pct": 0.0027575337282355456
+     "mean_pnl_pct": 0.0027575333344223274
     },
     "OOS": {
      "n": 61,
      "win_rate": 0.4098360655737705,
-     "mean_pnl_pct": -0.023839813996423015
+     "mean_pnl_pct": -0.023839813488450236
     }
    },
-   "oos_mean_gain_pp": -0.5753570910184882,
+   "oos_mean_gain_pp": -0.5009516250710527,
    "era_degradation_pp": [
     [
      "VAL",
-     -0.6159153328500198
+     -0.6159153396399029
     ]
    ],
    "status": "REJECTED",
@@ -1062,47 +1062,47 @@
    "type": "signal_filter",
    "rule": "F4_thin_turnover",
    "scope": "POOLED",
-   "n_total": 1144,
-   "n_skipped": 219,
+   "n_total": 1150,
+   "n_skipped": 222,
    "base": {
     "IS": {
-     "n": 641,
-     "win_rate": 0.37753510140405616,
-     "mean_pnl_pct": 0.044918361431381844
+     "n": 638,
+     "win_rate": 0.3761755485893417,
+     "mean_pnl_pct": 0.04458071478689844
     },
     "VAL": {
-     "n": 200,
-     "win_rate": 0.425,
-     "mean_pnl_pct": 0.041755705078628386
+     "n": 201,
+     "win_rate": 0.4228855721393035,
+     "mean_pnl_pct": 0.03793053196290526
     },
     "OOS": {
-     "n": 303,
-     "win_rate": 0.2079207920792079,
-     "mean_pnl_pct": -0.03713828883078719
+     "n": 311,
+     "win_rate": 0.2057877813504823,
+     "mean_pnl_pct": -0.03812403364217646
     }
    },
    "kept": {
     "IS": {
-     "n": 487,
-     "win_rate": 0.36960985626283366,
-     "mean_pnl_pct": 0.038095615753123896
+     "n": 485,
+     "win_rate": 0.36907216494845363,
+     "mean_pnl_pct": 0.03799693423459169
     },
     "VAL": {
      "n": 185,
      "win_rate": 0.42162162162162165,
-     "mean_pnl_pct": 0.04100047366770785
+     "mean_pnl_pct": 0.03720499425749111
     },
     "OOS": {
-     "n": 253,
-     "win_rate": 0.1976284584980237,
-     "mean_pnl_pct": -0.03953524761121785
+     "n": 258,
+     "win_rate": 0.19767441860465115,
+     "mean_pnl_pct": -0.040511200701792136
     }
    },
-   "oos_mean_gain_pp": -0.23969587804306622,
+   "oos_mean_gain_pp": -0.2387167059615676,
    "era_degradation_pp": [
     [
      "IS",
-     -0.6822745678257948
+     -0.6583780552306753
     ]
    ],
    "status": "REJECTED",
@@ -1114,101 +1114,101 @@
    "rule": "F5_breadth_low",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 119,
+   "n_skipped": 120,
    "base": {
     "IS": {
-     "n": 250,
-     "win_rate": 0.364,
-     "mean_pnl_pct": 0.05472747894031202
+     "n": 247,
+     "win_rate": 0.3603238866396761,
+     "mean_pnl_pct": 0.05397447767149207
     },
     "VAL": {
-     "n": 111,
-     "win_rate": 0.35135135135135137,
-     "mean_pnl_pct": 0.042118192837149404
+     "n": 112,
+     "win_rate": 0.3482142857142857,
+     "mean_pnl_pct": 0.0352501369857013
     },
     "OOS": {
-     "n": 137,
-     "win_rate": 0.1386861313868613,
-     "mean_pnl_pct": -0.04528151837539009
+     "n": 139,
+     "win_rate": 0.1366906474820144,
+     "mean_pnl_pct": -0.04660127138452645
     }
    },
    "kept": {
     "IS": {
-     "n": 214,
-     "win_rate": 0.37383177570093457,
-     "mean_pnl_pct": 0.04573114837280811
+     "n": 211,
+     "win_rate": 0.3696682464454976,
+     "mean_pnl_pct": 0.0447217628054619
     },
     "VAL": {
-     "n": 85,
-     "win_rate": 0.3176470588235294,
-     "mean_pnl_pct": 0.02700950537452481
+     "n": 86,
+     "win_rate": 0.313953488372093,
+     "mean_pnl_pct": 0.018240742957088007
     },
     "OOS": {
-     "n": 80,
-     "win_rate": 0.175,
-     "mean_pnl_pct": -0.03499409217788883
+     "n": 81,
+     "win_rate": 0.1728395061728395,
+     "mean_pnl_pct": -0.03624917460965286
     }
    },
-   "oos_mean_gain_pp": 1.0287426197501253,
+   "oos_mean_gain_pp": 1.0352096774873594,
    "era_degradation_pp": [
     [
      "VAL",
-     -1.5108687462624595
+     -1.7009394028613294
     ],
     [
      "IS",
-     -0.8996330567503908
+     -0.9252714866030174
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but VAL degrades -1.51pp; IS degrades -0.90pp"
+   "reason": "OOS improves but VAL degrades -1.70pp; IS degrades -0.93pp"
   },
   {
    "id": "F5_breadth_low@trend-relay",
    "type": "signal_filter",
    "rule": "F5_breadth_low",
    "scope": "trend-relay",
-   "n_total": 392,
+   "n_total": 396,
    "n_skipped": 71,
    "base": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311117822594
+     "mean_pnl_pct": 0.06428311166403712
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.05695729476927924
+     "mean_pnl_pct": 0.056957294449193195
     },
     "OOS": {
-     "n": 89,
-     "win_rate": 0.11235955056179775,
-     "mean_pnl_pct": -0.04108643573774988
+     "n": 93,
+     "win_rate": 0.11827956989247312,
+     "mean_pnl_pct": -0.04184305654286306
     }
    },
    "kept": {
     "IS": {
      "n": 213,
      "win_rate": 0.3615023474178404,
-     "mean_pnl_pct": 0.06125390579742519
+     "mean_pnl_pct": 0.061253906010928005
     },
     "VAL": {
      "n": 48,
      "win_rate": 0.4375,
-     "mean_pnl_pct": 0.07190572700696835
+     "mean_pnl_pct": 0.0719057266068608
     },
     "OOS": {
-     "n": 60,
-     "win_rate": 0.11666666666666667,
-     "mean_pnl_pct": -0.03669904522212554
+     "n": 64,
+     "win_rate": 0.125,
+     "mean_pnl_pct": -0.03807272173678215
     }
    },
-   "oos_mean_gain_pp": 0.438739051562434,
+   "oos_mean_gain_pp": 0.3770334806080904,
    "era_degradation_pp": [
     [
      "IS",
-     -0.3029205380800745
+     -0.30292056531091155
     ]
    ],
    "status": "STAGED",
@@ -1219,23 +1219,23 @@
    "type": "signal_filter",
    "rule": "F5_breadth_low",
    "scope": "reversal",
-   "n_total": 254,
+   "n_total": 256,
    "n_skipped": 197,
    "base": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.44155844155844154,
-     "mean_pnl_pct": -0.018086243086238133
+     "n": 79,
+     "win_rate": 0.43037974683544306,
+     "mean_pnl_pct": -0.01883029723773971
     }
    },
    "kept": {
@@ -1247,23 +1247,23 @@
     "VAL": {
      "n": 13,
      "win_rate": 0.5384615384615384,
-     "mean_pnl_pct": -0.015018760079569133
+     "mean_pnl_pct": -0.01501876040533363
     },
     "OOS": {
-     "n": 10,
-     "win_rate": 0.3,
-     "mean_pnl_pct": -0.048408922469023195
+     "n": 12,
+     "win_rate": 0.25,
+     "mean_pnl_pct": -0.04825349829585505
     }
    },
-   "oos_mean_gain_pp": -3.032267938278506,
+   "oos_mean_gain_pp": -2.942320105811534,
    "era_degradation_pp": [
     [
      "VAL",
-     -2.3935447136304875
+     -2.393544713615499
     ],
     [
      "IS",
-     -3.212079675731587
+     -3.2120796680915817
     ]
    ],
    "status": "REJECTED",
@@ -1274,51 +1274,51 @@
    "type": "signal_filter",
    "rule": "F5_breadth_low",
    "scope": "POOLED",
-   "n_total": 1144,
-   "n_skipped": 387,
+   "n_total": 1150,
+   "n_skipped": 388,
    "base": {
     "IS": {
-     "n": 641,
-     "win_rate": 0.37753510140405616,
-     "mean_pnl_pct": 0.044918361431381844
+     "n": 638,
+     "win_rate": 0.3761755485893417,
+     "mean_pnl_pct": 0.04458071478689844
     },
     "VAL": {
-     "n": 200,
-     "win_rate": 0.425,
-     "mean_pnl_pct": 0.041755705078628386
+     "n": 201,
+     "win_rate": 0.4228855721393035,
+     "mean_pnl_pct": 0.03793053196290526
     },
     "OOS": {
-     "n": 303,
-     "win_rate": 0.2079207920792079,
-     "mean_pnl_pct": -0.03713828883078719
+     "n": 311,
+     "win_rate": 0.2057877813504823,
+     "mean_pnl_pct": -0.03812403364217646
     }
    },
    "kept": {
     "IS": {
-     "n": 461,
-     "win_rate": 0.3644251626898048,
-     "mean_pnl_pct": 0.04690733044830829
+     "n": 458,
+     "win_rate": 0.3624454148471616,
+     "mean_pnl_pct": 0.04645001218846669
     },
     "VAL": {
-     "n": 146,
-     "win_rate": 0.3767123287671233,
-     "mean_pnl_pct": 0.03802766419270337
+     "n": 147,
+     "win_rate": 0.3741496598639456,
+     "mean_pnl_pct": 0.03282268630047313
     },
     "OOS": {
-     "n": 150,
-     "win_rate": 0.16,
-     "mean_pnl_pct": -0.03657039541499247
+     "n": 157,
+     "win_rate": 0.1592356687898089,
+     "mean_pnl_pct": -0.037910059325389815
     }
    },
-   "oos_mean_gain_pp": 0.0567893415794718,
+   "oos_mean_gain_pp": 0.021397431678664425,
    "era_degradation_pp": [
     [
      "VAL",
-     -0.3728040885925016
+     -0.510784566243213
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but VAL degrades -0.37pp"
+   "reason": "OOS improves but VAL degrades -0.51pp"
   },
   {
    "id": "F6_rsi_hot@momentum",
@@ -1326,93 +1326,93 @@
    "rule": "F6_rsi_hot",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 53,
+   "n_skipped": 55,
    "base": {
     "IS": {
-     "n": 250,
-     "win_rate": 0.364,
-     "mean_pnl_pct": 0.05472747894031202
+     "n": 247,
+     "win_rate": 0.3603238866396761,
+     "mean_pnl_pct": 0.05397447767149207
     },
     "VAL": {
-     "n": 111,
-     "win_rate": 0.35135135135135137,
-     "mean_pnl_pct": 0.042118192837149404
+     "n": 112,
+     "win_rate": 0.3482142857142857,
+     "mean_pnl_pct": 0.0352501369857013
     },
     "OOS": {
-     "n": 137,
-     "win_rate": 0.1386861313868613,
-     "mean_pnl_pct": -0.04528151837539009
+     "n": 139,
+     "win_rate": 0.1366906474820144,
+     "mean_pnl_pct": -0.04660127138452645
     }
    },
    "kept": {
     "IS": {
-     "n": 219,
-     "win_rate": 0.3744292237442922,
-     "mean_pnl_pct": 0.059871607313319294
+     "n": 215,
+     "win_rate": 0.3627906976744186,
+     "mean_pnl_pct": 0.05856019566413154
     },
     "VAL": {
      "n": 98,
      "win_rate": 0.32653061224489793,
-     "mean_pnl_pct": 0.023700577689893913
+     "mean_pnl_pct": 0.01753581531718942
     },
     "OOS": {
-     "n": 128,
-     "win_rate": 0.140625,
-     "mean_pnl_pct": -0.04362696308193829
+     "n": 130,
+     "win_rate": 0.13846153846153847,
+     "mean_pnl_pct": -0.04506353830391413
     }
    },
-   "oos_mean_gain_pp": 0.16545552934517996,
+   "oos_mean_gain_pp": 0.15377330806123218,
    "era_degradation_pp": [
     [
      "VAL",
-     -1.841761514725549
+     -1.7714321668511879
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but VAL degrades -1.84pp"
+   "reason": "OOS improves but VAL degrades -1.77pp"
   },
   {
    "id": "F6_rsi_hot@trend-relay",
    "type": "signal_filter",
    "rule": "F6_rsi_hot",
    "scope": "trend-relay",
-   "n_total": 392,
+   "n_total": 396,
    "n_skipped": 48,
    "base": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311117822594
+     "mean_pnl_pct": 0.06428311166403712
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.05695729476927924
+     "mean_pnl_pct": 0.056957294449193195
     },
     "OOS": {
-     "n": 89,
-     "win_rate": 0.11235955056179775,
-     "mean_pnl_pct": -0.04108643573774988
+     "n": 93,
+     "win_rate": 0.11827956989247312,
+     "mean_pnl_pct": -0.04184305654286306
     }
    },
    "kept": {
     "IS": {
      "n": 205,
      "win_rate": 0.36097560975609755,
-     "mean_pnl_pct": 0.06634452576133155
+     "mean_pnl_pct": 0.06634452611536092
     },
     "VAL": {
      "n": 56,
      "win_rate": 0.44642857142857145,
-     "mean_pnl_pct": 0.0592600390443399
+     "mean_pnl_pct": 0.05926003902204226
     },
     "OOS": {
-     "n": 83,
-     "win_rate": 0.12048192771084337,
-     "mean_pnl_pct": -0.038352541973166544
+     "n": 87,
+     "win_rate": 0.12643678160919541,
+     "mean_pnl_pct": -0.03928703978849826
     }
    },
-   "oos_mean_gain_pp": 0.2733893764583335,
+   "oos_mean_gain_pp": 0.2556016754364794,
    "era_degradation_pp": [],
    "status": "PASS",
    "reason": "OOS improves, no era degradation, n adequate",
@@ -1429,40 +1429,40 @@
    "type": "signal_filter",
    "rule": "F6_rsi_hot",
    "scope": "reversal",
-   "n_total": 254,
+   "n_total": 256,
    "n_skipped": 0,
    "base": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.44155844155844154,
-     "mean_pnl_pct": -0.018086243086238133
+     "n": 79,
+     "win_rate": 0.43037974683544306,
+     "mean_pnl_pct": -0.01883029723773971
     }
    },
    "kept": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.44155844155844154,
-     "mean_pnl_pct": -0.018086243086238133
+     "n": 79,
+     "win_rate": 0.43037974683544306,
+     "mean_pnl_pct": -0.01883029723773971
     }
    },
    "oos_mean_gain_pp": 0.0,
@@ -1475,51 +1475,51 @@
    "type": "signal_filter",
    "rule": "F6_rsi_hot",
    "scope": "POOLED",
-   "n_total": 1144,
-   "n_skipped": 101,
+   "n_total": 1150,
+   "n_skipped": 103,
    "base": {
     "IS": {
-     "n": 641,
-     "win_rate": 0.37753510140405616,
-     "mean_pnl_pct": 0.044918361431381844
+     "n": 638,
+     "win_rate": 0.3761755485893417,
+     "mean_pnl_pct": 0.04458071478689844
     },
     "VAL": {
-     "n": 200,
-     "win_rate": 0.425,
-     "mean_pnl_pct": 0.041755705078628386
+     "n": 201,
+     "win_rate": 0.4228855721393035,
+     "mean_pnl_pct": 0.03793053196290526
     },
     "OOS": {
-     "n": 303,
-     "win_rate": 0.2079207920792079,
-     "mean_pnl_pct": -0.03713828883078719
+     "n": 311,
+     "win_rate": 0.2057877813504823,
+     "mean_pnl_pct": -0.03812403364217646
     }
    },
    "kept": {
     "IS": {
-     "n": 572,
-     "win_rate": 0.38286713286713286,
-     "mean_pnl_pct": 0.045808590400032774
+     "n": 568,
+     "win_rate": 0.3785211267605634,
+     "mean_pnl_pct": 0.04521315816242768
     },
     "VAL": {
      "n": 183,
      "win_rate": 0.4207650273224044,
-     "mean_pnl_pct": 0.03223935915157364
+     "mean_pnl_pct": 0.02893801093722814
     },
     "OOS": {
-     "n": 288,
-     "win_rate": 0.2152777777777778,
-     "mean_pnl_pct": -0.035278308944101604
+     "n": 296,
+     "win_rate": 0.21283783783783783,
+     "mean_pnl_pct": -0.036364276766518995
     }
    },
-   "oos_mean_gain_pp": 0.18599798866855838,
+   "oos_mean_gain_pp": 0.17597568756574644,
    "era_degradation_pp": [
     [
      "VAL",
-     -0.9516345927054748
+     -0.899252102567712
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but VAL degrades -0.95pp"
+   "reason": "OOS improves but VAL degrades -0.90pp"
   },
   {
    "id": "F7_high_turnover@momentum",
@@ -1527,42 +1527,42 @@
    "rule": "F7_high_turnover",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 265,
+   "n_skipped": 267,
    "base": {
     "IS": {
-     "n": 250,
-     "win_rate": 0.364,
-     "mean_pnl_pct": 0.05472747894031202
+     "n": 247,
+     "win_rate": 0.3603238866396761,
+     "mean_pnl_pct": 0.05397447767149207
     },
     "VAL": {
-     "n": 111,
-     "win_rate": 0.35135135135135137,
-     "mean_pnl_pct": 0.042118192837149404
+     "n": 112,
+     "win_rate": 0.3482142857142857,
+     "mean_pnl_pct": 0.0352501369857013
     },
     "OOS": {
-     "n": 137,
-     "win_rate": 0.1386861313868613,
-     "mean_pnl_pct": -0.04528151837539009
+     "n": 139,
+     "win_rate": 0.1366906474820144,
+     "mean_pnl_pct": -0.04660127138452645
     }
    },
    "kept": {
     "IS": {
-     "n": 148,
-     "win_rate": 0.3783783783783784,
-     "mean_pnl_pct": 0.07389048172687648
+     "n": 145,
+     "win_rate": 0.3724137931034483,
+     "mean_pnl_pct": 0.07296944770723114
     },
     "VAL": {
-     "n": 29,
-     "win_rate": 0.4482758620689655,
-     "mean_pnl_pct": 0.15943677031790512
+     "n": 30,
+     "win_rate": 0.4666666666666667,
+     "mean_pnl_pct": 0.1492593242182874
     },
     "OOS": {
      "n": 56,
      "win_rate": 0.14285714285714285,
-     "mean_pnl_pct": -0.039997088814352946
+     "mean_pnl_pct": -0.039997088677572346
     }
    },
-   "oos_mean_gain_pp": 0.5284429561037141,
+   "oos_mean_gain_pp": 0.6604182706954107,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "OOS improves, no era degradation, n adequate; downgraded from PASS \u2014 rule was discovered on this same sample, so forward confirmation is required",
@@ -1573,43 +1573,43 @@
    "type": "signal_filter",
    "rule": "F7_high_turnover",
    "scope": "trend-relay",
-   "n_total": 392,
-   "n_skipped": 133,
+   "n_total": 396,
+   "n_skipped": 135,
    "base": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311117822594
+     "mean_pnl_pct": 0.06428311166403712
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.05695729476927924
+     "mean_pnl_pct": 0.056957294449193195
     },
     "OOS": {
-     "n": 89,
-     "win_rate": 0.11235955056179775,
-     "mean_pnl_pct": -0.04108643573774988
+     "n": 93,
+     "win_rate": 0.11827956989247312,
+     "mean_pnl_pct": -0.04184305654286306
     }
    },
    "kept": {
     "IS": {
      "n": 193,
      "win_rate": 0.40414507772020725,
-     "mean_pnl_pct": 0.08449477504800476
+     "mean_pnl_pct": 0.08449477565967377
     },
     "VAL": {
      "n": 28,
      "win_rate": 0.4642857142857143,
-     "mean_pnl_pct": 0.07666380367676652
+     "mean_pnl_pct": 0.07666380363217122
     },
     "OOS": {
-     "n": 38,
-     "win_rate": 0.13157894736842105,
-     "mean_pnl_pct": -0.03963016670123363
+     "n": 40,
+     "win_rate": 0.125,
+     "mean_pnl_pct": -0.040644514827241365
     }
    },
-   "oos_mean_gain_pp": 0.14562690365162514,
+   "oos_mean_gain_pp": 0.11985417156216913,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "OOS improves, no era degradation, n adequate; downgraded from PASS \u2014 rule was discovered on this same sample, so forward confirmation is required",
@@ -1620,43 +1620,43 @@
    "type": "signal_filter",
    "rule": "F7_high_turnover",
    "scope": "reversal",
-   "n_total": 254,
+   "n_total": 256,
    "n_skipped": 66,
    "base": {
     "IS": {
      "n": 148,
      "win_rate": 0.42567567567567566,
-     "mean_pnl_pct": -0.003445919418048282
+     "mean_pnl_pct": -0.003445919494448332
     },
     "VAL": {
      "n": 29,
      "win_rate": 0.6896551724137931,
-     "mean_pnl_pct": 0.008916687056735744
+     "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.44155844155844154,
-     "mean_pnl_pct": -0.018086243086238133
+     "n": 79,
+     "win_rate": 0.43037974683544306,
+     "mean_pnl_pct": -0.01883029723773971
     }
    },
    "kept": {
     "IS": {
      "n": 114,
      "win_rate": 0.43859649122807015,
-     "mean_pnl_pct": -0.0009980156767719353
+     "mean_pnl_pct": -0.0009980157759579662
     },
     "VAL": {
      "n": 20,
      "win_rate": 0.8,
-     "mean_pnl_pct": 0.02090067501168162
+     "mean_pnl_pct": 0.020900675162887686
     },
     "OOS": {
-     "n": 54,
-     "win_rate": 0.48148148148148145,
-     "mean_pnl_pct": -0.008824464464688889
+     "n": 56,
+     "win_rate": 0.4642857142857143,
+     "mean_pnl_pct": -0.010204890093469648
     }
    },
-   "oos_mean_gain_pp": 0.9261778621549245,
+   "oos_mean_gain_pp": 0.8625407144270061,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "OOS improves, no era degradation, n adequate; downgraded from PASS \u2014 rule was discovered on this same sample, so forward confirmation is required",
@@ -1667,43 +1667,43 @@
    "type": "signal_filter",
    "rule": "F7_high_turnover",
    "scope": "POOLED",
-   "n_total": 1144,
-   "n_skipped": 464,
+   "n_total": 1150,
+   "n_skipped": 468,
    "base": {
     "IS": {
-     "n": 641,
-     "win_rate": 0.37753510140405616,
-     "mean_pnl_pct": 0.044918361431381844
+     "n": 638,
+     "win_rate": 0.3761755485893417,
+     "mean_pnl_pct": 0.04458071478689844
     },
     "VAL": {
-     "n": 200,
-     "win_rate": 0.425,
-     "mean_pnl_pct": 0.041755705078628386
+     "n": 201,
+     "win_rate": 0.4228855721393035,
+     "mean_pnl_pct": 0.03793053196290526
     },
     "OOS": {
-     "n": 303,
-     "win_rate": 0.2079207920792079,
-     "mean_pnl_pct": -0.03713828883078719
+     "n": 311,
+     "win_rate": 0.2057877813504823,
+     "mean_pnl_pct": -0.03812403364217646
     }
    },
    "kept": {
     "IS": {
-     "n": 455,
-     "win_rate": 0.4043956043956044,
-     "mean_pnl_pct": 0.0596252947092102
+     "n": 452,
+     "win_rate": 0.4026548672566372,
+     "mean_pnl_pct": 0.05923515004735917
     },
     "VAL": {
-     "n": 77,
-     "win_rate": 0.5454545454545454,
-     "mean_pnl_pct": 0.0933541083428876
+     "n": 78,
+     "win_rate": 0.5512820512820513,
+     "mean_pnl_pct": 0.09028691963470734
     },
     "OOS": {
-     "n": 148,
-     "win_rate": 0.2635135135135135,
-     "mean_pnl_pct": -0.02852908371178272
+     "n": 152,
+     "win_rate": 0.2565789473684211,
+     "mean_pnl_pct": -0.029191390817552672
     }
    },
-   "oos_mean_gain_pp": 0.8609205119004468,
+   "oos_mean_gain_pp": 0.8932642824623787,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "OOS improves, no era degradation, n adequate; downgraded from PASS \u2014 rule was discovered on this same sample, so forward confirmation is required",
@@ -1788,9 +1788,9 @@
     "parent review"
    ],
    "py_precision": {
-    "n_resolved": 2611,
+    "n_resolved": 2612,
     "hits": 840,
-    "precision": 0.32171581769436997
+    "precision": 0.3215926493108729
    }
   }
  ],
@@ -1799,24 +1799,44 @@
    "class": "signals:momentum",
    "n": 498,
    "n_by_era": {
-    "IS": 250,
-    "VAL": 111,
-    "OOS": 137
+    "IS": 247,
+    "VAL": 112,
+    "OOS": 139
    },
-   "base_rate": 0.7008032128514057,
+   "base_rate": 0.7048192771084337,
    "models": {
     "histgb": {
-     "auc_val_A": 0.4732905982905983,
-     "auc_oos_A": 0.5093666369313113,
-     "auc_oos_B": 0.5539696699375558,
-     "brier_oos_B": 0.19912782967477954,
+     "auc_val_A": 0.4474885844748858,
+     "auc_oos_A": 0.5201754385964912,
+     "auc_oos_B": 0.5254385964912281,
+     "brier_oos_B": 0.21245746853425487,
      "decision": {
-      "all_mean_pnl_pct": -0.04528151837539009,
-      "kept_mean_pnl_pct": -0.04559637426181,
-      "kept_n": 86,
-      "oos_n": 137
+      "all_mean_pnl_pct": -0.04660127138452645,
+      "kept_mean_pnl_pct": -0.044472605061762795,
+      "kept_n": 94,
+      "oos_n": 139
      },
      "top_features_val": [
+      [
+       "turn20_rs",
+       0.025
+      ],
+      [
+       "breadth",
+       0.0196
+      ],
+      [
+       "sma50_dist",
+       0.0161
+      ],
+      [
+       "rsi14",
+       0.0054
+      ],
+      [
+       "ret_60",
+       0.0054
+      ],
       [
        "circ60",
        0.0
@@ -1828,68 +1848,48 @@
       [
        "broker_top3",
        0.0
-      ],
-      [
-       "broker_net_ratio",
-       0.0
-      ],
-      [
-       "sma20_gt_50",
-       0.0
-      ],
-      [
-       "dist_stall_now",
-       0.0
-      ],
-      [
-       "lockin_within_20",
-       0.0
-      ],
-      [
-       "ret_1",
-       -0.0018
       ]
      ]
     },
     "logreg": {
-     "auc_val_A": 0.4900284900284901,
-     "auc_oos_A": 0.5289919714540589,
-     "auc_oos_B": 0.516057091882248,
-     "brier_oos_B": 0.1554873466153023,
+     "auc_val_A": 0.47102212855637515,
+     "auc_oos_A": 0.5092105263157896,
+     "auc_oos_B": 0.5087719298245614,
+     "brier_oos_B": 0.15789642617854757,
      "decision": {
-      "all_mean_pnl_pct": -0.04528151837539009,
-      "kept_mean_pnl_pct": -0.04938198185951485,
-      "kept_n": 70,
-      "oos_n": 137
+      "all_mean_pnl_pct": -0.04660127138452645,
+      "kept_mean_pnl_pct": -0.05281760558968379,
+      "kept_n": 78,
+      "oos_n": 139
      }
     }
    },
    "best_single_feature_val": "breadth",
-   "best_single_feature_oos_auc": 0.6001338090990187,
-   "decision_positive": false,
-   "status": "STAGED",
-   "reason": "some OOS skill but below the ship gate (AUC 0.554, single-feature 0.6, decision -)"
+   "best_single_feature_oos_auc": 0.6037280701754386,
+   "decision_positive": true,
+   "status": "REJECTED",
+   "reason": "OOS AUC 0.5254385964912281 below 0.55 \u2014 no proven skill"
   },
   {
    "class": "signals:trend-relay",
-   "n": 392,
+   "n": 396,
    "n_by_era": {
     "IS": 243,
     "VAL": 60,
-    "OOS": 89
+    "OOS": 93
    },
-   "base_rate": 0.6836734693877551,
+   "base_rate": 0.6843434343434344,
    "models": {
     "histgb": {
      "auc_val_A": 0.48868778280542996,
-     "auc_oos_A": 0.3987341772151899,
-     "auc_oos_B": 0.289873417721519,
-     "brier_oos_B": 0.21308158837389868,
+     "auc_oos_A": 0.38691796008869184,
+     "auc_oos_B": 0.29268292682926833,
+     "brier_oos_B": 0.21989773614971636,
      "decision": {
-      "all_mean_pnl_pct": -0.04108643573774988,
-      "kept_mean_pnl_pct": -0.04860561918241429,
-      "kept_n": 68,
-      "oos_n": 89
+      "all_mean_pnl_pct": -0.04184305654286306,
+      "kept_mean_pnl_pct": -0.04916518928552919,
+      "kept_n": 72,
+      "oos_n": 93
      },
      "top_features_val": [
       [
@@ -1928,43 +1928,43 @@
     },
     "logreg": {
      "auc_val_A": 0.5452488687782806,
-     "auc_oos_A": 0.4607594936708861,
-     "auc_oos_B": 0.5278481012658228,
-     "brier_oos_B": 0.17081285722597808,
+     "auc_oos_A": 0.4623059866962306,
+     "auc_oos_B": 0.5277161862527716,
+     "brier_oos_B": 0.17733514791234106,
      "decision": {
-      "all_mean_pnl_pct": -0.04108643573774988,
-      "kept_mean_pnl_pct": -0.04168422807812767,
-      "kept_n": 57,
-      "oos_n": 89
+      "all_mean_pnl_pct": -0.04184305654286306,
+      "kept_mean_pnl_pct": -0.04279856597716734,
+      "kept_n": 61,
+      "oos_n": 93
      }
     }
    },
    "best_single_feature_val": "age_sessions",
-   "best_single_feature_oos_auc": 0.5177215189873418,
+   "best_single_feature_oos_auc": 0.5022172949002217,
    "decision_positive": false,
    "status": "REJECTED",
-   "reason": "OOS AUC 0.289873417721519 below 0.55 \u2014 no proven skill"
+   "reason": "OOS AUC 0.29268292682926833 below 0.55 \u2014 no proven skill"
   },
   {
    "class": "signals:reversal",
-   "n": 254,
+   "n": 256,
    "n_by_era": {
     "IS": 148,
     "VAL": 29,
-    "OOS": 77
+    "OOS": 79
    },
-   "base_rate": 0.5393700787401575,
+   "base_rate": 0.54296875,
    "models": {
     "histgb": {
      "auc_val_A": 0.2833333333333333,
-     "auc_oos_A": 0.3375512995896033,
-     "auc_oos_B": 0.43228454172366626,
-     "brier_oos_B": 0.3144389196521836,
+     "auc_oos_A": 0.33169934640522875,
+     "auc_oos_B": 0.4339869281045752,
+     "brier_oos_B": 0.3135868299339596,
      "decision": {
-      "all_mean_pnl_pct": -0.018086243086238133,
-      "kept_mean_pnl_pct": -0.020557326531102364,
-      "kept_n": 69,
-      "oos_n": 77
+      "all_mean_pnl_pct": -0.01883029723773971,
+      "kept_mean_pnl_pct": -0.021315609785734695,
+      "kept_n": 71,
+      "oos_n": 79
      },
      "top_features_val": [
       [
@@ -2003,97 +2003,97 @@
     },
     "logreg": {
      "auc_val_A": 0.3777777777777778,
-     "auc_oos_A": 0.4575923392612859,
-     "auc_oos_B": 0.6176470588235294,
-     "brier_oos_B": 0.25105855564618346,
+     "auc_oos_A": 0.47581699346405226,
+     "auc_oos_B": 0.6287581699346405,
+     "brier_oos_B": 0.24975035634669324,
      "decision": {
-      "all_mean_pnl_pct": -0.018086243086238133,
-      "kept_mean_pnl_pct": -0.013843512839681922,
-      "kept_n": 67,
-      "oos_n": 77
+      "all_mean_pnl_pct": -0.01883029723773971,
+      "kept_mean_pnl_pct": -0.014026439950520327,
+      "kept_n": 68,
+      "oos_n": 79
      }
     }
    },
    "best_single_feature_val": "proxy_ret_20",
-   "best_single_feature_oos_auc": 0.7383720930232558,
+   "best_single_feature_oos_auc": 0.7421568627450981,
    "decision_positive": false,
    "status": "REJECTED",
-   "reason": "OOS AUC 0.43228454172366626 below 0.55 \u2014 no proven skill"
+   "reason": "OOS AUC 0.4339869281045752 below 0.55 \u2014 no proven skill"
   },
   {
    "class": "signals:POOLED",
-   "n": 1144,
+   "n": 1150,
    "n_by_era": {
-    "IS": 641,
-    "VAL": 200,
-    "OOS": 303
+    "IS": 638,
+    "VAL": 201,
+    "OOS": 311
    },
-   "base_rate": 0.6590909090909091,
+   "base_rate": 0.6617391304347826,
    "models": {
     "histgb": {
-     "auc_val_A": 0.4963682864450128,
-     "auc_oos_A": 0.4270833333333334,
-     "auc_oos_B": 0.46564153439153444,
-     "brier_oos_B": 0.23010773971783463,
+     "auc_val_A": 0.4829614604462475,
+     "auc_oos_A": 0.41640308704453444,
+     "auc_oos_B": 0.49977859311740885,
+     "brier_oos_B": 0.22437052182169737,
      "decision": {
-      "all_mean_pnl_pct": -0.03713828883078719,
-      "kept_mean_pnl_pct": -0.04271157811018882,
-      "kept_n": 237,
-      "oos_n": 303
+      "all_mean_pnl_pct": -0.03812403364217646,
+      "kept_mean_pnl_pct": -0.04200272084746194,
+      "kept_n": 239,
+      "oos_n": 311
      },
      "top_features_val": [
       [
        "markup60",
-       0.016
+       0.0398
       ],
       [
-       "sma200_dist",
-       0.012
+       "proxy_ret_20",
+       0.0388
       ],
       [
        "turn20_rs",
-       0.011
+       0.0328
       ],
       [
-       "ret_60",
-       0.006
+       "ret_1",
+       0.0199
       ],
       [
        "sma50_dist",
-       0.006
-      ],
-      [
-       "ret_5",
-       0.005
-      ],
-      [
-       "circ60",
-       0.004
+       0.0159
       ],
       [
        "ret_20",
-       0.003
+       0.0139
+      ],
+      [
+       "ret_60",
+       0.0129
+      ],
+      [
+       "dd_hi60",
+       0.0129
       ]
      ]
     },
     "logreg": {
-     "auc_val_A": 0.5257289002557545,
-     "auc_oos_A": 0.611276455026455,
-     "auc_oos_B": 0.6151124338624339,
-     "brier_oos_B": 0.19058104999800143,
+     "auc_val_A": 0.5291075050709939,
+     "auc_oos_A": 0.6077618927125505,
+     "auc_oos_B": 0.6204137145748988,
+     "brier_oos_B": 0.1837334979698229,
      "decision": {
-      "all_mean_pnl_pct": -0.03713828883078719,
-      "kept_mean_pnl_pct": -0.03745130201805013,
-      "kept_n": 192,
-      "oos_n": 303
+      "all_mean_pnl_pct": -0.03812403364217646,
+      "kept_mean_pnl_pct": -0.037212409823690486,
+      "kept_n": 195,
+      "oos_n": 311
      }
     }
    },
    "best_single_feature_val": "breadth",
-   "best_single_feature_oos_auc": 0.6364087301587302,
+   "best_single_feature_oos_auc": 0.6338879048582995,
    "decision_positive": false,
    "status": "REJECTED",
-   "reason": "OOS AUC 0.46564153439153444 below 0.55 \u2014 no proven skill"
+   "reason": "OOS AUC 0.49977859311740885 below 0.55 \u2014 no proven skill"
   },
   {
    "class": "verdicts_v2:warnings",
@@ -2190,24 +2190,6 @@
    "would_skip_tags": []
   },
   {
-   "symbol": "MHCL",
-   "system": "trend-relay",
-   "entry_date": "2026-11-20",
-   "entry_price": 290.3,
-   "would_skip_tags": [
-    "F1_regime_bear@trend-relay"
-   ]
-  },
-  {
-   "symbol": "RAWA",
-   "system": "trend-relay",
-   "entry_date": "2026-11-23",
-   "entry_price": 428,
-   "would_skip_tags": [
-    "F1_regime_bear@trend-relay"
-   ]
-  },
-  {
    "symbol": "MFIL",
    "system": "reversal",
    "entry_date": "2026-11-18",
@@ -2229,17 +2211,10 @@
    "would_skip_tags": []
   },
   {
-   "symbol": "MABEL",
-   "system": "reversal",
-   "entry_date": "2026-12-01",
-   "entry_price": 470,
-   "would_skip_tags": []
-  },
-  {
    "symbol": "UMRH",
    "system": "reversal",
-   "entry_date": "2026-12-03",
-   "entry_price": 492.1,
+   "entry_date": "2026-12-08",
+   "entry_price": 480,
    "would_skip_tags": []
   }
  ],
@@ -2259,16 +2234,14 @@
    }
   },
   "ADBL": {
-   "verdict_label": "DISTRIBUTION_WARNING",
+   "verdict_label": "NEUTRAL",
    "flags": [
-    "CLIMAX",
-    "WINNER_FADE"
+    "CLIMAX"
    ],
-   "pump_score": 1,
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.19267539662985045,
    "screener_replay": {
     "n": 68,
     "wins": 0.176,
@@ -2282,18 +2255,15 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "AHL": {
-   "verdict_label": "ELEVATED_RISK",
-   "flags": [
-    "WINNER_FADE"
-   ],
-   "pump_score": 0.357,
+   "verdict_label": "NEUTRAL",
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
-   "dist_stall_evidence": false,
-   "warning_hit_probability": 0.08018979073275218
+   "dist_stall_evidence": false
   },
   "AHPC": {
    "verdict_label": "UNRELIABLE",
@@ -2462,16 +2432,14 @@
    "dist_stall_evidence": null
   },
   "BFC": {
-   "verdict_label": "DISTRIBUTION_WARNING",
+   "verdict_label": "NEUTRAL",
    "flags": [
-    "CLIMAX",
-    "WINNER_FADE"
+    "CLIMAX"
    ],
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Finance",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.46275542802217573,
    "screener_replay": {
     "n": 29,
     "wins": 0,
@@ -2481,19 +2449,19 @@
   },
   "BGWT": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false
   },
   "BHCL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -2556,10 +2524,12 @@
    }
   },
   "BNL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -2570,10 +2540,12 @@
    }
   },
   "BNT": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -2597,7 +2569,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "BPCL": {
    "verdict_label": "NEUTRAL",
@@ -2663,7 +2635,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "CFCL": {
    "verdict_label": "NEUTRAL",
@@ -2681,10 +2653,8 @@
   },
   "CGH": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hotels and Tourism",
    "dist_stall_evidence": false
@@ -2765,10 +2735,8 @@
   },
   "CKHL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
@@ -2803,7 +2771,9 @@
   },
   "CORBL": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
+   "flags": [
+    "CLIMAX"
+   ],
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Development Bank",
@@ -2867,10 +2837,8 @@
   },
   "DDBL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": null,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
@@ -2924,12 +2892,15 @@
    }
   },
   "DOLTI": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "verdict_label": "ELEVATED_RISK",
+   "flags": [
+    "WINNER_FADE"
+   ],
+   "pump_score": 0.357,
    "opportunity_score": 0,
    "sector": "Hydropower",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": false,
+   "warning_hit_probability": 0.3730988534170817
   },
   "DORDI": {
    "verdict_label": "UNRELIABLE",
@@ -2965,7 +2936,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "EBLD86": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -2973,7 +2944,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "EBLD91": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -2981,7 +2952,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "EBLEB89": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -3063,7 +3034,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Development Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "GBBL": {
    "verdict_label": "NEUTRAL",
@@ -3096,16 +3067,12 @@
    "dist_stall_evidence": null
   },
   "GBIME": {
-   "verdict_label": "DISTRIBUTION_WARNING",
-   "flags": [
-    "CLIMAX",
-    "WINNER_FADE"
-   ],
-   "pump_score": 1,
+   "verdict_label": "NEUTRAL",
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": null,
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.23412125634488615,
    "screener_replay": {
     "n": 65,
     "wins": 0.185,
@@ -3185,7 +3152,7 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
-   "dist_stall_evidence": false,
+   "dist_stall_evidence": null,
    "screener_replay": {
     "n": 12,
     "wins": 0,
@@ -3268,10 +3235,12 @@
    "dist_stall_evidence": false
   },
   "GUFL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": "Finance",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -3303,7 +3272,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "H8020": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -3325,10 +3294,8 @@
   },
   "HBL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
@@ -3353,7 +3320,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "HDHPC": {
    "verdict_label": "NEUTRAL",
@@ -3450,10 +3417,13 @@
    "dist_stall_evidence": false
   },
   "HIMSTAR": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
-   "opportunity_score": 0,
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "CLIMAX",
+    "BOUNCE_SETUP"
+   ],
+   "pump_score": 0.143,
+   "opportunity_score": 1,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -3773,10 +3743,8 @@
   },
   "KBSH": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false
@@ -3886,16 +3854,12 @@
    "dist_stall_evidence": false
   },
   "LBBL": {
-   "verdict_label": "DISTRIBUTION_WARNING",
-   "flags": [
-    "CLIMAX",
-    "WINNER_FADE"
-   ],
+   "verdict_label": "NEUTRAL",
+   "flags": [],
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Development Bank",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.3311182244922134,
    "screener_replay": {
     "n": 41,
     "wins": 0.098,
@@ -3983,7 +3947,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "LVF2": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -3994,10 +3958,13 @@
    "dist_stall_evidence": false
   },
   "MABEL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
-   "opportunity_score": 0,
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "CLIMAX",
+    "BOUNCE_SETUP"
+   ],
+   "pump_score": 0.143,
+   "opportunity_score": 1,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -4008,12 +3975,15 @@
    }
   },
   "MAKAR": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "verdict_label": "ELEVATED_RISK",
+   "flags": [
+    "WINNER_FADE"
+   ],
+   "pump_score": 0.357,
    "opportunity_score": 0,
    "sector": "Hydropower",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": false,
+   "warning_hit_probability": 0.4667069274288289
   },
   "MANDU": {
    "verdict_label": "NEUTRAL",
@@ -4163,10 +4133,8 @@
   },
   "MERO": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
@@ -4208,16 +4176,15 @@
    "dist_stall_evidence": false
   },
   "MHL": {
-   "verdict_label": "DISTRIBUTION_WARNING",
+   "verdict_label": "ELEVATED_RISK",
    "flags": [
-    "CLIMAX",
     "WINNER_FADE"
    ],
-   "pump_score": 0.5,
+   "pump_score": 0.357,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.29977066332696406,
+   "warning_hit_probability": 0.46542693284176384,
    "screener_replay": {
     "n": 12,
     "wins": 0,
@@ -4241,8 +4208,10 @@
   },
   "MKCL": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": null,
    "dist_stall_evidence": false
@@ -4256,10 +4225,13 @@
    "dist_stall_evidence": false
   },
   "MKHL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
-   "opportunity_score": 0,
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "CLIMAX",
+    "BOUNCE_SETUP"
+   ],
+   "pump_score": 0.143,
+   "opportunity_score": 1,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -4311,7 +4283,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Development Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "MLBLPO": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4319,7 +4291,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "MLBS": {
    "verdict_label": "NEUTRAL",
@@ -4399,19 +4371,20 @@
   },
   "MSHL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false
   },
   "MSLB": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
-   "opportunity_score": 0,
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "CLIMAX",
+    "BOUNCE_SETUP"
+   ],
+   "pump_score": 0.286,
+   "opportunity_score": 1,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -4487,7 +4460,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "NBF3": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4499,10 +4472,8 @@
   },
   "NBL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": null,
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
@@ -4535,7 +4506,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "NCCD86": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4561,7 +4532,9 @@
   },
   "NFS": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
+   "flags": [
+    "CLIMAX"
+   ],
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Finance",
@@ -4615,7 +4588,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "NIBLGF": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4661,7 +4634,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "NICAD85/86": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4759,7 +4732,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Investment",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "NIFRAUR85/86": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4785,10 +4758,8 @@
   },
   "NIMB": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
@@ -4907,10 +4878,8 @@
   },
   "NMBMF": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
@@ -5019,7 +4988,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "NSY": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5087,10 +5056,8 @@
   },
   "OHL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hotels and Tourism",
    "dist_stall_evidence": false
@@ -5123,7 +5090,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "PBD88": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5131,7 +5098,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "PBD93": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5505,7 +5472,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "RMF2": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5575,8 +5542,10 @@
   },
   "RURU": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.143,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
@@ -5747,10 +5716,8 @@
   },
   "SARBTM": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
@@ -5787,10 +5754,8 @@
   },
   "SBI": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": null,
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
@@ -5807,7 +5772,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "SBID2090": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5815,7 +5780,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "SBID83": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5831,7 +5796,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "SBL": {
    "verdict_label": "NEUTRAL",
@@ -5934,16 +5899,15 @@
    "dist_stall_evidence": null
   },
   "SGHC": {
-   "verdict_label": "DISTRIBUTION_WARNING",
+   "verdict_label": "ELEVATED_RISK",
    "flags": [
-    "CLIMAX",
     "WINNER_FADE"
    ],
-   "pump_score": 0.5,
+   "pump_score": 0.357,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.3829439092475585,
+   "warning_hit_probability": 0.5312644791628589,
    "screener_replay": {
     "n": 13,
     "wins": 0,
@@ -6007,7 +5971,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Development Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "SHIVM": {
    "verdict_label": "NEUTRAL",
@@ -6025,10 +5989,8 @@
   },
   "SHL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": null,
    "sector": "Hotels and Tourism",
    "dist_stall_evidence": false,
@@ -6063,8 +6025,10 @@
   },
   "SICL": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Non Life Insurance",
    "dist_stall_evidence": false
@@ -6089,7 +6053,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "SIGS3": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -6109,9 +6073,7 @@
   },
   "SINDU": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
+   "flags": [],
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Development Bank",
@@ -6124,13 +6086,10 @@
    }
   },
   "SIPD": {
-   "verdict_label": "BOUNCE_SETUP",
-   "flags": [
-    "CLIMAX",
-    "BOUNCE_SETUP"
-   ],
-   "pump_score": 0.143,
-   "opportunity_score": 1,
+   "verdict_label": "NEUTRAL",
+   "flags": [],
+   "pump_score": 0,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -6142,10 +6101,8 @@
   },
   "SJCL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
@@ -6158,10 +6115,8 @@
   },
   "SJLIC": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
@@ -6230,7 +6185,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "SMATA": {
    "verdict_label": "NEUTRAL",
@@ -6269,16 +6224,14 @@
    }
   },
   "SMH": {
-   "verdict_label": "DISTRIBUTION_WARNING",
+   "verdict_label": "NEUTRAL",
    "flags": [
-    "CLIMAX",
-    "WINNER_FADE"
+    "CLIMAX"
    ],
-   "pump_score": 0.5,
+   "pump_score": 0.143,
    "opportunity_score": 0,
    "sector": "Hydropower",
-   "dist_stall_evidence": false,
-   "warning_hit_probability": 0.2558478025624844
+   "dist_stall_evidence": false
   },
   "SMHL": {
    "verdict_label": "NEUTRAL",
@@ -6298,8 +6251,10 @@
   },
   "SMPDA": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
@@ -6325,12 +6280,12 @@
    }
   },
   "SNORL": {
-   "verdict_label": "NEUTRAL",
+   "verdict_label": "BOUNCE_SETUP",
    "flags": [
-    "CLIMAX"
+    "BOUNCE_SETUP"
    ],
-   "pump_score": 0.286,
-   "opportunity_score": 0,
+   "pump_score": 0,
+   "opportunity_score": 1,
    "sector": null,
    "dist_stall_evidence": false
   },
@@ -6371,12 +6326,17 @@
    "dist_stall_evidence": false
   },
   "SPC": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
-   "opportunity_score": 0,
+   "verdict_label": "DISTRIBUTION_WARNING",
+   "flags": [
+    "CLIMAX",
+    "WINNER_FADE",
+    "BOUNCE_SETUP"
+   ],
+   "pump_score": 0.5,
+   "opportunity_score": 1,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
+   "warning_hit_probability": 0.22531962030871927,
    "screener_replay": {
     "n": 18,
     "wins": 0,
@@ -6719,10 +6679,13 @@
    }
   },
   "UNHPL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
-   "opportunity_score": 0,
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "CLIMAX",
+    "BOUNCE_SETUP"
+   ],
+   "pump_score": 0.143,
+   "opportunity_score": 1,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -6752,7 +6715,7 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "UPCL": {
    "verdict_label": "NEUTRAL",
@@ -6769,10 +6732,10 @@
    }
   },
   "UPPER": {
-   "verdict_label": "UNRELIABLE",
+   "verdict_label": "NEUTRAL",
    "flags": [],
-   "pump_score": null,
-   "opportunity_score": null,
+   "pump_score": 0,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -6798,8 +6761,10 @@
   },
   "USHL": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.143,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
