@@ -1,7 +1,7 @@
 {
  "schema": "nd-sector-strength/v1",
  "asof": "2026-12-11",
- "built_at": "2026-12-11T16:41:35+05:45",
+ "built_at": "2026-12-14T16:38:43+05:45",
  "status": "FINAL",
  "source": "Nepse Decode OHLC archive (ohlc-db) + derived equal-weight sector indices (data/sector-indices.json, data branch); benchmark: official NEPSE composite (data/index-history.json)",
  "windows": [
@@ -40,8 +40,19 @@
    "calendar_days": 90
   }
  },
- "unscored": [],
- "scope_note": "Scope: 275 of 275 equity-sector symbols scored; no LTP-only symbols excluded.",
+ "unscored": [
+  {
+   "symbol": "HBLPO",
+   "sector": "Banking",
+   "reason": "LTP-only"
+  },
+  {
+   "symbol": "SWMFPO",
+   "sector": "Microfinance",
+   "reason": "LTP-only"
+  }
+ ],
+ "scope_note": "Scope: 275 of 277 equity-sector symbols scored; 2 further equity-sector symbols are LTP-only and are listed as unscored, not dropped (Banking 1, Microfinance 1).",
  "nepse_returns": {
   "7d": -0.66,
   "21d": -1.14,
