@@ -1,7 +1,7 @@
 {
  "schema": "nd-sector-strength/v1",
- "asof": "2026-12-11",
- "built_at": "2026-12-14T16:41:00+05:45",
+ "asof": "2026-12-14",
+ "built_at": "2026-12-15T16:40:21+05:45",
  "status": "FINAL",
  "source": "Nepse Decode OHLC archive (ohlc-db) + derived equal-weight sector indices (data/sector-indices.json, data branch); benchmark: official NEPSE composite (data/index-history.json)",
  "windows": [
@@ -12,31 +12,31 @@
  ],
  "realised_windows": {
   "7d": {
-   "window_from": "2026-12-04",
-   "realised_base_date": "2026-12-04",
+   "window_from": "2026-12-07",
+   "realised_base_date": "2026-12-07",
    "sessions": 3,
    "span_days": 7,
    "calendar_days": 7
   },
   "21d": {
-   "window_from": "2026-11-20",
-   "realised_base_date": "2026-11-20",
+   "window_from": "2026-11-23",
+   "realised_base_date": "2026-11-23",
    "sessions": 11,
    "span_days": 21,
    "calendar_days": 21
   },
   "45d": {
-   "window_from": "2026-10-27",
-   "realised_base_date": "2026-10-27",
-   "sessions": 23,
+   "window_from": "2026-10-30",
+   "realised_base_date": "2026-10-30",
+   "sessions": 21,
    "span_days": 45,
    "calendar_days": 45
   },
   "90d": {
-   "window_from": "2026-09-12",
-   "realised_base_date": "2026-09-11",
-   "sessions": 48,
-   "span_days": 91,
+   "window_from": "2026-09-15",
+   "realised_base_date": "2026-09-15",
+   "sessions": 47,
+   "span_days": 90,
    "calendar_days": 90
   }
  },
@@ -54,15 +54,15 @@
  ],
  "scope_note": "Scope: 275 of 277 equity-sector symbols scored; 2 further equity-sector symbols are LTP-only and are listed as unscored, not dropped (Banking 1, Microfinance 1).",
  "nepse_returns": {
-  "7d": -0.66,
-  "21d": -1.14,
-  "45d": -1.49,
-  "90d": 1.25
+  "7d": -0.73,
+  "21d": -1.76,
+  "45d": -4.19,
+  "90d": -2.14
  },
  "phase_counts": {
-  "Weakening": 1,
-  "Improving": 5,
-  "Lagging": 5
+  "Leading": 1,
+  "Improving": 6,
+  "Lagging": 4
  },
  "universe": {
   "sectors": 11,
@@ -74,237 +74,237 @@
    "rank": 1,
    "rank_change_1w": 0,
    "returns": {
-    "7d": -0.71,
-    "21d": 0.72,
-    "45d": 1.94,
-    "90d": 6.41
+    "7d": -0.41,
+    "21d": -0.54,
+    "45d": -1.78,
+    "90d": 2.87
    },
    "relative_strength": {
-    "7d": -0.05,
-    "21d": 1.86,
-    "45d": 3.43,
-    "90d": 5.16
+    "7d": 0.32,
+    "21d": 1.22,
+    "45d": 2.42,
+    "90d": 5.01
    },
    "strength_scores": {
-    "7d": 36.41,
-    "21d": 100.0,
+    "7d": 66.5,
+    "21d": 90.14,
     "45d": 100.0,
     "90d": 100.0
    },
-   "volatility_long": 0.86,
-   "risk_score": 26.95,
+   "volatility_long": 0.85,
+   "risk_score": 27.39,
    "risk_level": "Low",
-   "overall_score": 66.96,
-   "trend_phase": "Weakening",
+   "overall_score": 70.63,
+   "trend_phase": "Leading",
    "momentum_labels": {
     "7d": "Flat",
     "21d": "Flat",
-    "45d": "Mild Bullish",
-    "90d": "Strong Bullish"
+    "45d": "Mild Bearish",
+    "90d": "Mild Bullish"
    },
-   "comment": "Commercial Bank is in the Weakening phase. Underperforming NEPSE by 0.05% over the last 7 days. Returns: 7d -0.71%, 21d +0.72%, 45d +1.94%, 90d +6.41%. Risk is Low on our banding (60-session volatility 0.86, risk score 26.95 of 100)."
+   "comment": "Commercial Bank is in the Leading phase. Outperforming NEPSE by 0.32% over the last 7 days. Returns: 7d -0.41%, 21d -0.54%, 45d -1.78%, 90d +2.87%. Risk is Low on our banding (60-session volatility 0.85, risk score 27.39 of 100)."
   },
   {
-   "sector": "Finance",
+   "sector": "Investment",
    "rank": 2,
-   "rank_change_1w": 3,
+   "rank_change_1w": 1,
    "returns": {
-    "7d": 1.43,
-    "21d": 0.27,
-    "45d": -2.14,
-    "90d": -2.1
+    "7d": 0.19,
+    "21d": 0.19,
+    "45d": -3.29,
+    "90d": -7.28
    },
    "relative_strength": {
-    "7d": 2.1,
-    "21d": 1.4,
-    "45d": -0.64,
-    "90d": -3.35
+    "7d": 0.92,
+    "21d": 1.96,
+    "45d": 0.9,
+    "90d": -5.14
    },
    "strength_scores": {
-    "7d": 100.0,
-    "21d": 93.51,
-    "45d": 69.5,
-    "90d": 50.54
+    "7d": 85.73,
+    "21d": 100.0,
+    "45d": 87.41,
+    "90d": 41.04
    },
-   "volatility_long": 0.92,
-   "risk_score": 21.37,
+   "volatility_long": 0.87,
+   "risk_score": 25.82,
    "risk_level": "Low",
-   "overall_score": 61.28,
+   "overall_score": 62.73,
    "trend_phase": "Improving",
    "momentum_labels": {
-    "7d": "Mild Bullish",
+    "7d": "Flat",
     "21d": "Flat",
     "45d": "Mild Bearish",
-    "90d": "Mild Bearish"
+    "90d": "Strong Bearish"
    },
-   "comment": "Finance is in the Improving phase. Outperforming NEPSE by 2.10% over the last 7 days. Returns: 7d +1.43%, 21d +0.27%, 45d -2.14%, 90d -2.10%. Risk is Low on our banding (60-session volatility 0.92, risk score 21.37 of 100)."
+   "comment": "Investment is in the Improving phase. Outperforming NEPSE by 0.92% over the last 7 days. Returns: 7d +0.19%, 21d +0.19%, 45d -3.29%, 90d -7.28%. Risk is Low on our banding (60-session volatility 0.87, risk score 25.82 of 100)."
   },
   {
    "sector": "Trading",
    "rank": 3,
-   "rank_change_1w": 1,
+   "rank_change_1w": -1,
    "returns": {
-    "7d": 0.23,
-    "21d": -2.28,
-    "45d": -1.33,
-    "90d": -0.64
+    "7d": 0.03,
+    "21d": -3.84,
+    "45d": -2.22,
+    "90d": -3.42
    },
    "relative_strength": {
-    "7d": 0.9,
-    "21d": -1.14,
-    "45d": 0.16,
-    "90d": -1.89
+    "7d": 0.76,
+    "21d": -2.08,
+    "45d": 1.98,
+    "90d": -1.28
    },
    "strength_scores": {
-    "7d": 64.43,
-    "21d": 56.99,
-    "45d": 75.51,
-    "90d": 59.02
+    "7d": 80.65,
+    "21d": 45.65,
+    "45d": 96.34,
+    "90d": 63.45
    },
    "volatility_long": 0.74,
-   "risk_score": 36.72,
+   "risk_score": 36.39,
    "risk_level": "Low",
-   "overall_score": 55.81,
+   "overall_score": 60.98,
    "trend_phase": "Improving",
    "momentum_labels": {
     "7d": "Flat",
     "21d": "Mild Bearish",
     "45d": "Mild Bearish",
-    "90d": "Flat"
+    "90d": "Mild Bearish"
    },
-   "comment": "Trading is in the Improving phase. Outperforming NEPSE by 0.90% over the last 7 days. Returns: 7d +0.23%, 21d -2.28%, 45d -1.33%, 90d -0.64%. Risk is Low on our banding (60-session volatility 0.74, risk score 36.72 of 100)."
+   "comment": "Trading is in the Improving phase. Outperforming NEPSE by 0.76% over the last 7 days. Returns: 7d +0.03%, 21d -3.84%, 45d -2.22%, 90d -3.42%. Risk is Low on our banding (60-session volatility 0.74, risk score 36.39 of 100)."
   },
   {
-   "sector": "Investment",
+   "sector": "Finance",
    "rank": 4,
-   "rank_change_1w": -2,
+   "rank_change_1w": 2,
    "returns": {
-    "7d": 0.07,
-    "21d": 0.63,
-    "45d": -0.99,
-    "90d": -4.77
+    "7d": 0.64,
+    "21d": -1.1,
+    "45d": -6.38,
+    "90d": -8.51
    },
    "relative_strength": {
-    "7d": 0.74,
-    "21d": 1.77,
-    "45d": 0.5,
-    "90d": -6.03
+    "7d": 1.36,
+    "21d": 0.67,
+    "45d": -2.18,
+    "90d": -6.38
    },
    "strength_scores": {
-    "7d": 59.73,
-    "21d": 98.77,
-    "45d": 78.04,
-    "90d": 35.01
+    "7d": 100.0,
+    "21d": 82.61,
+    "45d": 61.81,
+    "90d": 33.88
    },
-   "volatility_long": 0.87,
-   "risk_score": 25.94,
+   "volatility_long": 0.94,
+   "risk_score": 19.93,
    "risk_level": "Low",
-   "overall_score": 55.3,
+   "overall_score": 54.68,
    "trend_phase": "Improving",
-   "momentum_labels": {
-    "7d": "Flat",
-    "21d": "Flat",
-    "45d": "Flat",
-    "90d": "Mild Bearish"
-   },
-   "comment": "Investment is in the Improving phase. Outperforming NEPSE by 0.74% over the last 7 days. Returns: 7d +0.07%, 21d +0.63%, 45d -0.99%, 90d -4.77%. Risk is Low on our banding (60-session volatility 0.87, risk score 25.94 of 100)."
-  },
-  {
-   "sector": "Hydropower",
-   "rank": 5,
-   "rank_change_1w": -2,
-   "returns": {
-    "7d": -0.77,
-    "21d": -2.39,
-    "45d": -3.75,
-    "90d": -2.24
-   },
-   "relative_strength": {
-    "7d": -0.11,
-    "21d": -1.25,
-    "45d": -2.26,
-    "90d": -3.49
-   },
-   "strength_scores": {
-    "7d": 34.72,
-    "21d": 55.47,
-    "45d": 57.38,
-    "90d": 49.72
-   },
-   "volatility_long": 0.88,
-   "risk_score": 24.82,
-   "risk_level": "Low",
-   "overall_score": 41.97,
-   "trend_phase": "Lagging",
-   "momentum_labels": {
-    "7d": "Flat",
-    "21d": "Mild Bearish",
-    "45d": "Mild Bearish",
-    "90d": "Mild Bearish"
-   },
-   "comment": "Hydropower is in the Lagging phase. Underperforming NEPSE by 0.11% over the last 7 days. Returns: 7d -0.77%, 21d -2.39%, 45d -3.75%, 90d -2.24%. Risk is Low on our banding (60-session volatility 0.88, risk score 24.82 of 100)."
-  },
-  {
-   "sector": "Life Insurance",
-   "rank": 6,
-   "rank_change_1w": 0,
-   "returns": {
-    "7d": -0.6,
-    "21d": -2.36,
-    "45d": -5.06,
-    "90d": -1.77
-   },
-   "relative_strength": {
-    "7d": 0.06,
-    "21d": -1.23,
-    "45d": -3.57,
-    "90d": -3.02
-   },
-   "strength_scores": {
-    "7d": 39.67,
-    "21d": 55.79,
-    "45d": 47.58,
-    "90d": 52.47
-   },
-   "volatility_long": 0.87,
-   "risk_score": 25.65,
-   "risk_level": "Low",
-   "overall_score": 41.91,
-   "trend_phase": "Lagging",
    "momentum_labels": {
     "7d": "Flat",
     "21d": "Mild Bearish",
     "45d": "Strong Bearish",
-    "90d": "Mild Bearish"
+    "90d": "Strong Bearish"
    },
-   "comment": "Life Insurance is in the Lagging phase. Outperforming NEPSE by 0.06% over the last 7 days. Returns: 7d -0.60%, 21d -2.36%, 45d -5.06%, 90d -1.77%. Risk is Low on our banding (60-session volatility 0.87, risk score 25.65 of 100)."
+   "comment": "Finance is in the Improving phase. Outperforming NEPSE by 1.36% over the last 7 days. Returns: 7d +0.64%, 21d -1.10%, 45d -6.38%, 90d -8.51%. Risk is Low on our banding (60-session volatility 0.94, risk score 19.93 of 100)."
+  },
+  {
+   "sector": "Life Insurance",
+   "rank": 5,
+   "rank_change_1w": 2,
+   "returns": {
+    "7d": -0.31,
+    "21d": -2.21,
+    "45d": -7.59,
+    "90d": -5.93
+   },
+   "relative_strength": {
+    "7d": 0.42,
+    "21d": -0.45,
+    "45d": -3.39,
+    "90d": -3.79
+   },
+   "strength_scores": {
+    "7d": 69.75,
+    "21d": 67.62,
+    "45d": 51.73,
+    "90d": 48.89
+   },
+   "volatility_long": 0.86,
+   "risk_score": 26.4,
+   "risk_level": "Low",
+   "overall_score": 49.57,
+   "trend_phase": "Improving",
+   "momentum_labels": {
+    "7d": "Flat",
+    "21d": "Mild Bearish",
+    "45d": "Strong Bearish",
+    "90d": "Strong Bearish"
+   },
+   "comment": "Life Insurance is in the Improving phase. Outperforming NEPSE by 0.42% over the last 7 days. Returns: 7d -0.31%, 21d -2.21%, 45d -7.59%, 90d -5.93%. Risk is Low on our banding (60-session volatility 0.86, risk score 26.40 of 100)."
+  },
+  {
+   "sector": "Hydropower",
+   "rank": 6,
+   "rank_change_1w": -1,
+   "returns": {
+    "7d": -0.52,
+    "21d": -2.77,
+    "45d": -5.47,
+    "90d": -6.18
+   },
+   "relative_strength": {
+    "7d": 0.21,
+    "21d": -1.0,
+    "45d": -1.28,
+    "90d": -4.04
+   },
+   "strength_scores": {
+    "7d": 63.01,
+    "21d": 60.14,
+    "45d": 69.31,
+    "90d": 47.45
+   },
+   "volatility_long": 0.88,
+   "risk_score": 25.15,
+   "risk_level": "Low",
+   "overall_score": 49.53,
+   "trend_phase": "Improving",
+   "momentum_labels": {
+    "7d": "Flat",
+    "21d": "Mild Bearish",
+    "45d": "Strong Bearish",
+    "90d": "Strong Bearish"
+   },
+   "comment": "Hydropower is in the Improving phase. Outperforming NEPSE by 0.21% over the last 7 days. Returns: 7d -0.52%, 21d -2.77%, 45d -5.47%, 90d -6.18%. Risk is Low on our banding (60-session volatility 0.88, risk score 25.15 of 100)."
   },
   {
    "sector": "Hotels and Tourism",
    "rank": 7,
-   "rank_change_1w": 1,
+   "rank_change_1w": 3,
    "returns": {
-    "7d": -0.42,
-    "21d": -1.56,
-    "45d": -5.05,
-    "90d": -10.8
+    "7d": -0.99,
+    "21d": -2.03,
+    "45d": -8.57,
+    "90d": -14.35
    },
    "relative_strength": {
-    "7d": 0.24,
-    "21d": -0.42,
-    "45d": -3.56,
-    "90d": -12.05
+    "7d": -0.26,
+    "21d": -0.27,
+    "45d": -4.37,
+    "90d": -12.21
    },
    "strength_scores": {
-    "7d": 44.97,
-    "21d": 67.37,
-    "45d": 47.7,
+    "7d": 47.99,
+    "21d": 70.05,
+    "45d": 43.61,
     "90d": 0.0
    },
-   "volatility_long": 0.88,
-   "risk_score": 24.57,
+   "volatility_long": 0.89,
+   "risk_score": 24.16,
    "risk_level": "Low",
-   "overall_score": 35.38,
+   "overall_score": 35.54,
    "trend_phase": "Lagging",
    "momentum_labels": {
     "7d": "Flat",
@@ -312,34 +312,34 @@
     "45d": "Strong Bearish",
     "90d": "Strong Bearish"
    },
-   "comment": "Hotels and Tourism is in the Lagging phase. Outperforming NEPSE by 0.24% over the last 7 days. Returns: 7d -0.42%, 21d -1.56%, 45d -5.05%, 90d -10.80%. Risk is Low on our banding (60-session volatility 0.88, risk score 24.57 of 100)."
+   "comment": "Hotels and Tourism is in the Lagging phase. Underperforming NEPSE by 0.26% over the last 7 days. Returns: 7d -0.99%, 21d -2.03%, 45d -8.57%, 90d -14.35%. Risk is Low on our banding (60-session volatility 0.89, risk score 24.16 of 100)."
   },
   {
    "sector": "Non Life Insurance",
    "rank": 8,
-   "rank_change_1w": 1,
+   "rank_change_1w": 0,
    "returns": {
-    "7d": -0.08,
-    "21d": -2.08,
-    "45d": -5.44,
-    "90d": -6.07
+    "7d": -0.59,
+    "21d": -2.07,
+    "45d": -8.11,
+    "90d": -11.45
    },
    "relative_strength": {
-    "7d": 0.58,
-    "21d": -0.94,
-    "45d": -3.95,
-    "90d": -7.32
+    "7d": 0.14,
+    "21d": -0.3,
+    "45d": -3.91,
+    "90d": -9.32
    },
    "strength_scores": {
-    "7d": 55.12,
-    "21d": 59.85,
-    "45d": 44.77,
-    "90d": 27.49
+    "7d": 60.68,
+    "21d": 69.59,
+    "45d": 47.43,
+    "90d": 16.81
    },
    "volatility_long": 1.17,
    "risk_score": 0.0,
    "risk_level": "Low",
-   "overall_score": 32.76,
+   "overall_score": 34.04,
    "trend_phase": "Improving",
    "momentum_labels": {
     "7d": "Flat",
@@ -347,104 +347,104 @@
     "45d": "Strong Bearish",
     "90d": "Strong Bearish"
    },
-   "comment": "Non Life Insurance is in the Improving phase. Outperforming NEPSE by 0.58% over the last 7 days. Returns: 7d -0.08%, 21d -2.08%, 45d -5.44%, 90d -6.07%. Risk is Low on our banding (60-session volatility 1.17, risk score 0.00 of 100)."
-  },
-  {
-   "sector": "Microfinance",
-   "rank": 9,
-   "rank_change_1w": 1,
-   "returns": {
-    "7d": 0.31,
-    "21d": -4.99,
-    "45d": -8.38,
-    "90d": -9.35
-   },
-   "relative_strength": {
-    "7d": 0.97,
-    "21d": -3.85,
-    "45d": -6.89,
-    "90d": -10.6
-   },
-   "strength_scores": {
-    "7d": 66.76,
-    "21d": 18.14,
-    "45d": 22.74,
-    "90d": 8.45
-   },
-   "volatility_long": 0.73,
-   "risk_score": 38.03,
-   "risk_level": "Low",
-   "overall_score": 31.72,
-   "trend_phase": "Improving",
-   "momentum_labels": {
-    "7d": "Flat",
-    "21d": "Mild Bearish",
-    "45d": "Strong Bearish",
-    "90d": "Strong Bearish"
-   },
-   "comment": "Microfinance is in the Improving phase. Outperforming NEPSE by 0.97% over the last 7 days. Returns: 7d +0.31%, 21d -4.99%, 45d -8.38%, 90d -9.35%. Risk is Low on our banding (60-session volatility 0.73, risk score 38.03 of 100)."
+   "comment": "Non Life Insurance is in the Improving phase. Outperforming NEPSE by 0.14% over the last 7 days. Returns: 7d -0.59%, 21d -2.07%, 45d -8.11%, 90d -11.45%. Risk is Low on our banding (60-session volatility 1.17, risk score 0.00 of 100)."
   },
   {
    "sector": "Development Bank",
-   "rank": 10,
-   "rank_change_1w": -3,
+   "rank": 9,
+   "rank_change_1w": 0,
    "returns": {
-    "7d": -1.94,
-    "21d": -2.6,
-    "45d": -4.34,
-    "90d": -6.5
+    "7d": -1.75,
+    "21d": -3.86,
+    "45d": -9.0,
+    "90d": -9.53
    },
    "relative_strength": {
-    "7d": -1.28,
-    "21d": -1.46,
-    "45d": -2.85,
-    "90d": -7.75
+    "7d": -1.02,
+    "21d": -2.1,
+    "45d": -4.8,
+    "90d": -7.39
    },
    "strength_scores": {
-    "7d": 0.0,
-    "21d": 52.4,
-    "45d": 53.01,
-    "90d": 24.99
+    "7d": 23.57,
+    "21d": 45.44,
+    "45d": 40.03,
+    "90d": 27.99
    },
-   "volatility_long": 0.86,
-   "risk_score": 26.38,
+   "volatility_long": 0.87,
+   "risk_score": 25.87,
    "risk_level": "Low",
-   "overall_score": 30.73,
+   "overall_score": 31.74,
    "trend_phase": "Lagging",
    "momentum_labels": {
     "7d": "Mild Bearish",
     "21d": "Mild Bearish",
-    "45d": "Mild Bearish",
+    "45d": "Strong Bearish",
     "90d": "Strong Bearish"
    },
-   "comment": "Development Bank is in the Lagging phase. Underperforming NEPSE by 1.28% over the last 7 days. Returns: 7d -1.94%, 21d -2.60%, 45d -4.34%, 90d -6.50%. Risk is Low on our banding (60-session volatility 0.86, risk score 26.38 of 100)."
+   "comment": "Development Bank is in the Lagging phase. Underperforming NEPSE by 1.02% over the last 7 days. Returns: 7d -1.75%, 21d -3.86%, 45d -9.00%, 90d -9.53%. Risk is Low on our banding (60-session volatility 0.87, risk score 25.87 of 100)."
+  },
+  {
+   "sector": "Microfinance",
+   "rank": 10,
+   "rank_change_1w": -6,
+   "returns": {
+    "7d": -2.49,
+    "21d": -4.84,
+    "45d": -9.82,
+    "90d": -12.28
+   },
+   "relative_strength": {
+    "7d": -1.76,
+    "21d": -3.08,
+    "45d": -5.63,
+    "90d": -10.14
+   },
+   "strength_scores": {
+    "7d": 0.0,
+    "21d": 32.27,
+    "45d": 33.17,
+    "90d": 12.01
+   },
+   "volatility_long": 0.73,
+   "risk_score": 37.95,
+   "risk_level": "Low",
+   "overall_score": 24.94,
+   "trend_phase": "Lagging",
+   "momentum_labels": {
+    "7d": "Mild Bearish",
+    "21d": "Mild Bearish",
+    "45d": "Strong Bearish",
+    "90d": "Strong Bearish"
+   },
+   "comment": "Microfinance is in the Lagging phase. Underperforming NEPSE by 1.76% over the last 7 days. Returns: 7d -2.49%, 21d -4.84%, 45d -9.82%, 90d -12.28%. Risk is Low on our banding (60-session volatility 0.73, risk score 37.95 of 100)."
   },
   {
    "sector": "Manufacturing and Processing",
    "rank": 11,
    "rank_change_1w": 0,
    "returns": {
-    "7d": -1.21,
-    "21d": -6.26,
-    "45d": -11.42,
-    "90d": -9.19
+    "7d": -1.4,
+    "21d": -7.24,
+    "45d": -13.81,
+    "90d": -12.28
    },
    "relative_strength": {
-    "7d": -0.54,
-    "21d": -5.12,
-    "45d": -9.93,
-    "90d": -10.44
+    "7d": -0.68,
+    "21d": -5.47,
+    "45d": -9.62,
+    "90d": -10.14
    },
    "strength_scores": {
-    "7d": 21.81,
+    "7d": 34.64,
     "21d": 0.0,
     "45d": 0.0,
-    "90d": 9.39
+    "90d": 12.03
    },
-   "volatility_long": 0.89,
-   "risk_score": 24.18,
+   "volatility_long": 0.9,
+   "risk_score": 23.26,
    "risk_level": "Low",
-   "overall_score": 12.71,
+   "overall_score": 15.14,
    "trend_phase": "Lagging",
    "momentum_labels": {
     "7d": "Mild Bearish",
@@ -452,14 +452,14 @@
     "45d": "Strong Bearish",
     "90d": "Strong Bearish"
    },
-   "comment": "Manufacturing and Processing is in the Lagging phase. Underperforming NEPSE by 0.54% over the last 7 days. Returns: 7d -1.21%, 21d -6.26%, 45d -11.42%, 90d -9.19%. Risk is Low on our banding (60-session volatility 0.89, risk score 24.18 of 100)."
+   "comment": "Manufacturing and Processing is in the Lagging phase. Underperforming NEPSE by 0.68% over the last 7 days. Returns: 7d -1.40%, 21d -7.24%, 45d -13.81%, 90d -12.28%. Risk is Low on our banding (60-session volatility 0.90, risk score 23.26 of 100)."
   }
  ],
  "persistence": {
-  "snapshots": 134,
+  "snapshots": 133,
   "horizon_days": 28,
-  "overall_rank_rho": 0.397,
-  "leader_still_top3_pct": 62.7,
+  "overall_rank_rho": 0.396,
+  "leader_still_top3_pct": 60.2,
   "basis": "weekly snapshots over the trailing 3 years; the same strength board recomputed 28 calendar days later"
  },
  "methodology": {
