@@ -7,14 +7,14 @@
  "status": "PROVISIONAL",
  "asof": "2026-12-16",
  "prev_session": "2026-12-15",
- "quotes_asof": "2026-12-16T05:47:19.628Z",
- "quotes_count": 251,
- "built_at": "2026-12-16T11:32:36+05:45",
+ "quotes_asof": "2026-12-16T05:48:00.321Z",
+ "quotes_count": 252,
+ "built_at": "2026-12-16T11:33:15+05:45",
  "source": "Live NEPSE quotes (official API via the Nepse Decode quote layer): last-traded prices and cumulative volume/turnover for the session so far; previous closes from the final-revised archive (adjusted where it covers a symbol, else raw); share counts and the official divisor carried from the previous session's official EOD state \u2014 the same model v2 arithmetic as the final board",
  "index": {
   "prev_close": 2574.72,
-  "close": 2571.78,
-  "change": -2.92,
+  "close": 2571.77,
+  "change": -2.94,
   "pct_change": -0.11,
   "source": "live quote feed (NEPSE official API via the Nepse Decode quote layer): the live index value and its published change; the previous close from the archived official EOD snapshot"
  },
@@ -23,13 +23,13 @@
   "source": "REJECTED 2026-12-15 implied divisor Rs 1,522,102,923/pt (-11.7% vs last plausible 2026-12-14 implied Rs 1,724,181,120/pt) \u2014 falling back to last plausible implied divisor (2026-12-14 EOD snapshot); last published implied divisor (2026-12-14 EOD snapshot)"
  },
  "reconciliation": {
-  "official_change": -2.92,
-  "explained": -4.76,
-  "residual": 1.84,
-  "gap": 1.84,
-  "explained_pct": 163.07,
-  "gross_up": 3.71,
-  "gross_down": -8.47,
+  "official_change": -2.94,
+  "explained": -4.77,
+  "residual": 1.83,
+  "gap": 1.83,
+  "explained_pct": 162.3,
+  "gross_up": 3.44,
+  "gross_down": -8.21,
   "divisor_rs_per_point": 1724181120.47,
   "divisor_source": "REJECTED 2026-12-15 implied divisor Rs 1,522,102,923/pt (-11.7% vs last plausible 2026-12-14 implied Rs 1,724,181,120/pt) \u2014 falling back to last plausible implied divisor (2026-12-14 EOD snapshot); last published implied divisor (2026-12-14 EOD snapshot)",
   "residual_tolerance_pts": 2.5,
@@ -39,7 +39,7 @@
   "scored_symbols": 278,
   "universe_symbols": 434,
   "cap_scored_prev_rs": 4406224109643.75,
-  "cap_scored_rs": 4398014395916.25,
+  "cap_scored_rs": 4397996924816.25,
   "official_total_cap_rs": 4439283614494.89,
   "total_cap_prev_rs": 4439283614494.89,
   "cap_coverage_pct": 99.26,
@@ -53,18 +53,40 @@
  },
  "sectors": [
   {
+   "sector": "Commercial Bank",
+   "points": 0.54,
+   "symbols": 19,
+   "advancers": 6,
+   "decliners": 7,
+   "unchanged": 6,
+   "index_level": null,
+   "change_pct": 0.07,
+   "weight_pct": 18.36,
+   "cap_weight_pct": 29.5,
+   "turnover_rs": 81735212.7,
+   "volume": 307205,
+   "top_contributor": {
+    "symbol": "NIMB",
+    "points": 0.495
+   },
+   "top_detractor": {
+    "symbol": "SCB",
+    "points": -0.169
+   }
+  },
+  {
    "sector": "Life Insurance",
-   "points": 0.349,
+   "points": 0.343,
    "symbols": 14,
    "advancers": 6,
    "decliners": 4,
    "unchanged": 4,
    "index_level": null,
    "change_pct": 0.17,
-   "weight_pct": 11.94,
+   "weight_pct": 11.68,
    "cap_weight_pct": 7.84,
-   "turnover_rs": 1574724.5,
-   "volume": 4271,
+   "turnover_rs": 1627404.5,
+   "volume": 4443,
    "top_contributor": {
     "symbol": "LICN",
     "points": 0.207
@@ -72,28 +94,6 @@
    "top_detractor": {
     "symbol": "ALICL",
     "points": -0.058
-   }
-  },
-  {
-   "sector": "Commercial Bank",
-   "points": 0.315,
-   "symbols": 19,
-   "advancers": 7,
-   "decliners": 9,
-   "unchanged": 3,
-   "index_level": null,
-   "change_pct": 0.04,
-   "weight_pct": 10.78,
-   "cap_weight_pct": 29.5,
-   "turnover_rs": 80572500.7,
-   "volume": 303033,
-   "top_contributor": {
-    "symbol": "NIMB",
-    "points": 0.614
-   },
-   "top_detractor": {
-    "symbol": "SBL",
-    "points": -0.229
    }
   },
   {
@@ -105,7 +105,7 @@
    "unchanged": 2,
    "index_level": null,
    "change_pct": 0.27,
-   "weight_pct": 10.0,
+   "weight_pct": 9.93,
    "cap_weight_pct": 4.16,
    "turnover_rs": 503325.0,
    "volume": 878,
@@ -127,10 +127,10 @@
    "unchanged": 3,
    "index_level": null,
    "change_pct": 0.07,
-   "weight_pct": 3.85,
+   "weight_pct": 3.82,
    "cap_weight_pct": 6.39,
-   "turnover_rs": 11898904.5,
-   "volume": 20963,
+   "turnover_rs": 11934994.5,
+   "volume": 21073,
    "top_contributor": {
     "symbol": "HIDCL",
     "points": 0.072
@@ -142,17 +142,17 @@
   },
   {
    "sector": "Finance",
-   "points": -0.044,
+   "points": -0.004,
    "symbols": 13,
    "advancers": 7,
    "decliners": 4,
    "unchanged": 2,
    "index_level": null,
-   "change_pct": -0.12,
-   "weight_pct": -1.49,
+   "change_pct": -0.01,
+   "weight_pct": -0.13,
    "cap_weight_pct": 1.37,
-   "turnover_rs": 23473546.3,
-   "volume": 45063,
+   "turnover_rs": 23570703.3,
+   "volume": 45243,
    "top_contributor": {
     "symbol": "PFL",
     "points": 0.066
@@ -164,17 +164,17 @@
   },
   {
    "sector": "Manufacturing and Processing",
-   "points": -0.046,
+   "points": -0.076,
    "symbols": 16,
    "advancers": 7,
    "decliners": 4,
    "unchanged": 5,
    "index_level": null,
-   "change_pct": -0.02,
-   "weight_pct": -1.57,
+   "change_pct": -0.04,
+   "weight_pct": -2.59,
    "cap_weight_pct": 8.07,
-   "turnover_rs": 23253618.6,
-   "volume": 28804,
+   "turnover_rs": 23263920.6,
+   "volume": 28824,
    "top_contributor": {
     "symbol": "RSML",
     "points": 0.088
@@ -185,40 +185,18 @@
    }
   },
   {
-   "sector": "Development Bank",
-   "points": -0.466,
-   "symbols": 16,
-   "advancers": 4,
-   "decliners": 10,
-   "unchanged": 2,
-   "index_level": null,
-   "change_pct": -0.41,
-   "weight_pct": -15.97,
-   "cap_weight_pct": 4.37,
-   "turnover_rs": 8585277.6,
-   "volume": 15921,
-   "top_contributor": {
-    "symbol": "CORBL",
-    "points": 0.024
-   },
-   "top_detractor": {
-    "symbol": "EDBL",
-    "points": -0.188
-   }
-  },
-  {
    "sector": "Microfinance",
-   "points": -0.498,
+   "points": -0.487,
    "symbols": 49,
    "advancers": 10,
    "decliners": 15,
    "unchanged": 24,
    "index_level": null,
    "change_pct": -0.27,
-   "weight_pct": -17.06,
+   "weight_pct": -16.58,
    "cap_weight_pct": 7.1,
-   "turnover_rs": 8562823.63,
-   "volume": 9439,
+   "turnover_rs": 8685588.53,
+   "volume": 9617,
    "top_contributor": {
     "symbol": "ANLB",
     "points": 0.091
@@ -229,47 +207,69 @@
    }
   },
   {
-   "sector": "Non Life Insurance",
-   "points": -0.51,
-   "symbols": 15,
-   "advancers": 1,
-   "decliners": 8,
-   "unchanged": 6,
+   "sector": "Development Bank",
+   "points": -0.491,
+   "symbols": 16,
+   "advancers": 4,
+   "decliners": 10,
+   "unchanged": 2,
    "index_level": null,
-   "change_pct": -0.27,
-   "weight_pct": -17.47,
-   "cap_weight_pct": 7.34,
-   "turnover_rs": 5277037.0,
-   "volume": 11503,
+   "change_pct": -0.44,
+   "weight_pct": -16.71,
+   "cap_weight_pct": 4.37,
+   "turnover_rs": 8778887.6,
+   "volume": 16281,
    "top_contributor": {
-    "symbol": "HRL",
-    "points": 0.158
+    "symbol": "CORBL",
+    "points": 0.019
    },
    "top_detractor": {
-    "symbol": "NRIC",
-    "points": -0.28
+    "symbol": "EDBL",
+    "points": -0.188
    }
   },
   {
    "sector": "Hotels and Tourism",
-   "points": -0.632,
+   "points": -0.629,
    "symbols": 8,
    "advancers": 2,
    "decliners": 3,
    "unchanged": 3,
    "index_level": null,
-   "change_pct": -1.44,
-   "weight_pct": -21.64,
+   "change_pct": -1.43,
+   "weight_pct": -21.38,
    "cap_weight_pct": 1.71,
-   "turnover_rs": 12125054.8,
-   "volume": 26824,
+   "turnover_rs": 12171804.8,
+   "volume": 26924,
    "top_contributor": {
     "symbol": "CITY",
     "points": 0.035
    },
    "top_detractor": {
     "symbol": "SHL",
-    "points": -0.648
+    "points": -0.644
+   }
+  },
+  {
+   "sector": "Non Life Insurance",
+   "points": -0.636,
+   "symbols": 15,
+   "advancers": 1,
+   "decliners": 8,
+   "unchanged": 6,
+   "index_level": null,
+   "change_pct": -0.34,
+   "weight_pct": -21.64,
+   "cap_weight_pct": 7.34,
+   "turnover_rs": 5692796.0,
+   "volume": 12500,
+   "top_contributor": {
+    "symbol": "HRL",
+    "points": 0.032
+   },
+   "top_detractor": {
+    "symbol": "NRIC",
+    "points": -0.28
    }
   },
   {
@@ -281,7 +281,7 @@
    "unchanged": 1,
    "index_level": null,
    "change_pct": -1.26,
-   "weight_pct": -42.21,
+   "weight_pct": -41.93,
    "cap_weight_pct": 3.8,
    "turnover_rs": 72550.0,
    "volume": 20,
@@ -296,17 +296,17 @@
   },
   {
    "sector": "Hydropower",
-   "points": -2.401,
+   "points": -2.503,
    "symbols": 113,
    "advancers": 32,
-   "decliners": 58,
-   "unchanged": 23,
+   "decliners": 59,
+   "unchanged": 22,
    "index_level": null,
-   "change_pct": -0.53,
-   "weight_pct": -82.22,
+   "change_pct": -0.55,
+   "weight_pct": -85.12,
    "cap_weight_pct": 17.61,
-   "turnover_rs": 116680265.3,
-   "volume": 295917,
+   "turnover_rs": 117543934.3,
+   "volume": 298388,
    "top_contributor": {
     "symbol": "MEL",
     "points": 0.072
@@ -319,8 +319,8 @@
  ],
  "residual_row": {
   "label": "Residual \u2014 outside this board",
-  "points": 1.842,
-  "weight_pct": 63.07,
+  "points": 1.832,
+  "weight_pct": 62.3,
   "note": "the net move of everything the official index counts that this board cannot score (unscored and newly listed names), plus any official divisor adjustment \u2014 printed, never netted away"
  },
  "top_gainers": {
@@ -330,17 +330,17 @@
     "symbol": "NIMB",
     "name": "Nepal Investment Mega Bank Limited",
     "sector": "Commercial Bank",
-    "close": 217.5,
+    "close": 216.9,
     "prev_close": 214.4,
-    "pct_change": 1.45,
-    "points": 0.614,
+    "pct_change": 1.17,
+    "points": 0.495,
     "shares": 341286000,
     "shares_source": "filings",
     "price_source": "live LTP",
     "market_cap_prev_rs": 73171718400.0,
     "weight_pct": 1.6483,
-    "volume": 124078,
-    "turnover_rs": 26804825.8,
+    "volume": 125528,
+    "turnover_rs": 27119375.8,
     "traded": true
    },
    {
@@ -399,24 +399,6 @@
    },
    {
     "rank": 5,
-    "symbol": "HRL",
-    "name": "Himalayan Reinsurance Limited",
-    "sector": "Non Life Insurance",
-    "close": 419.0,
-    "prev_close": 416.5,
-    "pct_change": 0.6,
-    "points": 0.158,
-    "shares": 108680000,
-    "shares_source": "filings",
-    "price_source": "live LTP",
-    "market_cap_prev_rs": 45265220000.0,
-    "weight_pct": 1.0197,
-    "volume": 7317,
-    "turnover_rs": 3052374.3,
-    "traded": true
-   },
-   {
-    "rank": 6,
     "symbol": "LSL",
     "name": "Laxmi Sunrise Bank Limited",
     "sector": "Commercial Bank",
@@ -434,7 +416,7 @@
     "traded": true
    },
    {
-    "rank": 7,
+    "rank": 6,
     "symbol": "ANLB",
     "name": "Aatmanirbhar Laghubitta Bittiya Sanstha Limited",
     "sector": "Microfinance",
@@ -452,7 +434,7 @@
     "traded": true
    },
    {
-    "rank": 8,
+    "rank": 7,
     "symbol": "NMB",
     "name": "NMB Bank Limited",
     "sector": "Commercial Bank",
@@ -470,7 +452,7 @@
     "traded": true
    },
    {
-    "rank": 9,
+    "rank": 8,
     "symbol": "RSML",
     "name": "Reliance Spinning Mills Limited",
     "sector": "Manufacturing and Processing",
@@ -488,7 +470,7 @@
     "traded": true
    },
    {
-    "rank": 10,
+    "rank": 9,
     "symbol": "CLI",
     "name": "Citizen Life Insurance Company Limited",
     "sector": "Life Insurance",
@@ -504,12 +486,30 @@
     "volume": 165,
     "turnover_rs": 69348,
     "traded": true
+   },
+   {
+    "rank": 10,
+    "symbol": "ULBSL",
+    "name": "Upakar Laghubitta Bittiya Sanstha Limited",
+    "sector": "Microfinance",
+    "close": 2775.0,
+    "prev_close": 2643.3,
+    "pct_change": 4.98,
+    "points": 0.081,
+    "shares": 1061000,
+    "shares_source": "filings",
+    "price_source": "live LTP",
+    "market_cap_prev_rs": 2804541300.0,
+    "weight_pct": 0.0632,
+    "volume": 10,
+    "turnover_rs": 27750,
+    "traded": true
    }
   ],
-  "total_points": 2.135,
-  "total_weight_pct": 14.71,
-  "total_volume": 221570,
-  "total_turnover_rs": 60938511.2
+  "total_points": 1.94,
+  "total_weight_pct": 13.75,
+  "total_volume": 215713,
+  "total_turnover_rs": 58228436.9
  },
  "top_losers": {
   "rows": [
@@ -554,17 +554,17 @@
     "symbol": "SHL",
     "name": "Soaltee Hotel Limited",
     "sector": "Hotels and Tourism",
-    "close": 467.0,
+    "close": 467.5,
     "prev_close": 562,
-    "pct_change": -16.9,
-    "points": -0.648,
+    "pct_change": -16.81,
+    "points": -0.644,
     "shares": 11752000,
     "shares_source": "filings",
     "price_source": "live LTP",
     "market_cap_prev_rs": 6604624000.0,
     "weight_pct": 0.1488,
-    "volume": 22263,
-    "turnover_rs": 10409246.8,
+    "volume": 22363,
+    "turnover_rs": 10455996.8,
     "traded": true
    },
    {
@@ -587,24 +587,6 @@
    },
    {
     "rank": 274,
-    "symbol": "SBL",
-    "name": "Siddhartha Bank Limited",
-    "sector": "Commercial Bank",
-    "close": 433.0,
-    "prev_close": 435,
-    "pct_change": -0.46,
-    "points": -0.229,
-    "shares": 197739000,
-    "shares_source": "filings",
-    "price_source": "live LTP",
-    "market_cap_prev_rs": 86016465000.0,
-    "weight_pct": 1.9376,
-    "volume": 1530,
-    "turnover_rs": 659665.4,
-    "traded": true
-   },
-   {
-    "rank": 273,
     "symbol": "EDBL",
     "name": "Excel Development Bank Ltd.",
     "sector": "Development Bank",
@@ -622,25 +604,7 @@
     "traded": true
    },
    {
-    "rank": 272,
-    "symbol": "NABIL",
-    "name": "Nabil Bank Limited",
-    "sector": "Commercial Bank",
-    "close": 549.0,
-    "prev_close": 549.9,
-    "pct_change": -0.16,
-    "points": -0.174,
-    "shares": 334098000,
-    "shares_source": "filings",
-    "price_source": "live LTP",
-    "market_cap_prev_rs": 183720490200.0,
-    "weight_pct": 4.1385,
-    "volume": 1726,
-    "turnover_rs": 949252.6,
-    "traded": true
-   },
-   {
-    "rank": 271,
+    "rank": 273,
     "symbol": "SCB",
     "name": "Standard Chartered Bank Limited",
     "sector": "Commercial Bank",
@@ -658,7 +622,7 @@
     "traded": true
    },
    {
-    "rank": 270,
+    "rank": 272,
     "symbol": "CHCL",
     "name": "Chilime Hydropower Company Limited",
     "sector": "Hydropower",
@@ -676,7 +640,7 @@
     "traded": true
    },
    {
-    "rank": 269,
+    "rank": 271,
     "symbol": "ALBSL",
     "name": "Asha Laghubitta Bittiya Sanstha Ltd",
     "sector": "Microfinance",
@@ -692,12 +656,48 @@
     "volume": 42,
     "turnover_rs": 41739,
     "traded": true
+   },
+   {
+    "rank": 270,
+    "symbol": "SKBBL",
+    "name": "Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited",
+    "sector": "Microfinance",
+    "close": 714.0,
+    "prev_close": 719,
+    "pct_change": -0.7,
+    "points": -0.143,
+    "shares": 49272000,
+    "shares_source": "filings",
+    "price_source": "live LTP",
+    "market_cap_prev_rs": 35426568000.0,
+    "weight_pct": 0.798,
+    "volume": 1133,
+    "turnover_rs": 811776.8,
+    "traded": true
+   },
+   {
+    "rank": 269,
+    "symbol": "NICL",
+    "name": "Nepal Insurance Co. Ltd.",
+    "sector": "Non Life Insurance",
+    "close": 400.5,
+    "prev_close": 410,
+    "pct_change": -2.32,
+    "points": -0.14,
+    "shares": 25486000,
+    "shares_source": "filings",
+    "price_source": "live LTP",
+    "market_cap_prev_rs": 10449260000.0,
+    "weight_pct": 0.2354,
+    "volume": 270,
+    "turnover_rs": 108135,
+    "traded": true
    }
   ],
-  "total_points": -4.335,
-  "total_weight_pct": 14.94,
-  "total_volume": 52074,
-  "total_turnover_rs": 25799525.8
+  "total_points": -4.211,
+  "total_weight_pct": 9.9,
+  "total_volume": 50321,
+  "total_turnover_rs": 25157269.6
  },
  "rows": [
   {
@@ -705,17 +705,17 @@
    "symbol": "NIMB",
    "name": "Nepal Investment Mega Bank Limited",
    "sector": "Commercial Bank",
-   "close": 217.5,
+   "close": 216.9,
    "prev_close": 214.4,
-   "pct_change": 1.45,
-   "points": 0.614,
+   "pct_change": 1.17,
+   "points": 0.495,
    "shares": 341286000,
    "shares_source": "filings",
    "price_source": "live LTP",
    "market_cap_prev_rs": 73171718400.0,
    "weight_pct": 1.6483,
-   "volume": 124078,
-   "turnover_rs": 26804825.8,
+   "volume": 125528,
+   "turnover_rs": 27119375.8,
    "traded": true
   },
   {
@@ -774,24 +774,6 @@
   },
   {
    "rank": 5,
-   "symbol": "HRL",
-   "name": "Himalayan Reinsurance Limited",
-   "sector": "Non Life Insurance",
-   "close": 419.0,
-   "prev_close": 416.5,
-   "pct_change": 0.6,
-   "points": 0.158,
-   "shares": 108680000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 45265220000.0,
-   "weight_pct": 1.0197,
-   "volume": 7317,
-   "turnover_rs": 3052374.3,
-   "traded": true
-  },
-  {
-   "rank": 6,
    "symbol": "LSL",
    "name": "Laxmi Sunrise Bank Limited",
    "sector": "Commercial Bank",
@@ -809,7 +791,7 @@
    "traded": true
   },
   {
-   "rank": 7,
+   "rank": 6,
    "symbol": "ANLB",
    "name": "Aatmanirbhar Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -827,7 +809,7 @@
    "traded": true
   },
   {
-   "rank": 8,
+   "rank": 7,
    "symbol": "NMB",
    "name": "NMB Bank Limited",
    "sector": "Commercial Bank",
@@ -845,7 +827,7 @@
    "traded": true
   },
   {
-   "rank": 9,
+   "rank": 8,
    "symbol": "RSML",
    "name": "Reliance Spinning Mills Limited",
    "sector": "Manufacturing and Processing",
@@ -863,7 +845,7 @@
    "traded": true
   },
   {
-   "rank": 10,
+   "rank": 9,
    "symbol": "CLI",
    "name": "Citizen Life Insurance Company Limited",
    "sector": "Life Insurance",
@@ -881,7 +863,7 @@
    "traded": true
   },
   {
-   "rank": 11,
+   "rank": 10,
    "symbol": "ULBSL",
    "name": "Upakar Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -899,7 +881,7 @@
    "traded": true
   },
   {
-   "rank": 12,
+   "rank": 11,
    "symbol": "NICA",
    "name": "NIC Asia Bank Ltd.",
    "sector": "Commercial Bank",
@@ -917,7 +899,7 @@
    "traded": true
   },
   {
-   "rank": 13,
+   "rank": 12,
    "symbol": "MEL",
    "name": "Modi Energy Limited",
    "sector": "Hydropower",
@@ -935,7 +917,7 @@
    "traded": true
   },
   {
-   "rank": 14,
+   "rank": 13,
    "symbol": "HIDCL",
    "name": "Hydorelectricity Investment and Development Company Ltd",
    "sector": "Investment",
@@ -953,7 +935,7 @@
    "traded": true
   },
   {
-   "rank": 15,
+   "rank": 14,
    "symbol": "PFL",
    "name": "Pokhara Finance Ltd.",
    "sector": "Finance",
@@ -971,7 +953,7 @@
    "traded": true
   },
   {
-   "rank": 16,
+   "rank": 15,
    "symbol": "API",
    "name": "Api Power Company Ltd.",
    "sector": "Hydropower",
@@ -989,25 +971,7 @@
    "traded": true
   },
   {
-   "rank": 17,
-   "symbol": "HLI",
-   "name": "Himalayan Life Insurance Limited",
-   "sector": "Life Insurance",
-   "close": 288.0,
-   "prev_close": 287,
-   "pct_change": 0.35,
-   "points": 0.053,
-   "shares": 91432000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 26240984000.0,
-   "weight_pct": 0.5911,
-   "volume": 2535,
-   "turnover_rs": 727755,
-   "traded": true
-  },
-  {
-   "rank": 18,
+   "rank": 16,
    "symbol": "GMLI",
    "name": "Guardian Micro Life Insurance Limited ",
    "sector": "Life Insurance",
@@ -1025,7 +989,7 @@
    "traded": true
   },
   {
-   "rank": 19,
+   "rank": 17,
    "symbol": "SLBBL",
    "name": "Swarojgar Laghubitta Bittiya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -1043,7 +1007,7 @@
    "traded": true
   },
   {
-   "rank": 20,
+   "rank": 18,
    "symbol": "NLIC",
    "name": "Nepal Life Insurance Co. Ltd.",
    "sector": "Life Insurance",
@@ -1061,25 +1025,25 @@
    "traded": true
   },
   {
-   "rank": 21,
-   "symbol": "MBL",
-   "name": "Machhapuchhre Bank Limited",
-   "sector": "Commercial Bank",
-   "close": 279.5,
-   "prev_close": 279,
-   "pct_change": 0.18,
-   "points": 0.045,
-   "shares": 154488000,
+   "rank": 19,
+   "symbol": "HLI",
+   "name": "Himalayan Life Insurance Limited",
+   "sector": "Life Insurance",
+   "close": 287.9,
+   "prev_close": 287,
+   "pct_change": 0.31,
+   "points": 0.048,
+   "shares": 91432000,
    "shares_source": "filings",
    "price_source": "live LTP",
-   "market_cap_prev_rs": 43102152000.0,
-   "weight_pct": 0.9709,
-   "volume": 1961,
-   "turnover_rs": 548853.5,
+   "market_cap_prev_rs": 26240984000.0,
+   "weight_pct": 0.5911,
+   "volume": 2685,
+   "turnover_rs": 770940,
    "traded": true
   },
   {
-   "rank": 22,
+   "rank": 20,
    "symbol": "HDL",
    "name": "Himalayan Distillery Limited",
    "sector": "Manufacturing and Processing",
@@ -1097,7 +1061,7 @@
    "traded": true
   },
   {
-   "rank": 23,
+   "rank": 21,
    "symbol": "NBL",
    "name": "Nepal Bank Limited",
    "sector": "Commercial Bank",
@@ -1115,7 +1079,7 @@
    "traded": true
   },
   {
-   "rank": 24,
+   "rank": 22,
    "symbol": "CBBL",
    "name": "Chhimek Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -1133,7 +1097,7 @@
    "traded": true
   },
   {
-   "rank": 25,
+   "rank": 23,
    "symbol": "SMH",
    "name": "Super Mai Hydropower Limited",
    "sector": "Hydropower",
@@ -1151,7 +1115,7 @@
    "traded": true
   },
   {
-   "rank": 26,
+   "rank": 24,
    "symbol": "CITY",
    "name": "City Hotel Limited",
    "sector": "Hotels and Tourism",
@@ -1169,7 +1133,7 @@
    "traded": true
   },
   {
-   "rank": 27,
+   "rank": 25,
    "symbol": "CYCL",
    "name": "CYC Nepal Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -1187,7 +1151,7 @@
    "traded": true
   },
   {
-   "rank": 28,
+   "rank": 26,
    "symbol": "KKHC",
    "name": "Khanikhola Hydropower Co. Ltd.",
    "sector": "Hydropower",
@@ -1205,7 +1169,7 @@
    "traded": true
   },
   {
-   "rank": 29,
+   "rank": 27,
    "symbol": "HIMSTAR",
    "name": "Him Star Urja Company Limited",
    "sector": "Hydropower",
@@ -1223,7 +1187,25 @@
    "traded": true
   },
   {
-   "rank": 30,
+   "rank": 28,
+   "symbol": "HRL",
+   "name": "Himalayan Reinsurance Limited",
+   "sector": "Non Life Insurance",
+   "close": 417.0,
+   "prev_close": 416.5,
+   "pct_change": 0.12,
+   "points": 0.032,
+   "shares": 108680000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 45265220000.0,
+   "weight_pct": 1.0197,
+   "volume": 8314,
+   "turnover_rs": 3468133.3,
+   "traded": true
+  },
+  {
+   "rank": 29,
    "symbol": "USHEC",
    "name": "Upper Solu Hydro Electric Company Limited",
    "sector": "Hydropower",
@@ -1241,7 +1223,7 @@
    "traded": true
   },
   {
-   "rank": 31,
+   "rank": 30,
    "symbol": "NRN",
    "name": "NRN Infrastructure and Development Limited",
    "sector": "Investment",
@@ -1259,7 +1241,7 @@
    "traded": true
   },
   {
-   "rank": 32,
+   "rank": 31,
    "symbol": "BHCL",
    "name": "Bikash Hydropower Company Limited",
    "sector": "Hydropower",
@@ -1277,7 +1259,7 @@
    "traded": true
   },
   {
-   "rank": 33,
+   "rank": 32,
    "symbol": "ICFC",
    "name": "ICFC Finance Limited",
    "sector": "Finance",
@@ -1295,7 +1277,7 @@
    "traded": true
   },
   {
-   "rank": 34,
+   "rank": 33,
    "symbol": "NGPL",
    "name": "Ngadi Group Power Ltd.",
    "sector": "Hydropower",
@@ -1313,7 +1295,7 @@
    "traded": true
   },
   {
-   "rank": 35,
+   "rank": 34,
    "symbol": "RIDI",
    "name": "Ridi Power Company Limited",
    "sector": "Hydropower",
@@ -1331,7 +1313,7 @@
    "traded": true
   },
   {
-   "rank": 36,
+   "rank": 35,
    "symbol": "MMKJL",
    "name": "Mathillo Mailun Khola Jalvidhyut Limited",
    "sector": "Hydropower",
@@ -1349,21 +1331,39 @@
    "traded": true
   },
   {
-   "rank": 37,
-   "symbol": "CORBL",
-   "name": "Corporate Development Bank Limited",
-   "sector": "Development Bank",
-   "close": 627.9,
-   "prev_close": 619.9,
-   "pct_change": 1.29,
-   "points": 0.024,
-   "shares": 5250000,
+   "rank": 36,
+   "symbol": "BNHC",
+   "name": "Buddha Bhumi Nepal Hydropower Company Limited",
+   "sector": "Hydropower",
+   "close": 257.0,
+   "prev_close": 252,
+   "pct_change": 1.98,
+   "points": 0.023,
+   "shares": 8000000,
    "shares_source": "filings",
    "price_source": "live LTP",
-   "market_cap_prev_rs": 3254475000.0,
-   "weight_pct": 0.0733,
-   "volume": 9801,
-   "turnover_rs": 6105688.4,
+   "market_cap_prev_rs": 2016000000.0,
+   "weight_pct": 0.0454,
+   "volume": 57380,
+   "turnover_rs": 14411180,
+   "traded": true
+  },
+  {
+   "rank": 37,
+   "symbol": "DDBL",
+   "name": "Deprosc Laghubitta Bittiya Sanstha Limited",
+   "sector": "Microfinance",
+   "close": 862.9,
+   "prev_close": 861,
+   "pct_change": 0.22,
+   "points": 0.023,
+   "shares": 20551000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 17694411000.0,
+   "weight_pct": 0.3986,
+   "volume": 220,
+   "turnover_rs": 189548.9,
    "traded": true
   },
   {
@@ -1440,6 +1440,24 @@
   },
   {
    "rank": 42,
+   "symbol": "CORBL",
+   "name": "Corporate Development Bank Limited",
+   "sector": "Development Bank",
+   "close": 626.0,
+   "prev_close": 619.9,
+   "pct_change": 0.98,
+   "points": 0.019,
+   "shares": 5250000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 3254475000.0,
+   "weight_pct": 0.0733,
+   "volume": 9811,
+   "turnover_rs": 6111948.4,
+   "traded": true
+  },
+  {
+   "rank": 43,
    "symbol": "MNBBL",
    "name": "Muktinath Bikas Bank Ltd.",
    "sector": "Development Bank",
@@ -1457,7 +1475,7 @@
    "traded": true
   },
   {
-   "rank": 43,
+   "rank": 44,
    "symbol": "MEHL",
    "name": "Manakamana Engineering Hydropower Limited",
    "sector": "Hydropower",
@@ -1475,7 +1493,7 @@
    "traded": true
   },
   {
-   "rank": 44,
+   "rank": 45,
    "symbol": "PROFL",
    "name": "Progressive Finance Limited",
    "sector": "Finance",
@@ -1493,7 +1511,7 @@
    "traded": true
   },
   {
-   "rank": 45,
+   "rank": 46,
    "symbol": "MEN",
    "name": "Mountain Energy Nepal Limited",
    "sector": "Hydropower",
@@ -1511,25 +1529,25 @@
    "traded": true
   },
   {
-   "rank": 46,
-   "symbol": "BNHC",
-   "name": "Buddha Bhumi Nepal Hydropower Company Limited",
-   "sector": "Hydropower",
-   "close": 255.0,
-   "prev_close": 252,
-   "pct_change": 1.19,
-   "points": 0.014,
-   "shares": 8000000,
+   "rank": 47,
+   "symbol": "MPFL",
+   "name": "Multipurpose Finance Company  Limited",
+   "sector": "Finance",
+   "close": 542.5,
+   "prev_close": 538,
+   "pct_change": 0.84,
+   "points": 0.016,
+   "shares": 6102000,
    "shares_source": "filings",
    "price_source": "live LTP",
-   "market_cap_prev_rs": 2016000000.0,
-   "weight_pct": 0.0454,
-   "volume": 57130,
-   "turnover_rs": 14346930,
+   "market_cap_prev_rs": 3282876000.0,
+   "weight_pct": 0.074,
+   "volume": 18100,
+   "turnover_rs": 9774315,
    "traded": true
   },
   {
-   "rank": 47,
+   "rank": 48,
    "symbol": "MKCL",
    "name": "Muktinath Krishi Company Limited",
    "sector": "Unclassified",
@@ -1547,7 +1565,7 @@
    "traded": true
   },
   {
-   "rank": 48,
+   "rank": 49,
    "symbol": "UNHPL",
    "name": "Union Hydropower Limited",
    "sector": "Hydropower",
@@ -1565,7 +1583,7 @@
    "traded": true
   },
   {
-   "rank": 49,
+   "rank": 50,
    "symbol": "UNLB",
    "name": "Unique Nepal Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -1583,7 +1601,7 @@
    "traded": true
   },
   {
-   "rank": 50,
+   "rank": 51,
    "symbol": "HATHY",
    "name": "Hathway Investment Nepal Limited",
    "sector": "Investment",
@@ -1598,24 +1616,6 @@
    "weight_pct": 0.1474,
    "volume": 2957,
    "turnover_rs": 1226133,
-   "traded": true
-  },
-  {
-   "rank": 51,
-   "symbol": "DDBL",
-   "name": "Deprosc Laghubitta Bittiya Sanstha Limited",
-   "sector": "Microfinance",
-   "close": 862.0,
-   "prev_close": 861,
-   "pct_change": 0.12,
-   "points": 0.012,
-   "shares": 20551000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 17694411000.0,
-   "weight_pct": 0.3986,
-   "volume": 152,
-   "turnover_rs": 130905,
    "traded": true
   },
   {
@@ -1710,24 +1710,6 @@
   },
   {
    "rank": 57,
-   "symbol": "MPFL",
-   "name": "Multipurpose Finance Company  Limited",
-   "sector": "Finance",
-   "close": 540.0,
-   "prev_close": 538,
-   "pct_change": 0.37,
-   "points": 0.007,
-   "shares": 6102000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 3282876000.0,
-   "weight_pct": 0.074,
-   "volume": 18010,
-   "turnover_rs": 9725490,
-   "traded": true
-  },
-  {
-   "rank": 58,
    "symbol": "AHL",
    "name": "Asian Hydropower Limited",
    "sector": "Hydropower",
@@ -1745,7 +1727,7 @@
    "traded": true
   },
   {
-   "rank": 59,
+   "rank": 58,
    "symbol": "BANDIPUR",
    "name": "Bandipur Cablecar and Tourism Limited",
    "sector": "Hotels and Tourism",
@@ -1763,7 +1745,7 @@
    "traded": true
   },
   {
-   "rank": 60,
+   "rank": 59,
    "symbol": "BUNGAL",
    "name": "Bungal Hydro Limited",
    "sector": "Hydropower",
@@ -1781,7 +1763,7 @@
    "traded": true
   },
   {
-   "rank": 61,
+   "rank": 60,
    "symbol": "LEC",
    "name": "Liberty Energy Company Limited",
    "sector": "Hydropower",
@@ -1799,7 +1781,7 @@
    "traded": true
   },
   {
-   "rank": 62,
+   "rank": 61,
    "symbol": "VLBS",
    "name": "Vijaya laghubitta Bittiya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -1812,12 +1794,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 4599777000.0,
    "weight_pct": 0.1036,
-   "volume": 41,
-   "turnover_rs": 23847.3,
+   "volume": 151,
+   "turnover_rs": 87968.3,
    "traded": true
   },
   {
-   "rank": 63,
+   "rank": 62,
    "symbol": "SHLB",
    "name": "Shrijanshil Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -1835,7 +1817,7 @@
    "traded": true
   },
   {
-   "rank": 64,
+   "rank": 63,
    "symbol": "CKHL",
    "name": "Chirkhwa Hydropower Limited ",
    "sector": "Hydropower",
@@ -1853,7 +1835,7 @@
    "traded": true
   },
   {
-   "rank": 65,
+   "rank": 64,
    "symbol": "TPC",
    "name": "Terhathum Power Company Limited",
    "sector": "Hydropower",
@@ -1871,7 +1853,7 @@
    "traded": true
   },
   {
-   "rank": 66,
+   "rank": 65,
    "symbol": "NFS",
    "name": "Nepal Finance Ltd.",
    "sector": "Finance",
@@ -1889,7 +1871,7 @@
    "traded": true
   },
   {
-   "rank": 67,
+   "rank": 66,
    "symbol": "ACLBSL",
    "name": "Aarambha Chautari Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -1907,7 +1889,7 @@
    "traded": true
   },
   {
-   "rank": 68,
+   "rank": 67,
    "symbol": "UHEWA",
    "name": "Upper Hewakhola Hydropower Company Limited",
    "sector": "Hydropower",
@@ -1925,7 +1907,7 @@
    "traded": true
   },
   {
-   "rank": 69,
+   "rank": 68,
    "symbol": "SHIVM",
    "name": "SHIVAM CEMENTS LTD",
    "sector": "Manufacturing and Processing",
@@ -1943,7 +1925,7 @@
    "traded": true
   },
   {
-   "rank": 70,
+   "rank": 69,
    "symbol": "SNLI",
    "name": "Sun Nepal Life Insurance Company Limited",
    "sector": "Life Insurance",
@@ -1961,7 +1943,7 @@
    "traded": true
   },
   {
-   "rank": 71,
+   "rank": 70,
    "symbol": "NHPC",
    "name": "National Hydro Power Company Limited",
    "sector": "Hydropower",
@@ -1979,7 +1961,7 @@
    "traded": true
   },
   {
-   "rank": 72,
+   "rank": 71,
    "symbol": "HPPL",
    "name": "Himalayan Power Partner Ltd.",
    "sector": "Hydropower",
@@ -1997,7 +1979,7 @@
    "traded": true
   },
   {
-   "rank": 73,
+   "rank": 72,
    "symbol": "SABBL",
    "name": "Salapa Bikas Bank Limited",
    "sector": "Development Bank",
@@ -2015,7 +1997,7 @@
    "traded": true
   },
   {
-   "rank": 74,
+   "rank": 73,
    "symbol": "MLBL",
    "name": "Mahalaxmi Bikas Bank Ltd.",
    "sector": "Development Bank",
@@ -2033,7 +2015,7 @@
    "traded": true
   },
   {
-   "rank": 75,
+   "rank": 74,
    "symbol": "SANVI",
    "name": "Sanvi Energy Limited",
    "sector": "Hydropower",
@@ -2051,7 +2033,7 @@
    "traded": true
   },
   {
-   "rank": 76,
+   "rank": 75,
    "symbol": "DORDI",
    "name": "Dordi Khola Jal Bidyut Company Limited",
    "sector": "Hydropower",
@@ -2069,7 +2051,7 @@
    "traded": true
   },
   {
-   "rank": 77,
+   "rank": 76,
    "symbol": "SJCL",
    "name": "SANJEN JALAVIDHYUT COMPANY LIMITED",
    "sector": "Hydropower",
@@ -2087,7 +2069,7 @@
    "traded": true
   },
   {
-   "rank": 78,
+   "rank": 77,
    "symbol": "BPCL",
    "name": "Butwal Power Company Limited",
    "sector": "Hydropower",
@@ -2105,7 +2087,7 @@
    "traded": true
   },
   {
-   "rank": 79,
+   "rank": 78,
    "symbol": "MAKAR",
    "name": "Makar Jitumaya Suri Hydropower Limited",
    "sector": "Hydropower",
@@ -2123,7 +2105,7 @@
    "traded": true
   },
   {
-   "rank": 80,
+   "rank": 79,
    "symbol": "SYPNL",
    "name": "SY Panel Nepal Limited",
    "sector": "Manufacturing and Processing",
@@ -2141,7 +2123,7 @@
    "traded": true
   },
   {
-   "rank": 81,
+   "rank": 80,
    "symbol": "RLFL",
    "name": "Reliance Finance Ltd.",
    "sector": "Finance",
@@ -2159,7 +2141,7 @@
    "traded": true
   },
   {
-   "rank": 82,
+   "rank": 81,
    "symbol": "AKJCL",
    "name": "Ankhu Khola Jalvidhyut Company Ltd",
    "sector": "Hydropower",
@@ -2177,7 +2159,7 @@
    "traded": true
   },
   {
-   "rank": 83,
+   "rank": 82,
    "symbol": "BGWT",
    "name": "Bhagawati Hydropower Development Company Limited",
    "sector": "Hydropower",
@@ -2195,7 +2177,7 @@
    "traded": false
   },
   {
-   "rank": 84,
+   "rank": 83,
    "symbol": "BHPL",
    "name": "Barahi Hydropower Public Limited",
    "sector": "Hydropower",
@@ -2213,7 +2195,7 @@
    "traded": false
   },
   {
-   "rank": 85,
+   "rank": 84,
    "symbol": "BJHL",
    "name": "Bhujung Hydropower Limited",
    "sector": "Hydropower",
@@ -2231,7 +2213,7 @@
    "traded": false
   },
   {
-   "rank": 86,
+   "rank": 85,
    "symbol": "BNL",
    "name": "Bottlers Nepal (Balaju) Limited",
    "sector": "Manufacturing and Processing",
@@ -2249,7 +2231,7 @@
    "traded": false
   },
   {
-   "rank": 87,
+   "rank": 86,
    "symbol": "BNT",
    "name": "Bottlers Nepal (Terai) Limited",
    "sector": "Manufacturing and Processing",
@@ -2267,7 +2249,7 @@
    "traded": false
   },
   {
-   "rank": 88,
+   "rank": 87,
    "symbol": "CHDC",
    "name": "CEDB Holdings Limited",
    "sector": "Investment",
@@ -2285,7 +2267,7 @@
    "traded": true
   },
   {
-   "rank": 89,
+   "rank": 88,
    "symbol": "CIT",
    "name": "Citizen Investment Trust",
    "sector": "Investment",
@@ -2303,7 +2285,7 @@
    "traded": true
   },
   {
-   "rank": 90,
+   "rank": 89,
    "symbol": "CZBIL",
    "name": "Citizens Bank International Limited",
    "sector": "Commercial Bank",
@@ -2321,7 +2303,7 @@
    "traded": true
   },
   {
-   "rank": 91,
+   "rank": 90,
    "symbol": "ECL",
    "name": "Everest Colour Limited",
    "sector": "Manufacturing and Processing",
@@ -2339,7 +2321,7 @@
    "traded": true
   },
   {
-   "rank": 92,
+   "rank": 91,
    "symbol": "EHPL",
    "name": "Eastern Hydropower Limited",
    "sector": "Hydropower",
@@ -2357,7 +2339,7 @@
    "traded": true
   },
   {
-   "rank": 93,
+   "rank": 92,
    "symbol": "FOWAD",
    "name": "Forward Microfinance Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -2375,7 +2357,7 @@
    "traded": false
   },
   {
-   "rank": 94,
+   "rank": 93,
    "symbol": "GBLBS",
    "name": "Grameen Bikas Laghubitta Bittiya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -2393,7 +2375,7 @@
    "traded": false
   },
   {
-   "rank": 95,
+   "rank": 94,
    "symbol": "GFCL",
    "name": "Goodwill Finance Limited",
    "sector": "Finance",
@@ -2411,7 +2393,7 @@
    "traded": false
   },
   {
-   "rank": 96,
+   "rank": 95,
    "symbol": "GILB",
    "name": "Global IME Laghubitta Bittiya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -2429,7 +2411,7 @@
    "traded": false
   },
   {
-   "rank": 97,
+   "rank": 96,
    "symbol": "GLBSL",
    "name": "Gurans Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -2447,7 +2429,7 @@
    "traded": false
   },
   {
-   "rank": 98,
+   "rank": 97,
    "symbol": "GMFBS",
    "name": "Ganapati Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -2465,7 +2447,7 @@
    "traded": false
   },
   {
-   "rank": 99,
+   "rank": 98,
    "symbol": "GMFIL",
    "name": "Guheshowori Merchant Bank & Finance Co. Ltd.",
    "sector": "Unclassified",
@@ -2483,7 +2465,7 @@
    "traded": false
   },
   {
-   "rank": 100,
+   "rank": 99,
    "symbol": "GUFL",
    "name": "Gurkhas Finance Ltd.",
    "sector": "Finance",
@@ -2501,7 +2483,7 @@
    "traded": false
   },
   {
-   "rank": 101,
+   "rank": 100,
    "symbol": "HFIN",
    "name": "Hotel Forest Inn Limited",
    "sector": "Hotels and Tourism",
@@ -2519,7 +2501,7 @@
    "traded": true
   },
   {
-   "rank": 102,
+   "rank": 101,
    "symbol": "HLBSL",
    "name": "Himalayan Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -2537,7 +2519,7 @@
    "traded": false
   },
   {
-   "rank": 103,
+   "rank": 102,
    "symbol": "IGI",
    "name": "IGI Prudential insurance Limited",
    "sector": "Non Life Insurance",
@@ -2555,7 +2537,7 @@
    "traded": true
   },
   {
-   "rank": 104,
+   "rank": 103,
    "symbol": "ILI",
    "name": "IME Life Insurance Company Limited",
    "sector": "Life Insurance",
@@ -2573,7 +2555,7 @@
    "traded": true
   },
   {
-   "rank": 105,
+   "rank": 104,
    "symbol": "JHAPA",
    "name": "Jhapa Energy Limited",
    "sector": "Hydropower",
@@ -2591,7 +2573,7 @@
    "traded": false
   },
   {
-   "rank": 106,
+   "rank": 105,
    "symbol": "JSLBB",
    "name": "Janautthan Samudayic Laghubitta Bittya Sanstha Limited",
    "sector": "Microfinance",
@@ -2609,7 +2591,7 @@
    "traded": false
   },
   {
-   "rank": 107,
+   "rank": 106,
    "symbol": "KBSH",
    "name": "Kutheli Bukhari Small Hydropower Limited",
    "sector": "Hydropower",
@@ -2627,7 +2609,7 @@
    "traded": true
   },
   {
-   "rank": 108,
+   "rank": 107,
    "symbol": "KHPL",
    "name": "Kalinchock Hydropower Limited",
    "sector": "Hydropower",
@@ -2645,7 +2627,7 @@
    "traded": true
   },
   {
-   "rank": 109,
+   "rank": 108,
    "symbol": "KPCL",
    "name": "Kalika power Company Ltd",
    "sector": "Hydropower",
@@ -2663,7 +2645,7 @@
    "traded": false
   },
   {
-   "rank": 110,
+   "rank": 109,
    "symbol": "KSBBL",
    "name": "Kamana Sewa Bikas Bank Limited",
    "sector": "Development Bank",
@@ -2681,7 +2663,7 @@
    "traded": false
   },
   {
-   "rank": 111,
+   "rank": 110,
    "symbol": "MATRI",
    "name": "Matribhumi Lagubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -2697,6 +2679,24 @@
    "volume": 0,
    "turnover_rs": 0,
    "traded": false
+  },
+  {
+   "rank": 111,
+   "symbol": "MBL",
+   "name": "Machhapuchhre Bank Limited",
+   "sector": "Commercial Bank",
+   "close": 279.0,
+   "prev_close": 279,
+   "pct_change": 0.0,
+   "points": 0.0,
+   "shares": 154488000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 43102152000.0,
+   "weight_pct": 0.9709,
+   "volume": 2981,
+   "turnover_rs": 834233.5,
+   "traded": true
   },
   {
    "rank": 112,
@@ -2826,6 +2826,24 @@
   },
   {
    "rank": 119,
+   "symbol": "NABIL",
+   "name": "Nabil Bank Limited",
+   "sector": "Commercial Bank",
+   "close": 549.9,
+   "prev_close": 549.9,
+   "pct_change": 0.0,
+   "points": 0.0,
+   "shares": 334098000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 183720490200.0,
+   "weight_pct": 4.1385,
+   "volume": 1976,
+   "turnover_rs": 1086727.6,
+   "traded": true
+  },
+  {
+   "rank": 120,
    "symbol": "NADEP",
    "name": "Nadep Laghubittiya bittya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -2843,7 +2861,7 @@
    "traded": false
   },
   {
-   "rank": 120,
+   "rank": 121,
    "symbol": "NESDO",
    "name": "NESDO Sambridha Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -2861,7 +2879,7 @@
    "traded": false
   },
   {
-   "rank": 121,
+   "rank": 122,
    "symbol": "NHDL",
    "name": "Nepal Hydro Developers Ltd.",
    "sector": "Hydropower",
@@ -2879,7 +2897,7 @@
    "traded": true
   },
   {
-   "rank": 122,
+   "rank": 123,
    "symbol": "NIFRA",
    "name": "Nepal Infrastructure Bank Limited",
    "sector": "Investment",
@@ -2892,12 +2910,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 51624000000.0,
    "weight_pct": 1.1629,
-   "volume": 6351,
-   "turnover_rs": 1507907.2,
+   "volume": 6421,
+   "turnover_rs": 1524637.2,
    "traded": true
   },
   {
-   "rank": 123,
+   "rank": 124,
    "symbol": "NLG",
    "name": "NLG Insurance Company Ltd.",
    "sector": "Non Life Insurance",
@@ -2915,7 +2933,7 @@
    "traded": false
   },
   {
-   "rank": 124,
+   "rank": 125,
    "symbol": "NLICL",
    "name": "National Life Insurance Co. Ltd.",
    "sector": "Life Insurance",
@@ -2933,7 +2951,7 @@
    "traded": false
   },
   {
-   "rank": 125,
+   "rank": 126,
    "symbol": "NMBMF",
    "name": "NMB  Microfinance Bittiya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -2951,7 +2969,7 @@
    "traded": false
   },
   {
-   "rank": 126,
+   "rank": 127,
    "symbol": "NMLBBL",
    "name": "Nerude Mirmire Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -2969,7 +2987,7 @@
    "traded": false
   },
   {
-   "rank": 127,
+   "rank": 128,
    "symbol": "NWCL",
    "name": "Nepal Warehousing Company Limited ",
    "sector": "Unclassified",
@@ -2987,7 +3005,7 @@
    "traded": true
   },
   {
-   "rank": 128,
+   "rank": 129,
    "symbol": "OHL",
    "name": "Oriental Hotels Limited",
    "sector": "Hotels and Tourism",
@@ -3005,7 +3023,7 @@
    "traded": false
   },
   {
-   "rank": 129,
+   "rank": 130,
    "symbol": "PCBL",
    "name": "Prime Commercial Bank Ltd.",
    "sector": "Commercial Bank",
@@ -3018,12 +3036,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 57416152000.0,
    "weight_pct": 1.2934,
-   "volume": 31000,
-   "turnover_rs": 8521758.8,
+   "volume": 31622,
+   "turnover_rs": 8692186.8,
    "traded": true
   },
   {
-   "rank": 130,
+   "rank": 131,
    "symbol": "PMLI",
    "name": "Prabhu Mahalaxmi Life Insurance Limited",
    "sector": "Life Insurance",
@@ -3039,24 +3057,6 @@
    "volume": 0,
    "turnover_rs": 0,
    "traded": false
-  },
-  {
-   "rank": 131,
-   "symbol": "PPL",
-   "name": "People's Power Limited",
-   "sector": "Hydropower",
-   "close": 314.5,
-   "prev_close": 314.5,
-   "pct_change": 0.0,
-   "points": 0.0,
-   "shares": 9489000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 2984290500.0,
-   "weight_pct": 0.0672,
-   "volume": 45,
-   "turnover_rs": 13776.5,
-   "traded": true
   },
   {
    "rank": 132,
@@ -3096,6 +3096,24 @@
   },
   {
    "rank": 134,
+   "symbol": "RFPL",
+   "name": "River Falls Power Limited",
+   "sector": "Hydropower",
+   "close": 380.0,
+   "prev_close": 380,
+   "pct_change": 0.0,
+   "points": 0.0,
+   "shares": 14000000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 5320000000.0,
+   "weight_pct": 0.1198,
+   "volume": 876,
+   "turnover_rs": 332431.8,
+   "traded": true
+  },
+  {
+   "rank": 135,
    "symbol": "RNLI",
    "name": "Reliable Nepal Life Insurance Limited",
    "sector": "Life Insurance",
@@ -3108,12 +3126,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 22917888000.0,
    "weight_pct": 0.5163,
-   "volume": 208,
-   "turnover_rs": 91728,
+   "volume": 220,
+   "turnover_rs": 97020,
    "traded": true
   },
   {
-   "rank": 135,
+   "rank": 136,
    "symbol": "RSDC",
    "name": "RSDC Laghubitta Bittiya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -3131,7 +3149,7 @@
    "traded": false
   },
   {
-   "rank": 136,
+   "rank": 137,
    "symbol": "RURU",
    "name": "Ru Ru Jalbidhyut Pariyojana Limited",
    "sector": "Hydropower",
@@ -3149,7 +3167,7 @@
    "traded": false
   },
   {
-   "rank": 137,
+   "rank": 138,
    "symbol": "SALICO",
    "name": "Sagarmatha Lumbini Insurance Co. Limited",
    "sector": "Non Life Insurance",
@@ -3167,7 +3185,7 @@
    "traded": false
   },
   {
-   "rank": 138,
+   "rank": 139,
    "symbol": "SARBTM",
    "name": "Sarbottam Cement Limited",
    "sector": "Manufacturing and Processing",
@@ -3185,7 +3203,7 @@
    "traded": true
   },
   {
-   "rank": 139,
+   "rank": 140,
    "symbol": "SBI",
    "name": "Nepal SBI Bank Limited",
    "sector": "Commercial Bank",
@@ -3203,25 +3221,25 @@
    "traded": true
   },
   {
-   "rank": 140,
-   "symbol": "SGHC",
-   "name": "Swet-Ganga Hydropower & Construction Limited ",
-   "sector": "Hydropower",
-   "close": 364.5,
-   "prev_close": 364.5,
+   "rank": 141,
+   "symbol": "SBL",
+   "name": "Siddhartha Bank Limited",
+   "sector": "Commercial Bank",
+   "close": 435.0,
+   "prev_close": 435,
    "pct_change": 0.0,
    "points": 0.0,
-   "shares": 15930000,
+   "shares": 197739000,
    "shares_source": "filings",
    "price_source": "live LTP",
-   "market_cap_prev_rs": 5806485000.0,
-   "weight_pct": 0.1308,
-   "volume": 445,
-   "turnover_rs": 162378.5,
+   "market_cap_prev_rs": 86016465000.0,
+   "weight_pct": 1.9376,
+   "volume": 1780,
+   "turnover_rs": 768415.4,
    "traded": true
   },
   {
-   "rank": 141,
+   "rank": 142,
    "symbol": "SHEL",
    "name": "Singati Hydro Energy Limited",
    "sector": "Hydropower",
@@ -3239,7 +3257,7 @@
    "traded": true
   },
   {
-   "rank": 142,
+   "rank": 143,
    "symbol": "SICL",
    "name": "Shikhar Insurance Co. Ltd.",
    "sector": "Non Life Insurance",
@@ -3257,7 +3275,7 @@
    "traded": false
   },
   {
-   "rank": 143,
+   "rank": 144,
    "symbol": "SMATA",
    "name": "Samata Gharelu Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -3275,7 +3293,7 @@
    "traded": false
   },
   {
-   "rank": 144,
+   "rank": 145,
    "symbol": "SMB",
    "name": "Support Microfinance Bittiya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -3293,7 +3311,7 @@
    "traded": false
   },
   {
-   "rank": 145,
+   "rank": 146,
    "symbol": "SMFBS",
    "name": "Swabhimaan Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -3311,7 +3329,7 @@
    "traded": false
   },
   {
-   "rank": 146,
+   "rank": 147,
    "symbol": "SMPDA",
    "name": "Sampada Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -3329,7 +3347,7 @@
    "traded": false
   },
   {
-   "rank": 147,
+   "rank": 148,
    "symbol": "SNORL",
    "name": "Snow Rivers Limited",
    "sector": "Hydropower",
@@ -3347,7 +3365,7 @@
    "traded": true
   },
   {
-   "rank": 148,
+   "rank": 149,
    "symbol": "SPDL",
    "name": "Synergy Power Development Ltd.",
    "sector": "Hydropower",
@@ -3365,7 +3383,7 @@
    "traded": false
   },
   {
-   "rank": 149,
+   "rank": 150,
    "symbol": "SPHL",
    "name": "Sayapatri Hydropower Limited",
    "sector": "Hydropower",
@@ -3383,7 +3401,7 @@
    "traded": false
   },
   {
-   "rank": 150,
+   "rank": 151,
    "symbol": "SPIL",
    "name": "Siddhartha Premier Insurance Limited",
    "sector": "Non Life Insurance",
@@ -3401,7 +3419,7 @@
    "traded": false
   },
   {
-   "rank": 151,
+   "rank": 152,
    "symbol": "SSHL",
    "name": "Shiva Shree Hydropower Ltd",
    "sector": "Hydropower",
@@ -3419,7 +3437,7 @@
    "traded": true
   },
   {
-   "rank": 152,
+   "rank": 153,
    "symbol": "STC",
    "name": "Salt Trading Corporation",
    "sector": "Trading",
@@ -3437,7 +3455,7 @@
    "traded": false
   },
   {
-   "rank": 153,
+   "rank": 154,
    "symbol": "SWBBL",
    "name": "Swabalamban Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -3455,7 +3473,7 @@
    "traded": false
   },
   {
-   "rank": 154,
+   "rank": 155,
    "symbol": "SWMF",
    "name": "Suryodaya Womi Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -3473,7 +3491,7 @@
    "traded": false
   },
   {
-   "rank": 155,
+   "rank": 156,
    "symbol": "TRH",
    "name": "Taragaon Regency Hotel Limited",
    "sector": "Hotels and Tourism",
@@ -3491,7 +3509,7 @@
    "traded": false
   },
   {
-   "rank": 156,
+   "rank": 157,
    "symbol": "TVCL",
    "name": "Trishuli Jal Vidhyut Company Limited ",
    "sector": "Hydropower",
@@ -3509,7 +3527,7 @@
    "traded": false
   },
   {
-   "rank": 157,
+   "rank": 158,
    "symbol": "UMRH",
    "name": "United IDI Mardi RB Hydropower Limited.",
    "sector": "Hydropower",
@@ -3527,7 +3545,7 @@
    "traded": false
   },
   {
-   "rank": 158,
+   "rank": 159,
    "symbol": "UNL",
    "name": "Unilever Nepal Limited",
    "sector": "Manufacturing and Processing",
@@ -3545,7 +3563,7 @@
    "traded": false
   },
   {
-   "rank": 159,
+   "rank": 160,
    "symbol": "USLB",
    "name": "Unnati Sahakarya Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -3563,7 +3581,7 @@
    "traded": false
   },
   {
-   "rank": 160,
+   "rank": 161,
    "symbol": "SWASTIK",
    "name": "Swastik Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -3581,7 +3599,7 @@
    "traded": true
   },
   {
-   "rank": 161,
+   "rank": 162,
    "symbol": "MHNL",
    "name": "Mountain Hydro Nepal Limited",
    "sector": "Hydropower",
@@ -3599,7 +3617,7 @@
    "traded": true
   },
   {
-   "rank": 162,
+   "rank": 163,
    "symbol": "MKHC",
    "name": "Maya Khola Hydropower Company Limited",
    "sector": "Hydropower",
@@ -3612,26 +3630,8 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 2627000000.0,
    "weight_pct": 0.0592,
-   "volume": 285,
-   "turnover_rs": 74809.5,
-   "traded": true
-  },
-  {
-   "rank": 163,
-   "symbol": "HDHPC",
-   "name": "Himal Dolakha Hydropower Company Limited",
-   "sector": "Hydropower",
-   "close": 202.9,
-   "prev_close": 203,
-   "pct_change": -0.05,
-   "points": -0.002,
-   "shares": 28000000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 5684000000.0,
-   "weight_pct": 0.128,
-   "volume": 4964,
-   "turnover_rs": 1006999,
+   "volume": 320,
+   "turnover_rs": 83997,
    "traded": true
   },
   {
@@ -3702,8 +3702,8 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 5086950000.0,
    "weight_pct": 0.1146,
-   "volume": 1100,
-   "turnover_rs": 338682,
+   "volume": 1210,
+   "turnover_rs": 372562,
    "traded": true
   },
   {
@@ -3720,12 +3720,30 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 2694660000.0,
    "weight_pct": 0.0607,
-   "volume": 2450,
-   "turnover_rs": 1189460,
+   "volume": 2490,
+   "turnover_rs": 1208820,
    "traded": true
   },
   {
    "rank": 169,
+   "symbol": "HDHPC",
+   "name": "Himal Dolakha Hydropower Company Limited",
+   "sector": "Hydropower",
+   "close": 202.8,
+   "prev_close": 203,
+   "pct_change": -0.1,
+   "points": -0.003,
+   "shares": 28000000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 5684000000.0,
+   "weight_pct": 0.128,
+   "volume": 5164,
+   "turnover_rs": 1047559,
+   "traded": true
+  },
+  {
+   "rank": 170,
    "symbol": "SIPD",
    "name": "Shikhar power Development Limited",
    "sector": "Hydropower",
@@ -3740,24 +3758,6 @@
    "weight_pct": 0.1126,
    "volume": 439,
    "turnover_rs": 224477,
-   "traded": true
-  },
-  {
-   "rank": 170,
-   "symbol": "SAPDBL",
-   "name": "Saptakoshi Development Bank Ltd",
-   "sector": "Development Bank",
-   "close": 539.0,
-   "prev_close": 539.8,
-   "pct_change": -0.15,
-   "points": -0.004,
-   "shares": 8343000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 4503551400.0,
-   "weight_pct": 0.1014,
-   "volume": 50,
-   "turnover_rs": 26950,
    "traded": true
   },
   {
@@ -4026,8 +4026,8 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 21080051400.0,
    "weight_pct": 0.4749,
-   "volume": 99,
-   "turnover_rs": 41608.7,
+   "volume": 109,
+   "turnover_rs": 45811.7,
    "traded": true
   },
   {
@@ -4158,20 +4158,20 @@
   },
   {
    "rank": 193,
-   "symbol": "RFPL",
-   "name": "River Falls Power Limited",
+   "symbol": "PPL",
+   "name": "People's Power Limited",
    "sector": "Hydropower",
-   "close": 378.4,
-   "prev_close": 380,
-   "pct_change": -0.42,
+   "close": 312.1,
+   "prev_close": 314.5,
+   "pct_change": -0.76,
    "points": -0.013,
-   "shares": 14000000,
+   "shares": 9489000,
    "shares_source": "filings",
    "price_source": "live LTP",
-   "market_cap_prev_rs": 5320000000.0,
-   "weight_pct": 0.1198,
-   "volume": 366,
-   "turnover_rs": 138631.8,
+   "market_cap_prev_rs": 2984290500.0,
+   "weight_pct": 0.0672,
+   "volume": 60,
+   "turnover_rs": 18458,
    "traded": true
   },
   {
@@ -4194,6 +4194,24 @@
   },
   {
    "rank": 195,
+   "symbol": "SGHC",
+   "name": "Swet-Ganga Hydropower & Construction Limited ",
+   "sector": "Hydropower",
+   "close": 363.0,
+   "prev_close": 364.5,
+   "pct_change": -0.41,
+   "points": -0.014,
+   "shares": 15930000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 5806485000.0,
+   "weight_pct": 0.1308,
+   "volume": 455,
+   "turnover_rs": 166008.5,
+   "traded": true
+  },
+  {
+   "rank": 196,
    "symbol": "DLBS",
    "name": "Dhaulagiri Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -4211,7 +4229,7 @@
    "traded": true
   },
   {
-   "rank": 196,
+   "rank": 197,
    "symbol": "IHL",
    "name": "Ingwa Hydropower Limited",
    "sector": "Hydropower",
@@ -4229,7 +4247,7 @@
    "traded": true
   },
   {
-   "rank": 197,
+   "rank": 198,
    "symbol": "BHL",
    "name": "Balephi Hydropower Limited",
    "sector": "Hydropower",
@@ -4242,12 +4260,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 7816314200.0,
    "weight_pct": 0.1761,
-   "volume": 5350,
-   "turnover_rs": 1139881,
+   "volume": 5745,
+   "turnover_rs": 1224016,
    "traded": true
   },
   {
-   "rank": 198,
+   "rank": 199,
    "symbol": "HHL",
    "name": "Himalayan Hydropower Limited",
    "sector": "Hydropower",
@@ -4265,7 +4283,7 @@
    "traded": true
   },
   {
-   "rank": 199,
+   "rank": 200,
    "symbol": "CGH",
    "name": "Chandragiri Hills Limited",
    "sector": "Hotels and Tourism",
@@ -4283,7 +4301,7 @@
    "traded": true
   },
   {
-   "rank": 200,
+   "rank": 201,
    "symbol": "BEDC",
    "name": "Bhugol Energy Development Company Limited",
    "sector": "Hydropower",
@@ -4301,7 +4319,7 @@
    "traded": true
   },
   {
-   "rank": 201,
+   "rank": 202,
    "symbol": "TAMOR",
    "name": "Sanima Middle Tamor Hydropower Limited",
    "sector": "Hydropower",
@@ -4314,12 +4332,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 20294925000.0,
    "weight_pct": 0.4572,
-   "volume": 6373,
-   "turnover_rs": 3886490.5,
+   "volume": 6393,
+   "turnover_rs": 3898650.5,
    "traded": true
   },
   {
-   "rank": 202,
+   "rank": 203,
    "symbol": "RHGCL",
    "name": "Rapti Hydro And General Construction Limited",
    "sector": "Hydropower",
@@ -4337,7 +4355,7 @@
    "traded": true
   },
   {
-   "rank": 203,
+   "rank": 204,
    "symbol": "YMHL",
    "name": "Yambaling Hydropower Limited",
    "sector": "Hydropower",
@@ -4355,7 +4373,7 @@
    "traded": true
   },
   {
-   "rank": 204,
+   "rank": 205,
    "symbol": "SLBSL",
    "name": "Samudayik Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -4373,7 +4391,7 @@
    "traded": true
   },
   {
-   "rank": 205,
+   "rank": 206,
    "symbol": "TPKHL",
    "name": "Taksar Pikhuwa Khola Hydropower Limited",
    "sector": "Hydropower",
@@ -4391,7 +4409,7 @@
    "traded": true
   },
   {
-   "rank": 206,
+   "rank": 207,
    "symbol": "LBBL",
    "name": "Lumbini Bikas Bank Ltd.",
    "sector": "Development Bank",
@@ -4409,7 +4427,7 @@
    "traded": true
   },
   {
-   "rank": 207,
+   "rank": 208,
    "symbol": "GRDBL",
    "name": "Green Development Bank Ltd.",
    "sector": "Development Bank",
@@ -4427,25 +4445,25 @@
    "traded": true
   },
   {
-   "rank": 208,
-   "symbol": "AKPL",
-   "name": "Arun Kabeli Power Ltd.",
-   "sector": "Hydropower",
-   "close": 243.0,
-   "prev_close": 243.5,
-   "pct_change": -0.21,
+   "rank": 209,
+   "symbol": "SAPDBL",
+   "name": "Saptakoshi Development Bank Ltd",
+   "sector": "Development Bank",
+   "close": 535.0,
+   "prev_close": 539.8,
+   "pct_change": -0.89,
    "points": -0.023,
-   "shares": 77919000,
+   "shares": 8343000,
    "shares_source": "filings",
    "price_source": "live LTP",
-   "market_cap_prev_rs": 18973276500.0,
-   "weight_pct": 0.4274,
-   "volume": 1478,
-   "turnover_rs": 357862,
+   "market_cap_prev_rs": 4503551400.0,
+   "weight_pct": 0.1014,
+   "volume": 400,
+   "turnover_rs": 214300,
    "traded": true
   },
   {
-   "rank": 209,
+   "rank": 210,
    "symbol": "FMDBL",
    "name": "First Micro Finance Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -4463,7 +4481,7 @@
    "traded": true
   },
   {
-   "rank": 210,
+   "rank": 211,
    "symbol": "AVYAN",
    "name": "Aviyan Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -4481,7 +4499,7 @@
    "traded": true
   },
   {
-   "rank": 211,
+   "rank": 212,
    "symbol": "SIFC",
    "name": "Shree Investment Finance Co. Ltd.",
    "sector": "Finance",
@@ -4499,7 +4517,7 @@
    "traded": true
   },
   {
-   "rank": 212,
+   "rank": 213,
    "symbol": "SAHAS",
    "name": "Sahas Urja Limited",
    "sector": "Hydropower",
@@ -4517,7 +4535,7 @@
    "traded": true
   },
   {
-   "rank": 213,
+   "rank": 214,
    "symbol": "UAIL",
    "name": "United Ajod Insurance Limited",
    "sector": "Non Life Insurance",
@@ -4535,7 +4553,7 @@
    "traded": true
   },
   {
-   "rank": 214,
+   "rank": 215,
    "symbol": "SRLI",
    "name": "Sanima Reliance Life Insurance Limited",
    "sector": "Life Insurance",
@@ -4553,7 +4571,7 @@
    "traded": true
   },
   {
-   "rank": 215,
+   "rank": 216,
    "symbol": "GCIL",
    "name": "Ghorahi Cement Industry Limited",
    "sector": "Manufacturing and Processing",
@@ -4571,7 +4589,7 @@
    "traded": true
   },
   {
-   "rank": 216,
+   "rank": 217,
    "symbol": "MHL",
    "name": "Mandakini Hydropower Limited",
    "sector": "Hydropower",
@@ -4589,7 +4607,7 @@
    "traded": true
   },
   {
-   "rank": 217,
+   "rank": 218,
    "symbol": "NABBC",
    "name": "Narayani Development Bank Limited",
    "sector": "Development Bank",
@@ -4607,7 +4625,7 @@
    "traded": true
   },
   {
-   "rank": 218,
+   "rank": 219,
    "symbol": "JBLB",
    "name": "Jeevan Bikas Laghubitta  Bittya Sanstha Ltd",
    "sector": "Microfinance",
@@ -4625,7 +4643,25 @@
    "traded": true
   },
   {
-   "rank": 219,
+   "rank": 220,
+   "symbol": "MFIL",
+   "name": "Manjushree Finance Ltd.",
+   "sector": "Finance",
+   "close": 674.0,
+   "prev_close": 678,
+   "pct_change": -0.59,
+   "points": -0.031,
+   "shares": 13516000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 9163848000.0,
+   "weight_pct": 0.2064,
+   "volume": 95,
+   "turnover_rs": 63655,
+   "traded": true
+  },
+  {
+   "rank": 221,
    "symbol": "RADHI",
    "name": "Radhi Bidyut Company Ltd",
    "sector": "Hydropower",
@@ -4643,7 +4679,7 @@
    "traded": true
   },
   {
-   "rank": 220,
+   "rank": 222,
    "symbol": "SINDU",
    "name": "Sindhu Bikash Bank Ltd",
    "sector": "Development Bank",
@@ -4661,7 +4697,7 @@
    "traded": true
   },
   {
-   "rank": 221,
+   "rank": 223,
    "symbol": "SMHL",
    "name": "Super Madi Hydropower Limited",
    "sector": "Hydropower",
@@ -4679,7 +4715,7 @@
    "traded": true
   },
   {
-   "rank": 222,
+   "rank": 224,
    "symbol": "RLEL",
    "name": "Ridge Line Energy Limited",
    "sector": "Hydropower",
@@ -4697,7 +4733,7 @@
    "traded": true
   },
   {
-   "rank": 223,
+   "rank": 225,
    "symbol": "GBBL",
    "name": "Garima Bikas Bank Limited",
    "sector": "Development Bank",
@@ -4715,7 +4751,7 @@
    "traded": true
   },
   {
-   "rank": 224,
+   "rank": 226,
    "symbol": "PHCL",
    "name": "Peoples Hydropower Company Limited",
    "sector": "Hydropower",
@@ -4733,7 +4769,7 @@
    "traded": true
   },
   {
-   "rank": 225,
+   "rank": 227,
    "symbol": "MEPDL",
    "name": "Mount Everest Power Development Limited",
    "sector": "Hydropower",
@@ -4746,12 +4782,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 4850400000.0,
    "weight_pct": 0.1093,
-   "volume": 120,
-   "turnover_rs": 67182,
+   "volume": 130,
+   "turnover_rs": 72750,
    "traded": true
   },
   {
-   "rank": 226,
+   "rank": 228,
    "symbol": "HEI",
    "name": "Himalayan Everest Insurance Limited",
    "sector": "Non Life Insurance",
@@ -4769,25 +4805,7 @@
    "traded": true
   },
   {
-   "rank": 227,
-   "symbol": "UPPER",
-   "name": "Upper Tamakoshi Hydropower Ltd",
-   "sector": "Hydropower",
-   "close": 187.0,
-   "prev_close": 187.3,
-   "pct_change": -0.16,
-   "points": -0.037,
-   "shares": 211800000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 39670140000.0,
-   "weight_pct": 0.8936,
-   "volume": 5735,
-   "turnover_rs": 1074671,
-   "traded": true
-  },
-  {
-   "rank": 228,
+   "rank": 229,
    "symbol": "NICLBSL",
    "name": "NIC ASIA Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -4805,7 +4823,7 @@
    "traded": true
   },
   {
-   "rank": 229,
+   "rank": 230,
    "symbol": "GVL",
    "name": "Green Ventures Limited",
    "sector": "Hydropower",
@@ -4823,7 +4841,7 @@
    "traded": true
   },
   {
-   "rank": 230,
+   "rank": 231,
    "symbol": "PRVU",
    "name": "Prabhu  Bank Limited",
    "sector": "Commercial Bank",
@@ -4836,12 +4854,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 44377612500.0,
    "weight_pct": 0.9997,
-   "volume": 7755,
-   "turnover_rs": 1470083.3,
+   "volume": 8255,
+   "turnover_rs": 1564183.3,
    "traded": true
   },
   {
-   "rank": 231,
+   "rank": 232,
    "symbol": "KMCDB",
    "name": "Kalika Laghubitta Bittiya Sanstha Ltd",
    "sector": "Microfinance",
@@ -4859,7 +4877,7 @@
    "traded": true
   },
   {
-   "rank": 232,
+   "rank": 233,
    "symbol": "SAGAR",
    "name": "Sagar Distillery Limited",
    "sector": "Manufacturing and Processing",
@@ -4877,7 +4895,7 @@
    "traded": true
   },
   {
-   "rank": 233,
+   "rank": 234,
    "symbol": "AHPC",
    "name": "Arun Valley Hydropower Development Co. Ltd.",
    "sector": "Hydropower",
@@ -4895,7 +4913,7 @@
    "traded": true
   },
   {
-   "rank": 234,
+   "rank": 235,
    "symbol": "SANIMA",
    "name": "Sanima Bank Limited",
    "sector": "Commercial Bank",
@@ -4913,7 +4931,7 @@
    "traded": true
   },
   {
-   "rank": 235,
+   "rank": 236,
    "symbol": "DHEL",
    "name": "Daramkhola Hydro Energy Limited",
    "sector": "Hydropower",
@@ -4926,12 +4944,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 4678470000.0,
    "weight_pct": 0.1054,
-   "volume": 20,
-   "turnover_rs": 9010,
+   "volume": 130,
+   "turnover_rs": 58470,
    "traded": true
   },
   {
-   "rank": 236,
+   "rank": 237,
    "symbol": "BHDC",
    "name": "Bindhyabasini Hydropower Development Company Limited",
    "sector": "Hydropower",
@@ -4944,12 +4962,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 4982460000.0,
    "weight_pct": 0.1122,
-   "volume": 3332,
-   "turnover_rs": 1386834.1,
+   "volume": 3342,
+   "turnover_rs": 1390964.1,
    "traded": true
   },
   {
-   "rank": 237,
+   "rank": 238,
    "symbol": "SADBL",
    "name": "Shangrila Development Bank Ltd.",
    "sector": "Development Bank",
@@ -4967,7 +4985,7 @@
    "traded": true
   },
   {
-   "rank": 238,
+   "rank": 239,
    "symbol": "NMIC",
    "name": "Nepal Micro Insurance Company Limited",
    "sector": "Non Life Insurance",
@@ -4985,7 +5003,7 @@
    "traded": true
   },
   {
-   "rank": 239,
+   "rank": 240,
    "symbol": "NYADI",
    "name": "Nyadi Hydropower Limited",
    "sector": "Hydropower",
@@ -5003,39 +5021,21 @@
    "traded": true
   },
   {
-   "rank": 240,
-   "symbol": "PCIL",
-   "name": "Palpa Cement Industries Limited",
-   "sector": "Manufacturing and Processing",
-   "close": 516.5,
-   "prev_close": 518.9,
-   "pct_change": -0.46,
-   "points": -0.052,
-   "shares": 37500000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 19458750000.0,
-   "weight_pct": 0.4383,
-   "volume": 170,
-   "turnover_rs": 87574,
-   "traded": true
-  },
-  {
    "rank": 241,
    "symbol": "SKHL",
    "name": "Super Khudi Hydropower Limited",
    "sector": "Hydropower",
-   "close": 583.5,
+   "close": 583.7,
    "prev_close": 589.5,
-   "pct_change": -1.02,
-   "points": -0.054,
+   "pct_change": -0.98,
+   "points": -0.052,
    "shares": 15500000,
    "shares_source": "filings",
    "price_source": "live LTP",
    "market_cap_prev_rs": 9137250000.0,
    "weight_pct": 0.2058,
-   "volume": 20,
-   "turnover_rs": 11670,
+   "volume": 220,
+   "turnover_rs": 128410,
    "traded": true
   },
   {
@@ -5076,24 +5076,6 @@
   },
   {
    "rank": 244,
-   "symbol": "KBL",
-   "name": "Kumari Bank Limited",
-   "sector": "Commercial Bank",
-   "close": 233.0,
-   "prev_close": 233.4,
-   "pct_change": -0.17,
-   "points": -0.061,
-   "shares": 262259000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 61211250600.0,
-   "weight_pct": 1.3789,
-   "volume": 12304,
-   "turnover_rs": 2865231.9,
-   "traded": true
-  },
-  {
-   "rank": 245,
    "symbol": "SHINE",
    "name": "Shine Resunga Development Bank Ltd.",
    "sector": "Development Bank",
@@ -5111,25 +5093,7 @@
    "traded": true
   },
   {
-   "rank": 246,
-   "symbol": "MFIL",
-   "name": "Manjushree Finance Ltd.",
-   "sector": "Finance",
-   "close": 670.0,
-   "prev_close": 678,
-   "pct_change": -1.18,
-   "points": -0.063,
-   "shares": 13516000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 9163848000.0,
-   "weight_pct": 0.2064,
-   "volume": 85,
-   "turnover_rs": 56915,
-   "traded": true
-  },
-  {
-   "rank": 247,
+   "rank": 245,
    "symbol": "RHPL",
    "name": "RASUWAGADHI HYDROPOWER COMPANY LIMITED",
    "sector": "Hydropower",
@@ -5147,7 +5111,7 @@
    "traded": true
   },
   {
-   "rank": 248,
+   "rank": 246,
    "symbol": "UMHL",
    "name": "United Modi Hydropower Ltd.",
    "sector": "Hydropower",
@@ -5160,12 +5124,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 6576417000.0,
    "weight_pct": 0.1481,
-   "volume": 385,
-   "turnover_rs": 188987,
+   "volume": 785,
+   "turnover_rs": 385427,
    "traded": true
   },
   {
-   "rank": 249,
+   "rank": 247,
    "symbol": "ILBS",
    "name": "Infinity Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -5183,7 +5147,25 @@
    "traded": true
   },
   {
-   "rank": 250,
+   "rank": 248,
+   "symbol": "AKPL",
+   "name": "Arun Kabeli Power Ltd.",
+   "sector": "Hydropower",
+   "close": 242.0,
+   "prev_close": 243.5,
+   "pct_change": -0.62,
+   "points": -0.068,
+   "shares": 77919000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 18973276500.0,
+   "weight_pct": 0.4274,
+   "volume": 1504,
+   "turnover_rs": 364154,
+   "traded": true
+  },
+  {
+   "rank": 249,
    "symbol": "MERO",
    "name": "Mero Microfinance Bittiya Sanstha Ltd.",
    "sector": "Microfinance",
@@ -5198,6 +5180,24 @@
    "weight_pct": 0.1856,
    "volume": 400,
    "turnover_rs": 218520,
+   "traded": true
+  },
+  {
+   "rank": 250,
+   "symbol": "PURE",
+   "name": "Pure Energy Limited",
+   "sector": "Hydropower",
+   "close": 642.0,
+   "prev_close": 657,
+   "pct_change": -2.28,
+   "points": -0.07,
+   "shares": 8000000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 5256000000.0,
+   "weight_pct": 0.1184,
+   "volume": 30,
+   "turnover_rs": 19193,
    "traded": true
   },
   {
@@ -5238,20 +5238,20 @@
   },
   {
    "rank": 253,
-   "symbol": "PURE",
-   "name": "Pure Energy Limited",
-   "sector": "Hydropower",
-   "close": 640.0,
-   "prev_close": 657,
-   "pct_change": -2.59,
-   "points": -0.079,
-   "shares": 8000000,
+   "symbol": "KBL",
+   "name": "Kumari Bank Limited",
+   "sector": "Commercial Bank",
+   "close": 232.9,
+   "prev_close": 233.4,
+   "pct_change": -0.21,
+   "points": -0.076,
+   "shares": 262259000,
    "shares_source": "filings",
    "price_source": "live LTP",
-   "market_cap_prev_rs": 5256000000.0,
-   "weight_pct": 0.1184,
-   "volume": 20,
-   "turnover_rs": 12773,
+   "market_cap_prev_rs": 61211250600.0,
+   "weight_pct": 1.3789,
+   "volume": 12314,
+   "turnover_rs": 2867560.9,
    "traded": true
   },
   {
@@ -5274,6 +5274,24 @@
   },
   {
    "rank": 255,
+   "symbol": "PCIL",
+   "name": "Palpa Cement Industries Limited",
+   "sector": "Manufacturing and Processing",
+   "close": 515.1,
+   "prev_close": 518.9,
+   "pct_change": -0.73,
+   "points": -0.083,
+   "shares": 37500000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 19458750000.0,
+   "weight_pct": 0.4383,
+   "volume": 190,
+   "turnover_rs": 97876,
+   "traded": true
+  },
+  {
+   "rank": 256,
    "symbol": "MANDU",
    "name": "Mandu Hydropower Limited",
    "sector": "Hydropower",
@@ -5291,7 +5309,7 @@
    "traded": true
   },
   {
-   "rank": 256,
+   "rank": 257,
    "symbol": "NMFBS",
    "name": "National Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -5306,24 +5324,6 @@
    "weight_pct": 0.389,
    "volume": 2100,
    "turnover_rs": 2353670.83,
-   "traded": true
-  },
-  {
-   "rank": 257,
-   "symbol": "CFCL",
-   "name": "Central Finance Co. Ltd.",
-   "sector": "Finance",
-   "close": 520.0,
-   "prev_close": 537,
-   "pct_change": -3.17,
-   "points": -0.094,
-   "shares": 9489000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 5095593000.0,
-   "weight_pct": 0.1148,
-   "volume": 25040,
-   "turnover_rs": 13133927.3,
    "traded": true
   },
   {
@@ -5346,6 +5346,24 @@
   },
   {
    "rank": 259,
+   "symbol": "CFCL",
+   "name": "Central Finance Co. Ltd.",
+   "sector": "Finance",
+   "close": 519.9,
+   "prev_close": 537,
+   "pct_change": -3.18,
+   "points": -0.094,
+   "shares": 9489000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 5095593000.0,
+   "weight_pct": 0.1148,
+   "volume": 25120,
+   "turnover_rs": 13175519.3,
+   "traded": true
+  },
+  {
+   "rank": 260,
    "symbol": "SONA",
    "name": "Sonapur Minerals And Oil Limited",
    "sector": "Manufacturing and Processing",
@@ -5363,7 +5381,25 @@
    "traded": true
   },
   {
-   "rank": 260,
+   "rank": 261,
+   "symbol": "UPPER",
+   "name": "Upper Tamakoshi Hydropower Ltd",
+   "sector": "Hydropower",
+   "close": 186.5,
+   "prev_close": 187.3,
+   "pct_change": -0.43,
+   "points": -0.098,
+   "shares": 211800000,
+   "shares_source": "filings",
+   "price_source": "live LTP",
+   "market_cap_prev_rs": 39670140000.0,
+   "weight_pct": 0.8936,
+   "volume": 5885,
+   "turnover_rs": 1102646,
+   "traded": true
+  },
+  {
+   "rank": 262,
    "symbol": "ADBL",
    "name": "Agricultural Development Bank Limited",
    "sector": "Commercial Bank",
@@ -5381,7 +5417,7 @@
    "traded": true
   },
   {
-   "rank": 261,
+   "rank": 263,
    "symbol": "SOHL",
    "name": "Solu Hydropower Limited",
    "sector": "Hydropower",
@@ -5399,7 +5435,7 @@
    "traded": true
   },
   {
-   "rank": 262,
+   "rank": 264,
    "symbol": "EBL",
    "name": "Everest Bank Limited",
    "sector": "Commercial Bank",
@@ -5412,12 +5448,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 102479836200.0,
    "weight_pct": 2.3085,
-   "volume": 9345,
-   "turnover_rs": 6635140.7,
+   "volume": 9415,
+   "turnover_rs": 6684840.7,
    "traded": true
   },
   {
-   "rank": 263,
+   "rank": 265,
    "symbol": "NIL",
    "name": "Neco Insurance Limited",
    "sector": "Non Life Insurance",
@@ -5435,7 +5471,7 @@
    "traded": true
   },
   {
-   "rank": 264,
+   "rank": 266,
    "symbol": "SGHL",
    "name": "Sanigad Hydro Limited",
    "sector": "Hydropower",
@@ -5448,12 +5484,12 @@
    "price_source": "live LTP",
    "market_cap_prev_rs": 12634050000.0,
    "weight_pct": 0.2846,
-   "volume": 18822,
-   "turnover_rs": 8265225.9,
+   "volume": 18832,
+   "turnover_rs": 8269585.9,
    "traded": true
   },
   {
-   "rank": 265,
+   "rank": 267,
    "symbol": "NUBL",
    "name": "Nirdhan Utthan Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -5471,7 +5507,7 @@
    "traded": true
   },
   {
-   "rank": 266,
+   "rank": 268,
    "symbol": "HBL",
    "name": "Himalayan Bank Limited",
    "sector": "Commercial Bank",
@@ -5489,7 +5525,7 @@
    "traded": true
   },
   {
-   "rank": 267,
+   "rank": 269,
    "symbol": "NICL",
    "name": "Nepal Insurance Co. Ltd.",
    "sector": "Non Life Insurance",
@@ -5507,7 +5543,7 @@
    "traded": true
   },
   {
-   "rank": 268,
+   "rank": 270,
    "symbol": "SKBBL",
    "name": "Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited",
    "sector": "Microfinance",
@@ -5525,7 +5561,7 @@
    "traded": true
   },
   {
-   "rank": 269,
+   "rank": 271,
    "symbol": "ALBSL",
    "name": "Asha Laghubitta Bittiya Sanstha Ltd",
    "sector": "Microfinance",
@@ -5543,7 +5579,7 @@
    "traded": true
   },
   {
-   "rank": 270,
+   "rank": 272,
    "symbol": "CHCL",
    "name": "Chilime Hydropower Company Limited",
    "sector": "Hydropower",
@@ -5561,7 +5597,7 @@
    "traded": true
   },
   {
-   "rank": 271,
+   "rank": 273,
    "symbol": "SCB",
    "name": "Standard Chartered Bank Limited",
    "sector": "Commercial Bank",
@@ -5579,25 +5615,7 @@
    "traded": true
   },
   {
-   "rank": 272,
-   "symbol": "NABIL",
-   "name": "Nabil Bank Limited",
-   "sector": "Commercial Bank",
-   "close": 549.0,
-   "prev_close": 549.9,
-   "pct_change": -0.16,
-   "points": -0.174,
-   "shares": 334098000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 183720490200.0,
-   "weight_pct": 4.1385,
-   "volume": 1726,
-   "turnover_rs": 949252.6,
-   "traded": true
-  },
-  {
-   "rank": 273,
+   "rank": 274,
    "symbol": "EDBL",
    "name": "Excel Development Bank Ltd.",
    "sector": "Development Bank",
@@ -5612,24 +5630,6 @@
    "weight_pct": 0.1543,
    "volume": 10,
    "turnover_rs": 5220,
-   "traded": true
-  },
-  {
-   "rank": 274,
-   "symbol": "SBL",
-   "name": "Siddhartha Bank Limited",
-   "sector": "Commercial Bank",
-   "close": 433.0,
-   "prev_close": 435,
-   "pct_change": -0.46,
-   "points": -0.229,
-   "shares": 197739000,
-   "shares_source": "filings",
-   "price_source": "live LTP",
-   "market_cap_prev_rs": 86016465000.0,
-   "weight_pct": 1.9376,
-   "volume": 1530,
-   "turnover_rs": 659665.4,
    "traded": true
   },
   {
@@ -5655,17 +5655,17 @@
    "symbol": "SHL",
    "name": "Soaltee Hotel Limited",
    "sector": "Hotels and Tourism",
-   "close": 467.0,
+   "close": 467.5,
    "prev_close": 562,
-   "pct_change": -16.9,
-   "points": -0.648,
+   "pct_change": -16.81,
+   "points": -0.644,
    "shares": 11752000,
    "shares_source": "filings",
    "price_source": "live LTP",
    "market_cap_prev_rs": 6604624000.0,
    "weight_pct": 0.1488,
-   "volume": 22263,
-   "turnover_rs": 10409246.8,
+   "volume": 22363,
+   "turnover_rs": 10455996.8,
    "traded": true
   },
   {
