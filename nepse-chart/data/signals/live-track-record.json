@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:11:13.921661+05:45",
+  "updated_at": "2026-12-17T19:11:32.148718+05:45",
   "tracking_started": "2026-08-03",
   "method": "Seeded from the engine's verifiable alert history: every distinct BUY alert found in git-committed signal JSONs on origin/main (2026-09-30 commits onward), each traced to its real alert record (system, symbol, signal date, published entry/stop/targets). Exits on real forward OHLC from the owned archive: target 1, stop loss, a trailing stop ratcheted from the stop (never from future-informed levels), or a 20-session time exit. Same-bar precedence is conservative: stop, then trail, then target. P&L net of 0.5% round-trip charges. Ongoing alerts are captured daily by the same logic; nothing here comes from the 2003-2026 backtest replay.",
   "provenance": {
@@ -10,42 +10,6 @@
   "systems": {
     "momentum": {
       "open": [
-        {
-          "symbol": "MAKAR",
-          "system": "momentum",
-          "rule": "Donchian-50 breakout + trend filter",
-          "entry_date": "2026-11-13",
-          "entry_price": 462,
-          "qty": 2165,
-          "stop_loss": 436.01,
-          "trail_stop": 437.91,
-          "target_1": 500.98,
-          "target_2": 539.97,
-          "status": "open",
-          "sessions_held": 17,
-          "current_price": 455.5,
-          "unrealized_pct": -1.41,
-          "data_through": "2026-12-16",
-          "captured_at": "2026-11-13T18:43:50.744265+05:45"
-        },
-        {
-          "symbol": "MAKAR",
-          "system": "momentum",
-          "rule": "Donchian-50 breakout + trend filter",
-          "entry_date": "2026-11-17",
-          "entry_price": 463.9,
-          "qty": 2156,
-          "stop_loss": 437.37,
-          "trail_stop": 437.37,
-          "target_1": 503.7,
-          "target_2": 543.5,
-          "status": "open",
-          "sessions_held": 16,
-          "current_price": 455.5,
-          "unrealized_pct": -1.81,
-          "data_through": "2026-12-16",
-          "captured_at": "2026-11-17T19:11:26.105773+05:45"
-        },
         {
           "symbol": "STC",
           "system": "momentum",
@@ -58,10 +22,10 @@
           "target_1": 6188.78,
           "target_2": 6637.56,
           "status": "open",
-          "sessions_held": 15,
-          "current_price": 5725,
-          "unrealized_pct": -0.26,
-          "data_through": "2026-12-16",
+          "sessions_held": 16,
+          "current_price": 5800,
+          "unrealized_pct": 1.05,
+          "data_through": "2026-12-17",
           "captured_at": "2026-11-20T18:47:22.001236+05:45"
         },
         {
@@ -76,10 +40,10 @@
           "target_1": 383.07,
           "target_2": 412.65,
           "status": "open",
-          "sessions_held": 8,
+          "sessions_held": 9,
           "current_price": 359,
           "unrealized_pct": 1.56,
-          "data_through": "2026-12-16",
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-01T19:11:33.619821+05:45"
         },
         {
@@ -94,10 +58,10 @@
           "target_1": 310.63,
           "target_2": 332.95,
           "status": "open",
-          "sessions_held": 7,
-          "current_price": 283,
-          "unrealized_pct": -1.84,
-          "data_through": "2026-12-16",
+          "sessions_held": 8,
+          "current_price": 282.1,
+          "unrealized_pct": -2.15,
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-04T20:13:16.525275+05:45"
         },
         {
@@ -112,10 +76,10 @@
           "target_1": 231.66,
           "target_2": 248.03,
           "status": "open",
-          "sessions_held": 1,
-          "current_price": 217.4,
-          "unrealized_pct": 0.98,
-          "data_through": "2026-12-16",
+          "sessions_held": 2,
+          "current_price": 216.8,
+          "unrealized_pct": 0.7,
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-15T18:41:51.710533+05:45"
         },
         {
@@ -126,14 +90,14 @@
           "entry_price": 581,
           "qty": 1721,
           "stop_loss": 546.63,
-          "trail_stop": 546.63,
+          "trail_stop": 547.63,
           "target_1": 632.55,
           "target_2": 684.11,
           "status": "open",
-          "sessions_held": 0,
-          "current_price": 581,
-          "unrealized_pct": 0.0,
-          "data_through": "2026-12-16",
+          "sessions_held": 1,
+          "current_price": 582,
+          "unrealized_pct": 0.17,
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-16T18:41:25.638799+05:45"
         },
         {
@@ -148,10 +112,10 @@
           "target_1": 234.31,
           "target_2": 251.22,
           "status": "open",
-          "sessions_held": 0,
-          "current_price": 217.4,
-          "unrealized_pct": 0.0,
-          "data_through": "2026-12-16",
+          "sessions_held": 1,
+          "current_price": 216.8,
+          "unrealized_pct": -0.28,
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-16T18:41:25.638799+05:45"
         },
         {
@@ -166,14 +130,66 @@
           "target_1": 478.99,
           "target_2": 514.19,
           "status": "open",
-          "sessions_held": 1,
-          "current_price": 433,
-          "unrealized_pct": -2.43,
-          "data_through": "2026-12-16",
+          "sessions_held": 2,
+          "current_price": 434,
+          "unrealized_pct": -2.21,
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-16T18:41:25.638799+05:45"
         }
       ],
       "closed": [
+        {
+          "symbol": "MAKAR",
+          "system": "momentum",
+          "rule": "Donchian-50 breakout + trend filter",
+          "entry_date": "2026-11-17",
+          "entry_price": 463.9,
+          "qty": 2156,
+          "stop_loss": 437.37,
+          "trail_stop": 437.37,
+          "target_1": 503.7,
+          "target_2": 543.5,
+          "status": "closed",
+          "sessions_held": 17,
+          "current_price": 402,
+          "unrealized_pct": -13.34,
+          "data_through": "2026-12-17",
+          "captured_at": "2026-11-17T19:11:26.105773+05:45",
+          "outcome": "loss",
+          "exit_date": "2026-12-17",
+          "exit_price": 437.37,
+          "exit_reason": "Stop loss hit",
+          "pnl_pct": -6.22,
+          "pnl_rs": -62210.47,
+          "hold_sessions": 17,
+          "closed_at": "2026-12-17T19:11:31.947868+05:45"
+        },
+        {
+          "symbol": "MAKAR",
+          "system": "momentum",
+          "rule": "Donchian-50 breakout + trend filter",
+          "entry_date": "2026-11-13",
+          "entry_price": 462,
+          "qty": 2165,
+          "stop_loss": 436.01,
+          "trail_stop": 437.91,
+          "target_1": 500.98,
+          "target_2": 539.97,
+          "status": "closed",
+          "sessions_held": 18,
+          "current_price": 402,
+          "unrealized_pct": -12.99,
+          "data_through": "2026-12-17",
+          "captured_at": "2026-11-13T18:43:50.744265+05:45",
+          "outcome": "loss",
+          "exit_date": "2026-12-17",
+          "exit_price": 436.01,
+          "exit_reason": "Stop loss hit",
+          "pnl_pct": -6.13,
+          "pnl_rs": -61314.1,
+          "hold_sessions": 18,
+          "closed_at": "2026-12-17T19:11:31.947697+05:45"
+        },
         {
           "symbol": "UNHPL",
           "system": "momentum",
@@ -1123,17 +1139,17 @@
       ],
       "stats": {
         "tracking_started": "2026-08-03",
-        "data_through": "2026-12-16",
-        "open_positions": 9,
-        "closed_trades": 33,
+        "data_through": "2026-12-17",
+        "open_positions": 7,
+        "closed_trades": 35,
         "total_signals": 42,
         "wins": 14,
-        "losses": 19,
-        "win_rate_pct": 42.42,
-        "failure_rate_pct": 57.58,
+        "losses": 21,
+        "win_rate_pct": 40.0,
+        "failure_rate_pct": 60.0,
         "avg_win_pct": 6.34,
-        "avg_loss_pct": -4.3,
-        "profit_factor": 1.09,
+        "avg_loss_pct": -4.48,
+        "profit_factor": 0.94,
         "round_trip_cost_pct": 0.5,
         "best_trade": {
           "symbol": "GHL",
@@ -1149,7 +1165,7 @@
           "exit_date": "2026-10-30",
           "exit_reason": "Time exit (20 sessions)"
         },
-        "last_updated": "2026-12-16T19:11:13.921497+05:45"
+        "last_updated": "2026-12-17T19:11:32.148553+05:45"
       }
     },
     "trend-relay": {
@@ -1166,10 +1182,10 @@
           "target_1": 562.06,
           "target_2": 594.32,
           "status": "open",
-          "sessions_held": 4,
-          "current_price": 513.3,
-          "unrealized_pct": -3.11,
-          "data_through": "2026-12-16",
+          "sessions_held": 5,
+          "current_price": 523,
+          "unrealized_pct": -1.28,
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-09T18:42:16.406625+05:45"
         }
       ],
@@ -1677,7 +1693,7 @@
       ],
       "stats": {
         "tracking_started": "2026-08-03",
-        "data_through": "2026-12-16",
+        "data_through": "2026-12-17",
         "open_positions": 1,
         "closed_trades": 18,
         "total_signals": 19,
@@ -1703,7 +1719,7 @@
           "exit_date": "2026-11-03",
           "exit_reason": "Stop loss hit"
         },
-        "last_updated": "2026-12-16T19:11:13.921603+05:45"
+        "last_updated": "2026-12-17T19:11:32.148658+05:45"
       }
     },
     "reversal": {
@@ -1720,10 +1736,10 @@
           "target_1": 736.77,
           "target_2": 745.74,
           "status": "open",
-          "sessions_held": 15,
-          "current_price": 674.9,
-          "unrealized_pct": 2.26,
-          "data_through": "2026-12-16",
+          "sessions_held": 16,
+          "current_price": 667,
+          "unrealized_pct": 1.06,
+          "data_through": "2026-12-17",
           "captured_at": "2026-11-18T19:11:22.173107+05:45"
         },
         {
@@ -1738,10 +1754,10 @@
           "target_1": 300.39,
           "target_2": 324.37,
           "status": "open",
-          "sessions_held": 13,
-          "current_price": 270.3,
-          "unrealized_pct": -3.81,
-          "data_through": "2026-12-16",
+          "sessions_held": 14,
+          "current_price": 279,
+          "unrealized_pct": -0.71,
+          "data_through": "2026-12-17",
           "captured_at": "2026-11-24T19:13:42.396404+05:45"
         },
         {
@@ -1756,10 +1772,10 @@
           "target_1": 880.35,
           "target_2": 941.04,
           "status": "open",
-          "sessions_held": 2,
-          "current_price": 804.3,
-          "unrealized_pct": -4.25,
-          "data_through": "2026-12-16",
+          "sessions_held": 3,
+          "current_price": 816,
+          "unrealized_pct": -2.86,
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-15T18:41:51.710533+05:45"
         },
         {
@@ -1774,10 +1790,10 @@
           "target_1": 612.03,
           "target_2": 636.61,
           "status": "open",
-          "sessions_held": 2,
-          "current_price": 535.6,
-          "unrealized_pct": -2.62,
-          "data_through": "2026-12-16",
+          "sessions_held": 3,
+          "current_price": 542,
+          "unrealized_pct": -1.45,
+          "data_through": "2026-12-17",
           "captured_at": "2026-12-15T18:41:51.710533+05:45"
         }
       ],
@@ -2269,7 +2285,7 @@
       ],
       "stats": {
         "tracking_started": "2026-08-03",
-        "data_through": "2026-12-16",
+        "data_through": "2026-12-17",
         "open_positions": 4,
         "closed_trades": 18,
         "total_signals": 22,
@@ -2295,7 +2311,7 @@
           "exit_date": "2026-11-05",
           "exit_reason": "Stop loss hit"
         },
-        "last_updated": "2026-12-16T19:11:13.921647+05:45"
+        "last_updated": "2026-12-17T19:11:32.148704+05:45"
       }
     }
   }
