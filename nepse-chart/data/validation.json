@@ -1,5 +1,5 @@
 {
-  "ran_at_npt": "2026-12-19T11:03:00+05:45",
+  "ran_at_npt": "2026-12-19T22:43:00+05:45",
   "expected_session": "2026-12-18",
   "passed": true,
   "gates": [
@@ -17,14 +17,14 @@
     },
     {
       "gate": "universe-session-current",
-      "pass": false,
-      "detail": "universe=2026-12-11 expected=2026-12-18",
+      "pass": true,
+      "detail": "universe=2026-12-18 expected=2026-12-18",
       "severity": "flag"
     },
     {
       "gate": "security-count-stable",
       "pass": true,
-      "detail": "quotes=358 baseline=348 (last good tag data-2026-12-19-1) drift=2.9% band=±5%",
+      "detail": "quotes=358 baseline=348 (last good tag data-2026-12-19-2) drift=2.9% band=±5%",
       "severity": "fail"
     },
     {
@@ -72,7 +72,7 @@
     {
       "gate": "universe-membership-stable",
       "pass": true,
-      "detail": "quoted=358 universe=434 (82.5%)",
+      "detail": "quoted=358 universe=433 (82.7%)",
       "severity": "flag"
     },
     {
@@ -90,7 +90,7 @@
     {
       "gate": "no-dup-symbols",
       "pass": true,
-      "detail": "434 unique",
+      "detail": "433 unique",
       "severity": "fail"
     },
     {
@@ -114,17 +114,14 @@
     {
       "gate": "all-files-parse",
       "pass": true,
-      "detail": "1067 files ok",
+      "detail": "1068 files ok",
       "severity": "fail"
     },
     {
       "gate": "sha256-integrity",
       "pass": true,
-      "detail": "1067 files verified",
+      "detail": "1068 files verified",
       "severity": "fail"
     }
-  ],
-  "flagged": [
-    "universe-session-current"
   ]
 }
