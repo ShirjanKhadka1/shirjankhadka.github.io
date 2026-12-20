@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-11",
- "session_date": "2026-12-11",
+ "generated_at": "2026-12-18",
+ "session_date": "2026-12-18",
  "kind": "predictive-diagnostics",
  "note": "Educational diagnostics from Nepse Decode's own signal/outcome ledgers. Track records are historical measurements, not predictions or calls. warning_hit_probability is a model score validated out-of-sample (VAL->OOS AUC 0.69; top-tercile precision 51.5% vs 34.2% base) \u2014 evidence, not a guarantee. DIST_STALL is an experimental evidence-only flag (weight 0).",
  "class_track_records": {
   "signals:momentum": {
    "n_firings": 500,
    "n_resolved": 500,
-   "success_rate": 0.294,
+   "success_rate": 0.298,
    "by_era": {
     "IS": {
-     "n": 247,
-     "success_rate": 0.3603238866396761
+     "n": 244,
+     "success_rate": 0.36065573770491804
     },
     "VAL": {
-     "n": 112,
-     "success_rate": 0.3482142857142857
+     "n": 110,
+     "success_rate": 0.36363636363636365
     },
     "OOS": {
-     "n": 141,
-     "success_rate": 0.1347517730496454
+     "n": 146,
+     "success_rate": 0.14383561643835616
     }
    }
   },
   "signals:reversal": {
-   "n_firings": 260,
-   "n_resolved": 260,
-   "success_rate": 0.45,
+   "n_firings": 268,
+   "n_resolved": 268,
+   "success_rate": 0.44029850746268656,
    "by_era": {
     "IS": {
      "n": 148,
@@ -37,15 +37,15 @@
      "success_rate": 0.6896551724137931
     },
     "OOS": {
-     "n": 83,
-     "success_rate": 0.40963855421686746
+     "n": 91,
+     "success_rate": 0.38461538461538464
     }
    }
   },
   "signals:trend-relay": {
-   "n_firings": 397,
-   "n_resolved": 397,
-   "success_rate": 0.3148614609571788,
+   "n_firings": 398,
+   "n_resolved": 398,
+   "success_rate": 0.314070351758794,
    "by_era": {
     "IS": {
      "n": 243,
@@ -56,8 +56,8 @@
      "success_rate": 0.43333333333333335
     },
     "OOS": {
-     "n": 94,
-     "success_rate": 0.11702127659574468
+     "n": 95,
+     "success_rate": 0.11578947368421053
     }
    }
   },
@@ -77,17 +77,17 @@
    }
   },
   "verdicts_v2:DISTRIBUTION_WARNING": {
-   "n_firings": 3497,
-   "n_resolved": 3217,
-   "success_rate": 0.29219769972023624,
+   "n_firings": 3507,
+   "n_resolved": 3328,
+   "success_rate": 0.2917668269230769,
    "by_era": {
     "VAL": {
      "n": 2149,
      "success_rate": 0.30200093066542577
     },
     "OOS": {
-     "n": 1068,
-     "success_rate": 0.27247191011235955
+     "n": 1179,
+     "success_rate": 0.2731128074639525
     }
    }
   },
@@ -111,24 +111,24 @@
    }
   },
   "verdicts_v2:ELEVATED_RISK": {
-   "n_firings": 169,
-   "n_resolved": 58,
-   "success_rate": 0.22413793103448276,
+   "n_firings": 177,
+   "n_resolved": 91,
+   "success_rate": 0.32967032967032966,
    "by_era": {
     "OOS": {
-     "n": 58,
-     "success_rate": 0.22413793103448276
+     "n": 91,
+     "success_rate": 0.32967032967032966
     }
    }
   },
   "verdicts_v2:EXHAUSTION_RISK": {
    "n_firings": 100,
-   "n_resolved": 97,
-   "success_rate": 0.5670103092783505,
+   "n_resolved": 99,
+   "success_rate": 0.5555555555555556,
    "by_era": {
     "OOS": {
-     "n": 97,
-     "success_rate": 0.5670103092783505
+     "n": 99,
+     "success_rate": 0.5555555555555556
     }
    }
   }
@@ -136,38 +136,38 @@
  "sector_track_records": {
   "signals:momentum": {
    "Hydropower": {
-    "n": 155,
-    "success_rate": 0.3419354838709677
+    "n": 160,
+    "success_rate": 0.33125
+   },
+   "Finance": {
+    "n": 37,
+    "success_rate": 0.24324324324324326
    },
    "Manufacturing And Processing": {
-    "n": 28,
-    "success_rate": 0.32142857142857145
+    "n": 29,
+    "success_rate": 0.3448275862068966
    },
    "Microfinance": {
-    "n": 111,
-    "success_rate": 0.27927927927927926
+    "n": 109,
+    "success_rate": 0.27522935779816515
    },
    "Banking": {
     "n": 51,
     "success_rate": 0.3333333333333333
    },
-   "Finance": {
-    "n": 36,
-    "success_rate": 0.25
-   },
    "Development Bank": {
-    "n": 26,
-    "success_rate": 0.3076923076923077
+    "n": 25,
+    "success_rate": 0.4
    }
   },
   "signals:reversal": {
    "Hydropower": {
-    "n": 64,
-    "success_rate": 0.390625
+    "n": 71,
+    "success_rate": 0.38028169014084506
    },
    "Microfinance": {
-    "n": 71,
-    "success_rate": 0.4507042253521127
+    "n": 75,
+    "success_rate": 0.41333333333333333
    },
    "Banking": {
     "n": 53,
@@ -179,6 +179,10 @@
    }
   },
   "signals:trend-relay": {
+   "Non Life Insurance": {
+    "n": 28,
+    "success_rate": 0.25
+   },
    "Hydropower": {
     "n": 111,
     "success_rate": 0.34234234234234234
@@ -190,10 +194,6 @@
    "Banking": {
     "n": 70,
     "success_rate": 0.4
-   },
-   "Non Life Insurance": {
-    "n": 27,
-    "success_rate": 0.25925925925925924
    }
   },
   "verdicts_v2:BOUNCE_SETUP": {
@@ -216,8 +216,8 @@
     "success_rate": 0.256198347107438
    },
    "Hydropower": {
-    "n": 1381,
-    "success_rate": 0.278059377262853
+    "n": 1431,
+    "success_rate": 0.2802236198462614
    },
    "Finance": {
     "n": 199,
@@ -228,32 +228,32 @@
     "success_rate": 0.35555555555555557
    },
    "Hotels And Tourism": {
-    "n": 60,
-    "success_rate": 0.35
+    "n": 72,
+    "success_rate": 0.4444444444444444
    },
    "Life Insurance": {
     "n": 100,
     "success_rate": 0.34
    },
    "Banking": {
-    "n": 365,
-    "success_rate": 0.2191780821917808
+    "n": 404,
+    "success_rate": 0.19801980198019803
    },
    "Manufacturing And Processing": {
-    "n": 110,
-    "success_rate": 0.43636363636363634
+    "n": 113,
+    "success_rate": 0.4336283185840708
    },
    "Non Life Insurance": {
-    "n": 126,
-    "success_rate": 0.29365079365079366
+    "n": 128,
+    "success_rate": 0.3046875
    },
    "Others": {
     "n": 49,
     "success_rate": 0.4489795918367347
    },
    "Development Bank": {
-    "n": 102,
-    "success_rate": 0.4019607843137255
+    "n": 107,
+    "success_rate": 0.38317757009345793
    }
   },
   "verdicts_v2:DIST_STALL": {
@@ -300,14 +300,14 @@
   },
   "verdicts_v2:ELEVATED_RISK": {
    "Hydropower": {
-    "n": 56,
-    "success_rate": 0.21428571428571427
+    "n": 89,
+    "success_rate": 0.3258426966292135
    }
   },
   "verdicts_v2:EXHAUSTION_RISK": {
    "Hydropower": {
-    "n": 38,
-    "success_rate": 0.5263157894736842
+    "n": 40,
+    "success_rate": 0.5
    }
   }
  },
@@ -318,46 +318,46 @@
    "rule": "F1_regime_bear",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 204,
+   "n_skipped": 206,
    "base": {
     "IS": {
-     "n": 247,
-     "win_rate": 0.3603238866396761,
-     "mean_pnl_pct": 0.05397447767149207
+     "n": 244,
+     "win_rate": 0.36065573770491804,
+     "mean_pnl_pct": 0.05482337195900186
     },
     "VAL": {
-     "n": 112,
-     "win_rate": 0.3482142857142857,
-     "mean_pnl_pct": 0.0352501369857013
+     "n": 110,
+     "win_rate": 0.36363636363636365,
+     "mean_pnl_pct": 0.042053876696279836
     },
     "OOS": {
-     "n": 139,
-     "win_rate": 0.1366906474820144,
-     "mean_pnl_pct": -0.04660127138452645
+     "n": 144,
+     "win_rate": 0.14583333333333334,
+     "mean_pnl_pct": -0.04515593804259376
     }
    },
    "kept": {
     "IS": {
-     "n": 130,
-     "win_rate": 0.36923076923076925,
-     "mean_pnl_pct": 0.04447519226586972
+     "n": 129,
+     "win_rate": 0.3643410852713178,
+     "mean_pnl_pct": 0.04439979416023143
     },
     "VAL": {
-     "n": 106,
-     "win_rate": 0.33962264150943394,
-     "mean_pnl_pct": 0.03414301967298951
+     "n": 104,
+     "win_rate": 0.3557692307692308,
+     "mean_pnl_pct": 0.04131799211085699
     },
     "OOS": {
-     "n": 58,
-     "win_rate": 0.1724137931034483,
-     "mean_pnl_pct": -0.053198684767643056
+     "n": 59,
+     "win_rate": 0.1694915254237288,
+     "mean_pnl_pct": -0.05499535244231734
     }
    },
-   "oos_mean_gain_pp": -0.6597413383116604,
+   "oos_mean_gain_pp": -0.9839414399723578,
    "era_degradation_pp": [
     [
      "IS",
-     -0.9499285405622351
+     -1.042357779877043
     ]
    ],
    "status": "REJECTED",
@@ -374,37 +374,37 @@
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311166403712
+     "mean_pnl_pct": 0.0642831115385926
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.056957294449193195
+     "mean_pnl_pct": 0.06313810109002985
     },
     "OOS": {
      "n": 93,
      "win_rate": 0.11827956989247312,
-     "mean_pnl_pct": -0.04184305654286306
+     "mean_pnl_pct": -0.04184665584081526
     }
    },
    "kept": {
     "IS": {
      "n": 129,
      "win_rate": 0.32558139534883723,
-     "mean_pnl_pct": 0.10214352876044584
+     "mean_pnl_pct": 0.10214352852414336
     },
     "VAL": {
      "n": 54,
      "win_rate": 0.42592592592592593,
-     "mean_pnl_pct": 0.06306370749324303
+     "mean_pnl_pct": 0.0699312699747741
     },
     "OOS": {
      "n": 39,
      "win_rate": 0.1282051282051282,
-     "mean_pnl_pct": -0.03748351158634057
+     "mean_pnl_pct": -0.037483511699576276
     }
    },
-   "oos_mean_gain_pp": 0.43595449565224864,
+   "oos_mean_gain_pp": 0.4363144141238985,
    "era_degradation_pp": [],
    "status": "PASS",
    "reason": "OOS improves, no era degradation, n adequate",
@@ -421,8 +421,8 @@
    "type": "signal_filter",
    "rule": "F1_regime_bear",
    "scope": "reversal",
-   "n_total": 256,
-   "n_skipped": 164,
+   "n_total": 260,
+   "n_skipped": 168,
    "base": {
     "IS": {
      "n": 148,
@@ -435,9 +435,9 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.43037974683544306,
-     "mean_pnl_pct": -0.01883029723773971
+     "n": 83,
+     "win_rate": 0.42168674698795183,
+     "mean_pnl_pct": -0.019266477110708728
     }
    },
    "kept": {
@@ -457,7 +457,7 @@
      "mean_pnl_pct": -0.04321851727875022
     }
    },
-   "oos_mean_gain_pp": -2.438822004101051,
+   "oos_mean_gain_pp": -2.3952040168041493,
    "era_degradation_pp": [
     [
      "VAL",
@@ -472,43 +472,43 @@
    "type": "signal_filter",
    "rule": "F1_regime_bear",
    "scope": "POOLED",
-   "n_total": 1150,
-   "n_skipped": 542,
+   "n_total": 1154,
+   "n_skipped": 548,
    "base": {
     "IS": {
-     "n": 638,
-     "win_rate": 0.3761755485893417,
-     "mean_pnl_pct": 0.04458071478689844
+     "n": 635,
+     "win_rate": 0.3763779527559055,
+     "mean_pnl_pct": 0.04486252405778914
     },
     "VAL": {
-     "n": 201,
-     "win_rate": 0.4228855721393035,
-     "mean_pnl_pct": 0.03793053196290526
+     "n": 199,
+     "win_rate": 0.4321608040201005,
+     "mean_pnl_pct": 0.04358189154365022
     },
     "OOS": {
-     "n": 311,
-     "win_rate": 0.2057877813504823,
-     "mean_pnl_pct": -0.03812403364217646
+     "n": 320,
+     "win_rate": 0.209375,
+     "mean_pnl_pct": -0.037479098973494204
     }
    },
    "kept": {
     "IS": {
-     "n": 310,
-     "win_rate": 0.3709677419354839,
-     "mean_pnl_pct": 0.06342252127953965
+     "n": 309,
+     "win_rate": 0.36893203883495146,
+     "mean_pnl_pct": 0.06345236251870895
     },
     "VAL": {
-     "n": 186,
-     "win_rate": 0.40860215053763443,
-     "mean_pnl_pct": 0.03856130161443817
+     "n": 184,
+     "win_rate": 0.41847826086956524,
+     "mean_pnl_pct": 0.04468022591565443
     },
     "OOS": {
-     "n": 112,
-     "win_rate": 0.1875,
-     "mean_pnl_pct": -0.04638980738903421
+     "n": 113,
+     "win_rate": 0.18584070796460178,
+     "mean_pnl_pct": -0.04738814610231372
     }
    },
-   "oos_mean_gain_pp": -0.8265773746857753,
+   "oos_mean_gain_pp": -0.9909047128819515,
    "era_degradation_pp": [],
    "status": "REJECTED",
    "reason": "kept subset does not beat baseline OOS"
@@ -519,42 +519,42 @@
    "rule": "F2_t2_recent",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 195,
+   "n_skipped": 192,
    "base": {
     "IS": {
-     "n": 247,
-     "win_rate": 0.3603238866396761,
-     "mean_pnl_pct": 0.05397447767149207
+     "n": 244,
+     "win_rate": 0.36065573770491804,
+     "mean_pnl_pct": 0.05482337195900186
     },
     "VAL": {
-     "n": 112,
-     "win_rate": 0.3482142857142857,
-     "mean_pnl_pct": 0.0352501369857013
+     "n": 110,
+     "win_rate": 0.36363636363636365,
+     "mean_pnl_pct": 0.042053876696279836
     },
     "OOS": {
-     "n": 139,
-     "win_rate": 0.1366906474820144,
-     "mean_pnl_pct": -0.04660127138452645
+     "n": 144,
+     "win_rate": 0.14583333333333334,
+     "mean_pnl_pct": -0.04515593804259376
     }
    },
    "kept": {
     "IS": {
-     "n": 138,
-     "win_rate": 0.34057971014492755,
-     "mean_pnl_pct": 0.056214090131696856
+     "n": 139,
+     "win_rate": 0.3381294964028777,
+     "mean_pnl_pct": 0.05521909843196378
     },
     "VAL": {
-     "n": 59,
-     "win_rate": 0.3728813559322034,
-     "mean_pnl_pct": 0.07255137307262914
+     "n": 58,
+     "win_rate": 0.39655172413793105,
+     "mean_pnl_pct": 0.08918368100908518
     },
     "OOS": {
-     "n": 106,
-     "win_rate": 0.16037735849056603,
-     "mean_pnl_pct": -0.03480945990346242
+     "n": 109,
+     "win_rate": 0.1743119266055046,
+     "mean_pnl_pct": -0.03202777712484334
     }
    },
-   "oos_mean_gain_pp": 1.1791811481064034,
+   "oos_mean_gain_pp": 1.3128160917750424,
    "era_degradation_pp": [],
    "status": "PASS",
    "reason": "OOS improves, no era degradation, n adequate",
@@ -577,17 +577,17 @@
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311166403712
+     "mean_pnl_pct": 0.0642831115385926
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.056957294449193195
+     "mean_pnl_pct": 0.06313810109002985
     },
     "OOS": {
      "n": 93,
      "win_rate": 0.11827956989247312,
-     "mean_pnl_pct": -0.04184305654286306
+     "mean_pnl_pct": -0.04184665584081526
     }
    },
    "kept": {
@@ -599,15 +599,15 @@
     "VAL": {
      "n": 41,
      "win_rate": 0.3902439024390244,
-     "mean_pnl_pct": 0.05670727909811072
+     "mean_pnl_pct": 0.06575236139085898
     },
     "OOS": {
      "n": 74,
      "win_rate": 0.13513513513513514,
-     "mean_pnl_pct": -0.03679428871376096
+     "mean_pnl_pct": -0.03679881209610369
     }
    },
-   "oos_mean_gain_pp": 0.5048767829102095,
+   "oos_mean_gain_pp": 0.5047843744711573,
    "era_degradation_pp": [],
    "status": "PASS",
    "reason": "OOS improves, no era degradation, n adequate",
@@ -624,7 +624,7 @@
    "type": "signal_filter",
    "rule": "F2_t2_recent",
    "scope": "reversal",
-   "n_total": 256,
+   "n_total": 260,
    "n_skipped": 4,
    "base": {
     "IS": {
@@ -638,9 +638,9 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.43037974683544306,
-     "mean_pnl_pct": -0.01883029723773971
+     "n": 83,
+     "win_rate": 0.42168674698795183,
+     "mean_pnl_pct": -0.019266477110708728
     }
    },
    "kept": {
@@ -655,12 +655,12 @@
      "mean_pnl_pct": 0.014233564019516446
     },
     "OOS": {
-     "n": 77,
-     "win_rate": 0.42857142857142855,
-     "mean_pnl_pct": -0.020822469616604916
+     "n": 81,
+     "win_rate": 0.41975308641975306,
+     "mean_pnl_pct": -0.021171040545656408
     }
    },
-   "oos_mean_gain_pp": -0.19921723788652068,
+   "oos_mean_gain_pp": -0.190456343494768,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "insufficient evidence \u2014 the rule fires on only 4 archived trades; a PASS/REJECT on that count would be noise"
@@ -670,51 +670,51 @@
    "type": "signal_filter",
    "rule": "F2_t2_recent",
    "scope": "POOLED",
-   "n_total": 1150,
-   "n_skipped": 318,
+   "n_total": 1154,
+   "n_skipped": 315,
    "base": {
     "IS": {
-     "n": 638,
-     "win_rate": 0.3761755485893417,
-     "mean_pnl_pct": 0.04458071478689844
+     "n": 635,
+     "win_rate": 0.3763779527559055,
+     "mean_pnl_pct": 0.04486252405778914
     },
     "VAL": {
-     "n": 201,
-     "win_rate": 0.4228855721393035,
-     "mean_pnl_pct": 0.03793053196290526
+     "n": 199,
+     "win_rate": 0.4321608040201005,
+     "mean_pnl_pct": 0.04358189154365022
     },
     "OOS": {
-     "n": 311,
-     "win_rate": 0.2057877813504823,
-     "mean_pnl_pct": -0.03812403364217646
+     "n": 320,
+     "win_rate": 0.209375,
+     "mean_pnl_pct": -0.037479098973494204
     }
    },
    "kept": {
     "IS": {
-     "n": 447,
-     "win_rate": 0.3691275167785235,
-     "mean_pnl_pct": 0.04023981884532386
+     "n": 448,
+     "win_rate": 0.36830357142857145,
+     "mean_pnl_pct": 0.03996676175832269
     },
     "VAL": {
-     "n": 128,
-     "win_rate": 0.453125,
-     "mean_pnl_pct": 0.0547192909910478
+     "n": 127,
+     "win_rate": 0.4645669291338583,
+     "mean_pnl_pct": 0.06509480400077652
     },
     "OOS": {
-     "n": 257,
-     "win_rate": 0.23346303501945526,
-     "mean_pnl_pct": -0.031190312354334265
+     "n": 264,
+     "win_rate": 0.23863636363636365,
+     "mean_pnl_pct": -0.030034068507264266
     }
    },
-   "oos_mean_gain_pp": 0.6933721287842195,
+   "oos_mean_gain_pp": 0.7445030466229938,
    "era_degradation_pp": [
     [
      "IS",
-     -0.43408959415745796
+     -0.48957622994664496
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but IS degrades -0.43pp"
+   "reason": "OOS improves but IS degrades -0.49pp"
   },
   {
    "id": "F3_lockin_near@momentum",
@@ -725,36 +725,36 @@
    "n_skipped": 0,
    "base": {
     "IS": {
-     "n": 247,
-     "win_rate": 0.3603238866396761,
-     "mean_pnl_pct": 0.05397447767149207
+     "n": 244,
+     "win_rate": 0.36065573770491804,
+     "mean_pnl_pct": 0.05482337195900186
     },
     "VAL": {
-     "n": 112,
-     "win_rate": 0.3482142857142857,
-     "mean_pnl_pct": 0.0352501369857013
+     "n": 110,
+     "win_rate": 0.36363636363636365,
+     "mean_pnl_pct": 0.042053876696279836
     },
     "OOS": {
-     "n": 139,
-     "win_rate": 0.1366906474820144,
-     "mean_pnl_pct": -0.04660127138452645
+     "n": 144,
+     "win_rate": 0.14583333333333334,
+     "mean_pnl_pct": -0.04515593804259376
     }
    },
    "kept": {
     "IS": {
-     "n": 247,
-     "win_rate": 0.3603238866396761,
-     "mean_pnl_pct": 0.05397447767149207
+     "n": 244,
+     "win_rate": 0.36065573770491804,
+     "mean_pnl_pct": 0.05482337195900186
     },
     "VAL": {
-     "n": 112,
-     "win_rate": 0.3482142857142857,
-     "mean_pnl_pct": 0.0352501369857013
+     "n": 110,
+     "win_rate": 0.36363636363636365,
+     "mean_pnl_pct": 0.042053876696279836
     },
     "OOS": {
-     "n": 139,
-     "win_rate": 0.1366906474820144,
-     "mean_pnl_pct": -0.04660127138452645
+     "n": 144,
+     "win_rate": 0.14583333333333334,
+     "mean_pnl_pct": -0.04515593804259376
     }
    },
    "oos_mean_gain_pp": 0.0,
@@ -773,37 +773,37 @@
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311166403712
+     "mean_pnl_pct": 0.0642831115385926
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.056957294449193195
+     "mean_pnl_pct": 0.06313810109002985
     },
     "OOS": {
      "n": 93,
      "win_rate": 0.11827956989247312,
-     "mean_pnl_pct": -0.04184305654286306
+     "mean_pnl_pct": -0.04184665584081526
     }
    },
    "kept": {
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311166403712
+     "mean_pnl_pct": 0.0642831115385926
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.056957294449193195
+     "mean_pnl_pct": 0.06313810109002985
     },
     "OOS": {
      "n": 91,
      "win_rate": 0.12087912087912088,
-     "mean_pnl_pct": -0.04129462869647586
+     "mean_pnl_pct": -0.04129830709987756
     }
    },
-   "oos_mean_gain_pp": 0.05484278463871936,
+   "oos_mean_gain_pp": 0.054834874093770414,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "insufficient evidence \u2014 the rule fires on only 2 archived trades; a PASS/REJECT on that count would be noise"
@@ -813,7 +813,7 @@
    "type": "signal_filter",
    "rule": "F3_lockin_near",
    "scope": "reversal",
-   "n_total": 256,
+   "n_total": 260,
    "n_skipped": 1,
    "base": {
     "IS": {
@@ -827,9 +827,9 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.43037974683544306,
-     "mean_pnl_pct": -0.01883029723773971
+     "n": 83,
+     "win_rate": 0.42168674698795183,
+     "mean_pnl_pct": -0.019266477110708728
     }
    },
    "kept": {
@@ -844,12 +844,12 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 78,
-     "win_rate": 0.4358974358974359,
-     "mean_pnl_pct": -0.016810817801665427
+     "n": 82,
+     "win_rate": 0.4268292682926829,
+     "mean_pnl_pct": -0.017350828133381593
     }
    },
-   "oos_mean_gain_pp": 0.20194794360742818,
+   "oos_mean_gain_pp": 0.19156489773271348,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "insufficient evidence \u2014 the rule fires on only 1 archived trades; a PASS/REJECT on that count would be noise"
@@ -859,43 +859,43 @@
    "type": "signal_filter",
    "rule": "F3_lockin_near",
    "scope": "POOLED",
-   "n_total": 1150,
+   "n_total": 1154,
    "n_skipped": 3,
    "base": {
     "IS": {
-     "n": 638,
-     "win_rate": 0.3761755485893417,
-     "mean_pnl_pct": 0.04458071478689844
+     "n": 635,
+     "win_rate": 0.3763779527559055,
+     "mean_pnl_pct": 0.04486252405778914
     },
     "VAL": {
-     "n": 201,
-     "win_rate": 0.4228855721393035,
-     "mean_pnl_pct": 0.03793053196290526
+     "n": 199,
+     "win_rate": 0.4321608040201005,
+     "mean_pnl_pct": 0.04358189154365022
     },
     "OOS": {
-     "n": 311,
-     "win_rate": 0.2057877813504823,
-     "mean_pnl_pct": -0.03812403364217646
+     "n": 320,
+     "win_rate": 0.209375,
+     "mean_pnl_pct": -0.037479098973494204
     }
    },
    "kept": {
     "IS": {
-     "n": 638,
-     "win_rate": 0.3761755485893417,
-     "mean_pnl_pct": 0.04458071478689844
+     "n": 635,
+     "win_rate": 0.3763779527559055,
+     "mean_pnl_pct": 0.04486252405778914
     },
     "VAL": {
-     "n": 201,
-     "win_rate": 0.4228855721393035,
-     "mean_pnl_pct": 0.03793053196290526
+     "n": 199,
+     "win_rate": 0.4321608040201005,
+     "mean_pnl_pct": 0.04358189154365022
     },
     "OOS": {
-     "n": 308,
-     "win_rate": 0.2077922077922078,
-     "mean_pnl_pct": -0.03748906403363112
+     "n": 317,
+     "win_rate": 0.2113564668769716,
+     "mean_pnl_pct": -0.03685605341059826
     }
    },
-   "oos_mean_gain_pp": 0.06349696085453382,
+   "oos_mean_gain_pp": 0.06230455628959408,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "insufficient evidence \u2014 the rule fires on only 3 archived trades; a PASS/REJECT on that count would be noise"
@@ -906,50 +906,50 @@
    "rule": "F4_thin_turnover",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 76,
+   "n_skipped": 73,
    "base": {
     "IS": {
-     "n": 247,
-     "win_rate": 0.3603238866396761,
-     "mean_pnl_pct": 0.05397447767149207
+     "n": 244,
+     "win_rate": 0.36065573770491804,
+     "mean_pnl_pct": 0.05482337195900186
     },
     "VAL": {
-     "n": 112,
-     "win_rate": 0.3482142857142857,
-     "mean_pnl_pct": 0.0352501369857013
+     "n": 110,
+     "win_rate": 0.36363636363636365,
+     "mean_pnl_pct": 0.042053876696279836
     },
     "OOS": {
-     "n": 139,
-     "win_rate": 0.1366906474820144,
-     "mean_pnl_pct": -0.04660127138452645
+     "n": 144,
+     "win_rate": 0.14583333333333334,
+     "mean_pnl_pct": -0.04515593804259376
     }
    },
    "kept": {
     "IS": {
-     "n": 204,
-     "win_rate": 0.35784313725490197,
-     "mean_pnl_pct": 0.051289237919915374
+     "n": 203,
+     "win_rate": 0.35467980295566504,
+     "mean_pnl_pct": 0.051080977816920586
     },
     "VAL": {
-     "n": 103,
-     "win_rate": 0.3592233009708738,
-     "mean_pnl_pct": 0.03192976982929671
+     "n": 102,
+     "win_rate": 0.37254901960784315,
+     "mean_pnl_pct": 0.03848772665571124
     },
     "OOS": {
-     "n": 115,
-     "win_rate": 0.1391304347826087,
-     "mean_pnl_pct": -0.049260031313801106
+     "n": 120,
+     "win_rate": 0.15,
+     "mean_pnl_pct": -0.04741484963976209
     }
    },
-   "oos_mean_gain_pp": -0.2658759929274654,
+   "oos_mean_gain_pp": -0.2258911597168331,
    "era_degradation_pp": [
     [
      "VAL",
-     -0.33203671564045883
+     -0.3566150040568594
     ],
     [
      "IS",
-     -0.26852397515766957
+     -0.37423941420812734
     ]
    ],
    "status": "REJECTED",
@@ -966,41 +966,41 @@
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311166403712
+     "mean_pnl_pct": 0.0642831115385926
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.056957294449193195
+     "mean_pnl_pct": 0.06313810109002985
     },
     "OOS": {
      "n": 93,
      "win_rate": 0.11827956989247312,
-     "mean_pnl_pct": -0.04184305654286306
+     "mean_pnl_pct": -0.04184665584081526
     }
    },
    "kept": {
     "IS": {
      "n": 181,
      "win_rate": 0.3370165745856354,
-     "mean_pnl_pct": 0.04363688842858125
+     "mean_pnl_pct": 0.0436368882601668
     },
     "VAL": {
      "n": 58,
      "win_rate": 0.4482758620689655,
-     "mean_pnl_pct": 0.06082718698607166
+     "mean_pnl_pct": 0.06722112489038544
     },
     "OOS": {
      "n": 82,
      "win_rate": 0.12195121951219512,
-     "mean_pnl_pct": -0.04064338484365587
+     "mean_pnl_pct": -0.04064746697426019
     }
    },
-   "oos_mean_gain_pp": 0.11996716992071846,
+   "oos_mean_gain_pp": 0.11991888665550746,
    "era_degradation_pp": [
     [
      "IS",
-     -2.0646223235455867
+     -2.06462232784258
     ]
    ],
    "status": "STAGED",
@@ -1011,8 +1011,8 @@
    "type": "signal_filter",
    "rule": "F4_thin_turnover",
    "scope": "reversal",
-   "n_total": 256,
-   "n_skipped": 71,
+   "n_total": 260,
+   "n_skipped": 72,
    "base": {
     "IS": {
      "n": 148,
@@ -1025,9 +1025,9 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.43037974683544306,
-     "mean_pnl_pct": -0.01883029723773971
+     "n": 83,
+     "win_rate": 0.42168674698795183,
+     "mean_pnl_pct": -0.019266477110708728
     }
    },
    "kept": {
@@ -1042,12 +1042,12 @@
      "mean_pnl_pct": 0.0027575333344223274
     },
     "OOS": {
-     "n": 61,
-     "win_rate": 0.4098360655737705,
-     "mean_pnl_pct": -0.023839813488450236
+     "n": 64,
+     "win_rate": 0.421875,
+     "mean_pnl_pct": -0.022378335666831794
     }
    },
-   "oos_mean_gain_pp": -0.5009516250710527,
+   "oos_mean_gain_pp": -0.3111858556123066,
    "era_degradation_pp": [
     [
      "VAL",
@@ -1062,47 +1062,47 @@
    "type": "signal_filter",
    "rule": "F4_thin_turnover",
    "scope": "POOLED",
-   "n_total": 1150,
-   "n_skipped": 222,
+   "n_total": 1154,
+   "n_skipped": 220,
    "base": {
     "IS": {
-     "n": 638,
-     "win_rate": 0.3761755485893417,
-     "mean_pnl_pct": 0.04458071478689844
+     "n": 635,
+     "win_rate": 0.3763779527559055,
+     "mean_pnl_pct": 0.04486252405778914
     },
     "VAL": {
-     "n": 201,
-     "win_rate": 0.4228855721393035,
-     "mean_pnl_pct": 0.03793053196290526
+     "n": 199,
+     "win_rate": 0.4321608040201005,
+     "mean_pnl_pct": 0.04358189154365022
     },
     "OOS": {
-     "n": 311,
-     "win_rate": 0.2057877813504823,
-     "mean_pnl_pct": -0.03812403364217646
+     "n": 320,
+     "win_rate": 0.209375,
+     "mean_pnl_pct": -0.037479098973494204
     }
    },
    "kept": {
     "IS": {
-     "n": 485,
-     "win_rate": 0.36907216494845363,
-     "mean_pnl_pct": 0.03799693423459169
+     "n": 484,
+     "win_rate": 0.3677685950413223,
+     "mean_pnl_pct": 0.03788212197203739
     },
     "VAL": {
-     "n": 185,
-     "win_rate": 0.42162162162162165,
-     "mean_pnl_pct": 0.03720499425749111
+     "n": 184,
+     "win_rate": 0.42934782608695654,
+     "mean_pnl_pct": 0.04288453349212521
     },
     "OOS": {
-     "n": 258,
-     "win_rate": 0.19767441860465115,
-     "mean_pnl_pct": -0.040511200701792136
+     "n": 266,
+     "win_rate": 0.20676691729323307,
+     "mean_pnl_pct": -0.03930484109525572
     }
    },
-   "oos_mean_gain_pp": -0.2387167059615676,
+   "oos_mean_gain_pp": -0.18257421217615158,
    "era_degradation_pp": [
     [
      "IS",
-     -0.6583780552306753
+     -0.6980402085751749
     ]
    ],
    "status": "REJECTED",
@@ -1114,54 +1114,54 @@
    "rule": "F5_breadth_low",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 120,
+   "n_skipped": 122,
    "base": {
     "IS": {
-     "n": 247,
-     "win_rate": 0.3603238866396761,
-     "mean_pnl_pct": 0.05397447767149207
+     "n": 244,
+     "win_rate": 0.36065573770491804,
+     "mean_pnl_pct": 0.05482337195900186
     },
     "VAL": {
-     "n": 112,
-     "win_rate": 0.3482142857142857,
-     "mean_pnl_pct": 0.0352501369857013
+     "n": 110,
+     "win_rate": 0.36363636363636365,
+     "mean_pnl_pct": 0.042053876696279836
     },
     "OOS": {
-     "n": 139,
-     "win_rate": 0.1366906474820144,
-     "mean_pnl_pct": -0.04660127138452645
+     "n": 144,
+     "win_rate": 0.14583333333333334,
+     "mean_pnl_pct": -0.04515593804259376
     }
    },
    "kept": {
     "IS": {
-     "n": 211,
-     "win_rate": 0.3696682464454976,
-     "mean_pnl_pct": 0.0447217628054619
+     "n": 208,
+     "win_rate": 0.3701923076923077,
+     "mean_pnl_pct": 0.04558412848601142
     },
     "VAL": {
-     "n": 86,
-     "win_rate": 0.313953488372093,
-     "mean_pnl_pct": 0.018240742957088007
+     "n": 84,
+     "win_rate": 0.3333333333333333,
+     "mean_pnl_pct": 0.026745416529783413
     },
     "OOS": {
-     "n": 81,
-     "win_rate": 0.1728395061728395,
-     "mean_pnl_pct": -0.03624917460965286
+     "n": 84,
+     "win_rate": 0.17857142857142858,
+     "mean_pnl_pct": -0.03449709862506613
     }
    },
-   "oos_mean_gain_pp": 1.0352096774873594,
+   "oos_mean_gain_pp": 1.0658839417527635,
    "era_degradation_pp": [
     [
      "VAL",
-     -1.7009394028613294
+     -1.5308460166496425
     ],
     [
      "IS",
-     -0.9252714866030174
+     -0.9239243472990439
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but VAL degrades -1.70pp; IS degrades -0.93pp"
+   "reason": "OOS improves but VAL degrades -1.53pp; IS degrades -0.92pp"
   },
   {
    "id": "F5_breadth_low@trend-relay",
@@ -1174,41 +1174,41 @@
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311166403712
+     "mean_pnl_pct": 0.0642831115385926
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.056957294449193195
+     "mean_pnl_pct": 0.06313810109002985
     },
     "OOS": {
      "n": 93,
      "win_rate": 0.11827956989247312,
-     "mean_pnl_pct": -0.04184305654286306
+     "mean_pnl_pct": -0.04184665584081526
     }
    },
    "kept": {
     "IS": {
      "n": 213,
      "win_rate": 0.3615023474178404,
-     "mean_pnl_pct": 0.061253906010928005
+     "mean_pnl_pct": 0.06125390586781524
     },
     "VAL": {
      "n": 48,
      "win_rate": 0.4375,
-     "mean_pnl_pct": 0.0719057266068608
+     "mean_pnl_pct": 0.0796317349079066
     },
     "OOS": {
      "n": 64,
      "win_rate": 0.125,
-     "mean_pnl_pct": -0.03807272173678215
+     "mean_pnl_pct": -0.03807795196661894
     }
    },
-   "oos_mean_gain_pp": 0.3770334806080904,
+   "oos_mean_gain_pp": 0.37687038741963175,
    "era_degradation_pp": [
     [
      "IS",
-     -0.30292056531091155
+     -0.3029205670777364
     ]
    ],
    "status": "STAGED",
@@ -1219,7 +1219,7 @@
    "type": "signal_filter",
    "rule": "F5_breadth_low",
    "scope": "reversal",
-   "n_total": 256,
+   "n_total": 260,
    "n_skipped": 197,
    "base": {
     "IS": {
@@ -1233,9 +1233,9 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.43037974683544306,
-     "mean_pnl_pct": -0.01883029723773971
+     "n": 83,
+     "win_rate": 0.42168674698795183,
+     "mean_pnl_pct": -0.019266477110708728
     }
    },
    "kept": {
@@ -1250,12 +1250,12 @@
      "mean_pnl_pct": -0.01501876040533363
     },
     "OOS": {
-     "n": 12,
+     "n": 16,
      "win_rate": 0.25,
-     "mean_pnl_pct": -0.04825349829585505
+     "mean_pnl_pct": -0.04398379493158241
     }
    },
-   "oos_mean_gain_pp": -2.942320105811534,
+   "oos_mean_gain_pp": -2.471731782087368,
    "era_degradation_pp": [
     [
      "VAL",
@@ -1274,51 +1274,51 @@
    "type": "signal_filter",
    "rule": "F5_breadth_low",
    "scope": "POOLED",
-   "n_total": 1150,
-   "n_skipped": 388,
+   "n_total": 1154,
+   "n_skipped": 390,
    "base": {
     "IS": {
-     "n": 638,
-     "win_rate": 0.3761755485893417,
-     "mean_pnl_pct": 0.04458071478689844
+     "n": 635,
+     "win_rate": 0.3763779527559055,
+     "mean_pnl_pct": 0.04486252405778914
     },
     "VAL": {
-     "n": 201,
-     "win_rate": 0.4228855721393035,
-     "mean_pnl_pct": 0.03793053196290526
+     "n": 199,
+     "win_rate": 0.4321608040201005,
+     "mean_pnl_pct": 0.04358189154365022
     },
     "OOS": {
-     "n": 311,
-     "win_rate": 0.2057877813504823,
-     "mean_pnl_pct": -0.03812403364217646
+     "n": 320,
+     "win_rate": 0.209375,
+     "mean_pnl_pct": -0.037479098973494204
     }
    },
    "kept": {
     "IS": {
-     "n": 458,
-     "win_rate": 0.3624454148471616,
-     "mean_pnl_pct": 0.04645001218846669
+     "n": 455,
+     "win_rate": 0.3626373626373626,
+     "mean_pnl_pct": 0.046855631483456346
     },
     "VAL": {
-     "n": 147,
-     "win_rate": 0.3741496598639456,
-     "mean_pnl_pct": 0.03282268630047313
+     "n": 145,
+     "win_rate": 0.38620689655172413,
+     "mean_pnl_pct": 0.040508237095255084
     },
     "OOS": {
-     "n": 157,
-     "win_rate": 0.1592356687898089,
-     "mean_pnl_pct": -0.037910059325389815
+     "n": 164,
+     "win_rate": 0.16463414634146342,
+     "mean_pnl_pct": -0.03682003615411272
     }
    },
-   "oos_mean_gain_pp": 0.021397431678664425,
+   "oos_mean_gain_pp": 0.06590628193814813,
    "era_degradation_pp": [
     [
      "VAL",
-     -0.510784566243213
+     -0.30736544483951356
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but VAL degrades -0.51pp"
+   "reason": "OOS improves but VAL degrades -0.31pp"
   },
   {
    "id": "F6_rsi_hot@momentum",
@@ -1326,50 +1326,50 @@
    "rule": "F6_rsi_hot",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 55,
+   "n_skipped": 49,
    "base": {
     "IS": {
-     "n": 247,
-     "win_rate": 0.3603238866396761,
-     "mean_pnl_pct": 0.05397447767149207
+     "n": 244,
+     "win_rate": 0.36065573770491804,
+     "mean_pnl_pct": 0.05482337195900186
     },
     "VAL": {
-     "n": 112,
-     "win_rate": 0.3482142857142857,
-     "mean_pnl_pct": 0.0352501369857013
+     "n": 110,
+     "win_rate": 0.36363636363636365,
+     "mean_pnl_pct": 0.042053876696279836
     },
     "OOS": {
-     "n": 139,
-     "win_rate": 0.1366906474820144,
-     "mean_pnl_pct": -0.04660127138452645
+     "n": 144,
+     "win_rate": 0.14583333333333334,
+     "mean_pnl_pct": -0.04515593804259376
     }
    },
    "kept": {
     "IS": {
      "n": 215,
      "win_rate": 0.3627906976744186,
-     "mean_pnl_pct": 0.05856019566413154
+     "mean_pnl_pct": 0.05841577234761403
     },
     "VAL": {
-     "n": 98,
-     "win_rate": 0.32653061224489793,
-     "mean_pnl_pct": 0.01753581531718942
+     "n": 99,
+     "win_rate": 0.3434343434343434,
+     "mean_pnl_pct": 0.028261814368657354
     },
     "OOS": {
-     "n": 130,
-     "win_rate": 0.13846153846153847,
-     "mean_pnl_pct": -0.04506353830391413
+     "n": 135,
+     "win_rate": 0.14814814814814814,
+     "mean_pnl_pct": -0.04357880261321017
     }
    },
-   "oos_mean_gain_pp": 0.15377330806123218,
+   "oos_mean_gain_pp": 0.15771354293835915,
    "era_degradation_pp": [
     [
      "VAL",
-     -1.7714321668511879
+     -1.3792062327622483
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but VAL degrades -1.77pp"
+   "reason": "OOS improves but VAL degrades -1.38pp"
   },
   {
    "id": "F6_rsi_hot@trend-relay",
@@ -1382,37 +1382,37 @@
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311166403712
+     "mean_pnl_pct": 0.0642831115385926
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.056957294449193195
+     "mean_pnl_pct": 0.06313810109002985
     },
     "OOS": {
      "n": 93,
      "win_rate": 0.11827956989247312,
-     "mean_pnl_pct": -0.04184305654286306
+     "mean_pnl_pct": -0.04184665584081526
     }
    },
    "kept": {
     "IS": {
      "n": 205,
      "win_rate": 0.36097560975609755,
-     "mean_pnl_pct": 0.06634452611536092
+     "mean_pnl_pct": 0.06634452606551812
     },
     "VAL": {
      "n": 56,
      "win_rate": 0.44642857142857145,
-     "mean_pnl_pct": 0.05926003902204226
+     "mean_pnl_pct": 0.06588233185151009
     },
     "OOS": {
      "n": 87,
      "win_rate": 0.12643678160919541,
-     "mean_pnl_pct": -0.03928703978849826
+     "mean_pnl_pct": -0.03929088731389544
     }
    },
-   "oos_mean_gain_pp": 0.2556016754364794,
+   "oos_mean_gain_pp": 0.25557685269198205,
    "era_degradation_pp": [],
    "status": "PASS",
    "reason": "OOS improves, no era degradation, n adequate",
@@ -1429,7 +1429,7 @@
    "type": "signal_filter",
    "rule": "F6_rsi_hot",
    "scope": "reversal",
-   "n_total": 256,
+   "n_total": 260,
    "n_skipped": 0,
    "base": {
     "IS": {
@@ -1443,9 +1443,9 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.43037974683544306,
-     "mean_pnl_pct": -0.01883029723773971
+     "n": 83,
+     "win_rate": 0.42168674698795183,
+     "mean_pnl_pct": -0.019266477110708728
     }
    },
    "kept": {
@@ -1460,9 +1460,9 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.43037974683544306,
-     "mean_pnl_pct": -0.01883029723773971
+     "n": 83,
+     "win_rate": 0.42168674698795183,
+     "mean_pnl_pct": -0.019266477110708728
     }
    },
    "oos_mean_gain_pp": 0.0,
@@ -1475,51 +1475,51 @@
    "type": "signal_filter",
    "rule": "F6_rsi_hot",
    "scope": "POOLED",
-   "n_total": 1150,
-   "n_skipped": 103,
+   "n_total": 1154,
+   "n_skipped": 97,
    "base": {
     "IS": {
-     "n": 638,
-     "win_rate": 0.3761755485893417,
-     "mean_pnl_pct": 0.04458071478689844
+     "n": 635,
+     "win_rate": 0.3763779527559055,
+     "mean_pnl_pct": 0.04486252405778914
     },
     "VAL": {
-     "n": 201,
-     "win_rate": 0.4228855721393035,
-     "mean_pnl_pct": 0.03793053196290526
+     "n": 199,
+     "win_rate": 0.4321608040201005,
+     "mean_pnl_pct": 0.04358189154365022
     },
     "OOS": {
-     "n": 311,
-     "win_rate": 0.2057877813504823,
-     "mean_pnl_pct": -0.03812403364217646
+     "n": 320,
+     "win_rate": 0.209375,
+     "mean_pnl_pct": -0.037479098973494204
     }
    },
    "kept": {
     "IS": {
      "n": 568,
      "win_rate": 0.3785211267605634,
-     "mean_pnl_pct": 0.04521315816242768
+     "mean_pnl_pct": 0.04515849086793993
     },
     "VAL": {
-     "n": 183,
-     "win_rate": 0.4207650273224044,
-     "mean_pnl_pct": 0.02893801093722814
+     "n": 184,
+     "win_rate": 0.42934782608695654,
+     "mean_pnl_pct": 0.03666257674660578
     },
     "OOS": {
-     "n": 296,
-     "win_rate": 0.21283783783783783,
-     "mean_pnl_pct": -0.036364276766518995
+     "n": 305,
+     "win_rate": 0.21639344262295082,
+     "mean_pnl_pct": -0.035739551309118364
     }
    },
-   "oos_mean_gain_pp": 0.17597568756574644,
+   "oos_mean_gain_pp": 0.173954766437584,
    "era_degradation_pp": [
     [
      "VAL",
-     -0.899252102567712
+     -0.691931479704444
     ]
    ],
    "status": "STAGED",
-   "reason": "OOS improves but VAL degrades -0.90pp"
+   "reason": "OOS improves but VAL degrades -0.69pp"
   },
   {
    "id": "F7_high_turnover@momentum",
@@ -1527,42 +1527,42 @@
    "rule": "F7_high_turnover",
    "scope": "momentum",
    "n_total": 498,
-   "n_skipped": 267,
+   "n_skipped": 271,
    "base": {
     "IS": {
-     "n": 247,
-     "win_rate": 0.3603238866396761,
-     "mean_pnl_pct": 0.05397447767149207
+     "n": 244,
+     "win_rate": 0.36065573770491804,
+     "mean_pnl_pct": 0.05482337195900186
     },
     "VAL": {
-     "n": 112,
-     "win_rate": 0.3482142857142857,
-     "mean_pnl_pct": 0.0352501369857013
+     "n": 110,
+     "win_rate": 0.36363636363636365,
+     "mean_pnl_pct": 0.042053876696279836
     },
     "OOS": {
-     "n": 139,
-     "win_rate": 0.1366906474820144,
-     "mean_pnl_pct": -0.04660127138452645
+     "n": 144,
+     "win_rate": 0.14583333333333334,
+     "mean_pnl_pct": -0.04515593804259376
     }
    },
    "kept": {
     "IS": {
-     "n": 145,
-     "win_rate": 0.3724137931034483,
-     "mean_pnl_pct": 0.07296944770723114
+     "n": 142,
+     "win_rate": 0.3732394366197183,
+     "mean_pnl_pct": 0.07482941331469314
     },
     "VAL": {
-     "n": 30,
-     "win_rate": 0.4666666666666667,
-     "mean_pnl_pct": 0.1492593242182874
+     "n": 29,
+     "win_rate": 0.4482758620689655,
+     "mean_pnl_pct": 0.14849386218105937
     },
     "OOS": {
      "n": 56,
      "win_rate": 0.14285714285714285,
-     "mean_pnl_pct": -0.039997088677572346
+     "mean_pnl_pct": -0.03894509498026428
     }
    },
-   "oos_mean_gain_pp": 0.6604182706954107,
+   "oos_mean_gain_pp": 0.6210843062329483,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "OOS improves, no era degradation, n adequate; downgraded from PASS \u2014 rule was discovered on this same sample, so forward confirmation is required",
@@ -1579,24 +1579,24 @@
     "IS": {
      "n": 243,
      "win_rate": 0.36213991769547327,
-     "mean_pnl_pct": 0.06428311166403712
+     "mean_pnl_pct": 0.0642831115385926
     },
     "VAL": {
      "n": 60,
      "win_rate": 0.43333333333333335,
-     "mean_pnl_pct": 0.056957294449193195
+     "mean_pnl_pct": 0.06313810109002985
     },
     "OOS": {
      "n": 93,
      "win_rate": 0.11827956989247312,
-     "mean_pnl_pct": -0.04184305654286306
+     "mean_pnl_pct": -0.04184665584081526
     }
    },
    "kept": {
     "IS": {
      "n": 193,
      "win_rate": 0.40414507772020725,
-     "mean_pnl_pct": 0.08449477565967377
+     "mean_pnl_pct": 0.08449477555467252
     },
     "VAL": {
      "n": 28,
@@ -1609,7 +1609,7 @@
      "mean_pnl_pct": -0.040644514827241365
     }
    },
-   "oos_mean_gain_pp": 0.11985417156216913,
+   "oos_mean_gain_pp": 0.12021410135738958,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "OOS improves, no era degradation, n adequate; downgraded from PASS \u2014 rule was discovered on this same sample, so forward confirmation is required",
@@ -1620,8 +1620,8 @@
    "type": "signal_filter",
    "rule": "F7_high_turnover",
    "scope": "reversal",
-   "n_total": 256,
-   "n_skipped": 66,
+   "n_total": 260,
+   "n_skipped": 67,
    "base": {
     "IS": {
      "n": 148,
@@ -1634,9 +1634,9 @@
      "mean_pnl_pct": 0.008916686730821357
     },
     "OOS": {
-     "n": 79,
-     "win_rate": 0.43037974683544306,
-     "mean_pnl_pct": -0.01883029723773971
+     "n": 83,
+     "win_rate": 0.42168674698795183,
+     "mean_pnl_pct": -0.019266477110708728
     }
    },
    "kept": {
@@ -1651,12 +1651,12 @@
      "mean_pnl_pct": 0.020900675162887686
     },
     "OOS": {
-     "n": 56,
-     "win_rate": 0.4642857142857143,
-     "mean_pnl_pct": -0.010204890093469648
+     "n": 59,
+     "win_rate": 0.4406779661016949,
+     "mean_pnl_pct": -0.012753123555320626
     }
    },
-   "oos_mean_gain_pp": 0.8625407144270061,
+   "oos_mean_gain_pp": 0.6513353555388102,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "OOS improves, no era degradation, n adequate; downgraded from PASS \u2014 rule was discovered on this same sample, so forward confirmation is required",
@@ -1667,43 +1667,43 @@
    "type": "signal_filter",
    "rule": "F7_high_turnover",
    "scope": "POOLED",
-   "n_total": 1150,
-   "n_skipped": 468,
+   "n_total": 1154,
+   "n_skipped": 473,
    "base": {
     "IS": {
-     "n": 638,
-     "win_rate": 0.3761755485893417,
-     "mean_pnl_pct": 0.04458071478689844
+     "n": 635,
+     "win_rate": 0.3763779527559055,
+     "mean_pnl_pct": 0.04486252405778914
     },
     "VAL": {
-     "n": 201,
-     "win_rate": 0.4228855721393035,
-     "mean_pnl_pct": 0.03793053196290526
+     "n": 199,
+     "win_rate": 0.4321608040201005,
+     "mean_pnl_pct": 0.04358189154365022
     },
     "OOS": {
-     "n": 311,
-     "win_rate": 0.2057877813504823,
-     "mean_pnl_pct": -0.03812403364217646
+     "n": 320,
+     "win_rate": 0.209375,
+     "mean_pnl_pct": -0.037479098973494204
     }
    },
    "kept": {
     "IS": {
-     "n": 452,
-     "win_rate": 0.4026548672566372,
-     "mean_pnl_pct": 0.05923515004735917
+     "n": 449,
+     "win_rate": 0.40311804008908686,
+     "mean_pnl_pct": 0.05973161375117821
     },
     "VAL": {
-     "n": 78,
-     "win_rate": 0.5512820512820513,
-     "mean_pnl_pct": 0.09028691963470734
+     "n": 77,
+     "win_rate": 0.5454545454545454,
+     "mean_pnl_pct": 0.08923275335336717
     },
     "OOS": {
-     "n": 152,
-     "win_rate": 0.2565789473684211,
-     "mean_pnl_pct": -0.029191390817552672
+     "n": 155,
+     "win_rate": 0.25161290322580643,
+     "mean_pnl_pct": -0.029413807753215296
     }
    },
-   "oos_mean_gain_pp": 0.8932642824623787,
+   "oos_mean_gain_pp": 0.8065291220278908,
    "era_degradation_pp": [],
    "status": "STAGED",
    "reason": "OOS improves, no era degradation, n adequate; downgraded from PASS \u2014 rule was discovered on this same sample, so forward confirmation is required",
@@ -1799,43 +1799,31 @@
    "class": "signals:momentum",
    "n": 498,
    "n_by_era": {
-    "IS": 247,
-    "VAL": 112,
-    "OOS": 139
+    "IS": 244,
+    "VAL": 110,
+    "OOS": 144
    },
-   "base_rate": 0.7048192771084337,
+   "base_rate": 0.7008032128514057,
    "models": {
     "histgb": {
-     "auc_val_A": 0.4474885844748858,
-     "auc_oos_A": 0.5201754385964912,
-     "auc_oos_B": 0.5254385964912281,
-     "brier_oos_B": 0.21245746853425487,
+     "auc_val_A": 0.48142857142857143,
+     "auc_oos_A": 0.5307781649245064,
+     "auc_oos_B": 0.5319396051103369,
+     "brier_oos_B": 0.20219646087929163,
      "decision": {
-      "all_mean_pnl_pct": -0.04660127138452645,
-      "kept_mean_pnl_pct": -0.044472605061762795,
-      "kept_n": 94,
-      "oos_n": 139
+      "all_mean_pnl_pct": -0.04515593804259376,
+      "kept_mean_pnl_pct": -0.04491311666558781,
+      "kept_n": 92,
+      "oos_n": 144
      },
      "top_features_val": [
       [
-       "turn20_rs",
-       0.025
-      ],
-      [
        "breadth",
-       0.0196
+       0.0091
       ],
       [
-       "sma50_dist",
-       0.0161
-      ],
-      [
-       "rsi14",
-       0.0054
-      ],
-      [
-       "ret_60",
-       0.0054
+       "proxy_ret_20",
+       0.0018
       ],
       [
        "circ60",
@@ -1848,27 +1836,39 @@
       [
        "broker_top3",
        0.0
+      ],
+      [
+       "broker_net_ratio",
+       0.0
+      ],
+      [
+       "sma20_gt_50",
+       0.0
+      ],
+      [
+       "dist_stall_now",
+       0.0
       ]
      ]
     },
     "logreg": {
-     "auc_val_A": 0.47102212855637515,
-     "auc_oos_A": 0.5092105263157896,
-     "auc_oos_B": 0.5087719298245614,
-     "brier_oos_B": 0.15789642617854757,
+     "auc_val_A": 0.49428571428571433,
+     "auc_oos_A": 0.48703058459156023,
+     "auc_oos_B": 0.5176151761517616,
+     "brier_oos_B": 0.15662649912801152,
      "decision": {
-      "all_mean_pnl_pct": -0.04660127138452645,
-      "kept_mean_pnl_pct": -0.05281760558968379,
-      "kept_n": 78,
-      "oos_n": 139
+      "all_mean_pnl_pct": -0.04515593804259376,
+      "kept_mean_pnl_pct": -0.050402424343359155,
+      "kept_n": 67,
+      "oos_n": 144
      }
     }
    },
    "best_single_feature_val": "breadth",
-   "best_single_feature_oos_auc": 0.6037280701754386,
+   "best_single_feature_oos_auc": 0.5882694541231126,
    "decision_positive": true,
    "status": "REJECTED",
-   "reason": "OOS AUC 0.5254385964912281 below 0.55 \u2014 no proven skill"
+   "reason": "OOS AUC 0.5319396051103369 below 0.55 \u2014 no proven skill"
   },
   {
    "class": "signals:trend-relay",
@@ -1881,59 +1881,59 @@
    "base_rate": 0.6843434343434344,
    "models": {
     "histgb": {
-     "auc_val_A": 0.48868778280542996,
+     "auc_val_A": 0.4875565610859729,
      "auc_oos_A": 0.38691796008869184,
-     "auc_oos_B": 0.29268292682926833,
-     "brier_oos_B": 0.21989773614971636,
+     "auc_oos_B": 0.3237250554323725,
+     "brier_oos_B": 0.2207600805118703,
      "decision": {
-      "all_mean_pnl_pct": -0.04184305654286306,
-      "kept_mean_pnl_pct": -0.04916518928552919,
+      "all_mean_pnl_pct": -0.04184665584081526,
+      "kept_mean_pnl_pct": -0.047705274962214675,
       "kept_n": 72,
       "oos_n": 93
      },
      "top_features_val": [
       [
-       "rsi14",
-       0.0567
+       "proxy_ret_20",
+       0.0633
       ],
       [
-       "proxy_ret_20",
-       0.0533
+       "rsi14",
+       0.05
+      ],
+      [
+       "atr_pct",
+       0.0233
       ],
       [
        "ret_1",
        0.02
       ],
       [
-       "atr_pct",
-       0.02
-      ],
-      [
-       "ret_60",
-       0.02
-      ],
-      [
        "ret_20",
-       0.0167
-      ],
-      [
-       "circ60",
-       0.0167
+       0.02
       ],
       [
        "breadth",
+       0.0167
+      ],
+      [
+       "ret_60",
+       0.0167
+      ],
+      [
+       "age_sessions",
        0.0167
       ]
      ]
     },
     "logreg": {
-     "auc_val_A": 0.5452488687782806,
+     "auc_val_A": 0.5192307692307693,
      "auc_oos_A": 0.4623059866962306,
-     "auc_oos_B": 0.5277161862527716,
-     "brier_oos_B": 0.17733514791234106,
+     "auc_oos_B": 0.5354767184035476,
+     "brier_oos_B": 0.17834236180078572,
      "decision": {
-      "all_mean_pnl_pct": -0.04184305654286306,
-      "kept_mean_pnl_pct": -0.04279856597716734,
+      "all_mean_pnl_pct": -0.04184665584081526,
+      "kept_mean_pnl_pct": -0.04280405335902572,
       "kept_n": 61,
       "oos_n": 93
      }
@@ -1943,28 +1943,28 @@
    "best_single_feature_oos_auc": 0.5022172949002217,
    "decision_positive": false,
    "status": "REJECTED",
-   "reason": "OOS AUC 0.29268292682926833 below 0.55 \u2014 no proven skill"
+   "reason": "OOS AUC 0.3237250554323725 below 0.55 \u2014 no proven skill"
   },
   {
    "class": "signals:reversal",
-   "n": 256,
+   "n": 260,
    "n_by_era": {
     "IS": 148,
     "VAL": 29,
-    "OOS": 79
+    "OOS": 83
    },
-   "base_rate": 0.54296875,
+   "base_rate": 0.5461538461538461,
    "models": {
     "histgb": {
      "auc_val_A": 0.2833333333333333,
-     "auc_oos_A": 0.33169934640522875,
-     "auc_oos_B": 0.4339869281045752,
-     "brier_oos_B": 0.3135868299339596,
+     "auc_oos_A": 0.34077380952380953,
+     "auc_oos_B": 0.42678571428571427,
+     "brier_oos_B": 0.31640615326829896,
      "decision": {
-      "all_mean_pnl_pct": -0.01883029723773971,
-      "kept_mean_pnl_pct": -0.021315609785734695,
-      "kept_n": 71,
-      "oos_n": 79
+      "all_mean_pnl_pct": -0.019266477110708728,
+      "kept_mean_pnl_pct": -0.022896874555450888,
+      "kept_n": 74,
+      "oos_n": 83
      },
      "top_features_val": [
       [
@@ -2003,97 +2003,97 @@
     },
     "logreg": {
      "auc_val_A": 0.3777777777777778,
-     "auc_oos_A": 0.47581699346405226,
-     "auc_oos_B": 0.6287581699346405,
-     "brier_oos_B": 0.24975035634669324,
+     "auc_oos_A": 0.4708333333333334,
+     "auc_oos_B": 0.6124999999999999,
+     "brier_oos_B": 0.2540698846877059,
      "decision": {
-      "all_mean_pnl_pct": -0.01883029723773971,
-      "kept_mean_pnl_pct": -0.014026439950520327,
-      "kept_n": 68,
-      "oos_n": 79
+      "all_mean_pnl_pct": -0.019266477110708728,
+      "kept_mean_pnl_pct": -0.014541441028147683,
+      "kept_n": 70,
+      "oos_n": 83
      }
     }
    },
    "best_single_feature_val": "proxy_ret_20",
-   "best_single_feature_oos_auc": 0.7421568627450981,
+   "best_single_feature_oos_auc": 0.7294642857142857,
    "decision_positive": false,
    "status": "REJECTED",
-   "reason": "OOS AUC 0.4339869281045752 below 0.55 \u2014 no proven skill"
+   "reason": "OOS AUC 0.42678571428571427 below 0.55 \u2014 no proven skill"
   },
   {
    "class": "signals:POOLED",
-   "n": 1150,
+   "n": 1154,
    "n_by_era": {
-    "IS": 638,
-    "VAL": 201,
-    "OOS": 311
+    "IS": 635,
+    "VAL": 199,
+    "OOS": 320
    },
-   "base_rate": 0.6617391304347826,
+   "base_rate": 0.6603119584055459,
    "models": {
     "histgb": {
-     "auc_val_A": 0.4829614604462475,
-     "auc_oos_A": 0.41640308704453444,
-     "auc_oos_B": 0.49977859311740885,
-     "brier_oos_B": 0.22437052182169737,
+     "auc_val_A": 0.5130685326198806,
+     "auc_oos_A": 0.4089139283818064,
+     "auc_oos_B": 0.4879653117810159,
+     "brier_oos_B": 0.2252320925669337,
      "decision": {
-      "all_mean_pnl_pct": -0.03812403364217646,
-      "kept_mean_pnl_pct": -0.04200272084746194,
-      "kept_n": 239,
-      "oos_n": 311
+      "all_mean_pnl_pct": -0.037479098973494204,
+      "kept_mean_pnl_pct": -0.03941741805777094,
+      "kept_n": 241,
+      "oos_n": 320
      },
      "top_features_val": [
       [
-       "markup60",
-       0.0398
+       "sma50_dist",
+       0.0191
       ],
       [
        "proxy_ret_20",
-       0.0388
-      ],
-      [
-       "turn20_rs",
-       0.0328
-      ],
-      [
-       "ret_1",
-       0.0199
-      ],
-      [
-       "sma50_dist",
-       0.0159
-      ],
-      [
-       "ret_20",
-       0.0139
+       0.0191
       ],
       [
        "ret_60",
-       0.0129
+       0.0171
       ],
       [
-       "dd_hi60",
-       0.0129
+       "markup60",
+       0.007
+      ],
+      [
+       "atr_pct",
+       0.005
+      ],
+      [
+       "ret_5",
+       0.002
+      ],
+      [
+       "days_to_lockin",
+       0.0
+      ],
+      [
+       "broker_top3",
+       0.0
       ]
      ]
     },
     "logreg": {
-     "auc_val_A": 0.5291075050709939,
-     "auc_oos_A": 0.6077618927125505,
-     "auc_oos_B": 0.6204137145748988,
-     "brier_oos_B": 0.1837334979698229,
+     "auc_val_A": 0.5173904095492899,
+     "auc_oos_A": 0.5967494543094802,
+     "auc_oos_B": 0.6109669046073978,
+     "brier_oos_B": 0.1895260283856787,
      "decision": {
-      "all_mean_pnl_pct": -0.03812403364217646,
-      "kept_mean_pnl_pct": -0.037212409823690486,
-      "kept_n": 195,
-      "oos_n": 311
+      "all_mean_pnl_pct": -0.037479098973494204,
+      "kept_mean_pnl_pct": -0.03832037004031817,
+      "kept_n": 213,
+      "oos_n": 320
      }
     }
    },
    "best_single_feature_val": "breadth",
-   "best_single_feature_oos_auc": 0.6338879048582995,
+   "best_single_feature_oos_auc": 0.6277505751873046,
    "decision_positive": false,
    "status": "REJECTED",
-   "reason": "OOS AUC 0.49977859311740885 below 0.55 \u2014 no proven skill"
+   "reason": "OOS AUC 0.4879653117810159 below 0.55 \u2014 no proven skill"
   },
   {
    "class": "verdicts_v2:warnings",
@@ -2148,27 +2148,6 @@
  ],
  "shadow_open_trades": [
   {
-   "symbol": "MAKAR",
-   "system": "momentum",
-   "entry_date": "2026-11-13",
-   "entry_price": 462,
-   "would_skip_tags": []
-  },
-  {
-   "symbol": "MAKAR",
-   "system": "momentum",
-   "entry_date": "2026-11-17",
-   "entry_price": 463.9,
-   "would_skip_tags": []
-  },
-  {
-   "symbol": "PPCL",
-   "system": "momentum",
-   "entry_date": "2026-11-18",
-   "entry_price": 362,
-   "would_skip_tags": []
-  },
-  {
    "symbol": "STC",
    "system": "momentum",
    "entry_date": "2026-11-18",
@@ -2190,6 +2169,41 @@
    "would_skip_tags": []
   },
   {
+   "symbol": "NIMB",
+   "system": "momentum",
+   "entry_date": "2026-12-15",
+   "entry_price": 215.3,
+   "would_skip_tags": []
+  },
+  {
+   "symbol": "BHCL",
+   "system": "momentum",
+   "entry_date": "2026-12-16",
+   "entry_price": 581,
+   "would_skip_tags": []
+  },
+  {
+   "symbol": "NIMB",
+   "system": "momentum",
+   "entry_date": "2026-12-16",
+   "entry_price": 217.4,
+   "would_skip_tags": []
+  },
+  {
+   "symbol": "SPC",
+   "system": "momentum",
+   "entry_date": "2026-12-15",
+   "entry_price": 443.8,
+   "would_skip_tags": []
+  },
+  {
+   "symbol": "NIMB",
+   "system": "momentum",
+   "entry_date": "2026-12-18",
+   "entry_price": 218.7,
+   "would_skip_tags": []
+  },
+  {
    "symbol": "MFIL",
    "system": "reversal",
    "entry_date": "2026-11-18",
@@ -2204,17 +2218,17 @@
    "would_skip_tags": []
   },
   {
-   "symbol": "GILB",
+   "symbol": "GRDBL",
    "system": "reversal",
-   "entry_date": "2026-11-30",
-   "entry_price": 1015,
+   "entry_date": "2026-12-14",
+   "entry_price": 840,
    "would_skip_tags": []
   },
   {
-   "symbol": "UMRH",
+   "symbol": "NABBC",
    "system": "reversal",
-   "entry_date": "2026-12-08",
-   "entry_price": 480,
+   "entry_date": "2026-12-14",
+   "entry_price": 550,
    "would_skip_tags": []
   }
  ],
@@ -2230,22 +2244,20 @@
     "n": 7,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "ADBL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 68,
-    "wins": 0.176,
-    "hit_rate": 0.002588235294117647,
+    "n": 79,
+    "wins": 0.253,
+    "hit_rate": 0.00320253164556962,
     "current_verdict": "Strong Buy"
    }
   },
@@ -2273,7 +2285,7 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 33,
+    "n": 32,
     "wins": 0,
     "hit_rate": 0.0,
     "current_verdict": "Strong Exit"
@@ -2290,7 +2302,7 @@
     "n": 67,
     "wins": 0.284,
     "hit_rate": 0.0042388059701492535,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "AKPL": {
@@ -2301,10 +2313,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 43,
-    "wins": 0.279,
-    "hit_rate": 0.006488372093023257,
-    "current_verdict": "Exit / Reduce"
+    "n": 44,
+    "wins": 0.273,
+    "hit_rate": 0.006204545454545455,
+    "current_verdict": "Strong Exit"
    }
   },
   "ALBSL": {
@@ -2315,10 +2327,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 40,
-    "wins": 0.125,
-    "hit_rate": 0.003125,
-    "current_verdict": "Hold"
+    "n": 43,
+    "wins": 0.116,
+    "hit_rate": 0.002697674418604651,
+    "current_verdict": "Strong Exit"
    }
   },
   "ALICL": {
@@ -2337,17 +2349,19 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 35,
-    "wins": 0.057,
-    "hit_rate": 0.0016285714285714287,
+    "n": 33,
+    "wins": 0.061,
+    "hit_rate": 0.0018484848484848484,
     "current_verdict": "Exit / Reduce"
    }
   },
   "APHL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": null,
    "dist_stall_evidence": false
   },
@@ -2359,10 +2373,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 49,
-    "wins": 0.388,
-    "hit_rate": 0.007918367346938775,
-    "current_verdict": "Hold"
+    "n": 66,
+    "wins": 0.394,
+    "hit_rate": 0.00596969696969697,
+    "current_verdict": "Strong Exit"
    }
   },
   "AVYAN": {
@@ -2373,10 +2387,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 27,
-    "wins": 0.296,
-    "hit_rate": 0.010962962962962963,
-    "current_verdict": "Exit / Reduce"
+    "n": 28,
+    "wins": 0.286,
+    "hit_rate": 0.010214285714285714,
+    "current_verdict": "Strong Exit"
    }
   },
   "BANDIPUR": {
@@ -2390,7 +2404,7 @@
     "n": 10,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "BARUN": {
@@ -2401,10 +2415,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 12,
+    "n": 13,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "BBC": {
@@ -2424,12 +2438,12 @@
    "dist_stall_evidence": false
   },
   "BENH": {
-   "verdict_label": "INSUFFICIENT_DATA",
+   "verdict_label": "NEUTRAL",
    "flags": [],
-   "pump_score": null,
+   "pump_score": 0,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "BFC": {
    "verdict_label": "NEUTRAL",
@@ -2444,7 +2458,7 @@
     "n": 29,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "BGWT": {
@@ -2456,19 +2470,20 @@
    "dist_stall_evidence": false
   },
   "BHCL": {
-   "verdict_label": "BOUNCE_SETUP",
+   "verdict_label": "ELEVATED_RISK",
    "flags": [
-    "BOUNCE_SETUP"
+    "WINNER_FADE"
    ],
-   "pump_score": 0,
-   "opportunity_score": 1,
+   "pump_score": 0.357,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
+   "warning_hit_probability": 0.549482171961517,
    "screener_replay": {
-    "n": 51,
-    "wins": 0.255,
-    "hit_rate": 0.005,
-    "current_verdict": "Exit / Reduce"
+    "n": 53,
+    "wins": 0.245,
+    "hit_rate": 0.004622641509433962,
+    "current_verdict": "Hold"
    }
   },
   "BHDC": {
@@ -2487,10 +2502,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 41,
-    "wins": 0.244,
-    "hit_rate": 0.005951219512195122,
-    "current_verdict": "Hold"
+    "n": 49,
+    "wins": 0.265,
+    "hit_rate": 0.005408163265306123,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "BHPL": {
@@ -2520,38 +2535,34 @@
     "n": 12,
     "wins": 0.333,
     "hit_rate": 0.02775,
-    "current_verdict": "Hold"
-   }
-  },
-  "BNL": {
-   "verdict_label": "BOUNCE_SETUP",
-   "flags": [
-    "BOUNCE_SETUP"
-   ],
-   "pump_score": 0,
-   "opportunity_score": 1,
-   "sector": "Manufacturing and Processing",
-   "dist_stall_evidence": false,
-   "screener_replay": {
-    "n": 52,
-    "wins": 0.135,
-    "hit_rate": 0.002596153846153846,
     "current_verdict": "Strong Exit"
    }
   },
-  "BNT": {
-   "verdict_label": "BOUNCE_SETUP",
-   "flags": [
-    "BOUNCE_SETUP"
-   ],
+  "BNL": {
+   "verdict_label": "NEUTRAL",
+   "flags": [],
    "pump_score": 0,
-   "opportunity_score": 1,
+   "opportunity_score": 0,
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 16,
-    "wins": 0.125,
-    "hit_rate": 0.0078125,
+    "n": 46,
+    "wins": 0.152,
+    "hit_rate": 0.0033043478260869562,
+    "current_verdict": "Exit / Reduce"
+   }
+  },
+  "BNT": {
+   "verdict_label": "NEUTRAL",
+   "flags": [],
+   "pump_score": 0,
+   "opportunity_score": 0,
+   "sector": "Manufacturing and Processing",
+   "dist_stall_evidence": false,
+   "screener_replay": {
+    "n": 30,
+    "wins": 0.467,
+    "hit_rate": 0.015566666666666668,
     "current_verdict": "Hold"
    }
   },
@@ -2561,7 +2572,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "BOKD86KA": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -2579,10 +2590,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 21,
-    "wins": 0.048,
-    "hit_rate": 0.002285714285714286,
-    "current_verdict": "Hold"
+    "n": 27,
+    "wins": 0.037,
+    "hit_rate": 0.0013703703703703703,
+    "current_verdict": "Strong Exit"
    }
   },
   "BUNGAL": {
@@ -2615,10 +2626,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 34,
-    "wins": 0.176,
-    "hit_rate": 0.005176470588235294,
-    "current_verdict": "Hold"
+    "n": 46,
+    "wins": 0.326,
+    "hit_rate": 0.00708695652173913,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "CBLD88": {
@@ -2627,7 +2638,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "CCBD88": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -2645,10 +2656,10 @@
    "sector": "Finance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 44,
-    "wins": 0.045,
-    "hit_rate": 0.0010227272727272726,
-    "current_verdict": "Hold"
+    "n": 51,
+    "wins": 0.039,
+    "hit_rate": 0.0007647058823529412,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "CGH": {
@@ -2670,7 +2681,7 @@
     "n": 26,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "CHDC": {
@@ -2681,7 +2692,7 @@
    "sector": "Investment",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 28,
+    "n": 38,
     "wins": 0,
     "hit_rate": 0.0,
     "current_verdict": "Strong Exit"
@@ -2698,7 +2709,7 @@
     "n": 26,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "CIT": {
@@ -2731,13 +2742,16 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "CKHL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
-   "opportunity_score": 0,
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "CLIMAX",
+    "BOUNCE_SETUP"
+   ],
+   "pump_score": 0.143,
+   "opportunity_score": 1,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -2758,7 +2772,7 @@
     "n": 16,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "CMF2": {
@@ -2793,9 +2807,9 @@
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 30,
-    "wins": 0.1,
-    "hit_rate": 0.0033333333333333335,
+    "n": 26,
+    "wins": 0.115,
+    "hit_rate": 0.004423076923076924,
     "current_verdict": "Exit / Reduce"
    }
   },
@@ -2815,10 +2829,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 15,
+    "n": 16,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "CZBIL": {
@@ -2829,7 +2843,7 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 19,
+    "n": 22,
     "wins": 0,
     "hit_rate": 0.0,
     "current_verdict": "Hold"
@@ -2843,10 +2857,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 55,
-    "wins": 0.036,
-    "hit_rate": 0.0006545454545454545,
-    "current_verdict": "Hold"
+    "n": 57,
+    "wins": 0.035,
+    "hit_rate": 0.0006140350877192983,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "DHEL": {
@@ -2888,19 +2902,16 @@
     "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "DOLTI": {
-   "verdict_label": "ELEVATED_RISK",
-   "flags": [
-    "WINNER_FADE"
-   ],
-   "pump_score": 0.357,
+   "verdict_label": "NEUTRAL",
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
-   "dist_stall_evidence": false,
-   "warning_hit_probability": 0.3730988534170817
+   "dist_stall_evidence": false
   },
   "DORDI": {
    "verdict_label": "UNRELIABLE",
@@ -2927,7 +2938,7 @@
     "n": 67,
     "wins": 0.119,
     "hit_rate": 0.0017761194029850746,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Buy"
    }
   },
   "EBLD85": {
@@ -2936,7 +2947,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "EBLD86": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -2944,7 +2955,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "EBLD91": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -2978,9 +2989,9 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 21,
-    "wins": 0.048,
-    "hit_rate": 0.002285714285714286,
+    "n": 22,
+    "wins": 0.045,
+    "hit_rate": 0.002045454545454545,
     "current_verdict": "Exit / Reduce"
    }
   },
@@ -3008,9 +3019,9 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 35,
-    "wins": 0.2,
-    "hit_rate": 0.005714285714285714,
+    "n": 34,
+    "wins": 0.206,
+    "hit_rate": 0.006058823529411764,
     "current_verdict": "Strong Exit"
    }
   },
@@ -3025,7 +3036,7 @@
     "n": 21,
     "wins": 0.238,
     "hit_rate": 0.011333333333333332,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "GBBD85": {
@@ -3034,7 +3045,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Development Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "GBBL": {
    "verdict_label": "NEUTRAL",
@@ -3074,10 +3085,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 65,
-    "wins": 0.185,
-    "hit_rate": 0.002846153846153846,
-    "current_verdict": "Strong Buy"
+    "n": 75,
+    "wins": 0.293,
+    "hit_rate": 0.003906666666666667,
+    "current_verdict": "Buy"
    }
   },
   "GBIMESY2": {
@@ -3096,10 +3107,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 16,
+    "n": 6,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "GCIL": {
@@ -3108,7 +3119,13 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Manufacturing and Processing",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": false,
+   "screener_replay": {
+    "n": 9,
+    "wins": 0,
+    "hit_rate": 0.0,
+    "current_verdict": "Strong Exit"
+   }
   },
   "GFCL": {
    "verdict_label": "NEUTRAL",
@@ -3132,10 +3149,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 68,
-    "wins": 0.279,
-    "hit_rate": 0.004102941176470589,
-    "current_verdict": "Buy"
+    "n": 71,
+    "wins": 0.31,
+    "hit_rate": 0.0043661971830985915,
+    "current_verdict": "Hold"
    }
   },
   "GIBF1": {
@@ -3152,7 +3169,7 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
-   "dist_stall_evidence": null,
+   "dist_stall_evidence": false,
    "screener_replay": {
     "n": 12,
     "wins": 0,
@@ -3166,7 +3183,7 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "GLH": {
    "verdict_label": "NEUTRAL",
@@ -3176,10 +3193,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 50,
-    "wins": 0.3,
-    "hit_rate": 0.006,
-    "current_verdict": "Exit / Reduce"
+    "n": 59,
+    "wins": 0.254,
+    "hit_rate": 0.004305084745762712,
+    "current_verdict": "Strong Exit"
    }
   },
   "GMFBS": {
@@ -3201,7 +3218,7 @@
     "n": 43,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "GMLI": {
@@ -3223,7 +3240,7 @@
     "n": 5,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "GSY": {
@@ -3235,34 +3252,30 @@
    "dist_stall_evidence": false
   },
   "GUFL": {
-   "verdict_label": "BOUNCE_SETUP",
-   "flags": [
-    "BOUNCE_SETUP"
-   ],
+   "verdict_label": "NEUTRAL",
+   "flags": [],
    "pump_score": 0,
-   "opportunity_score": 1,
+   "opportunity_score": 0,
    "sector": "Finance",
    "dist_stall_evidence": false,
    "screener_replay": {
     "n": 50,
     "wins": 0.06,
     "hit_rate": 0.0012,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "GVL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 29,
-    "wins": 0.31,
-    "hit_rate": 0.010689655172413793,
+    "n": 45,
+    "wins": 0.333,
+    "hit_rate": 0.0074,
     "current_verdict": "Hold"
    }
   },
@@ -3300,9 +3313,9 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 21,
-    "wins": 0.095,
-    "hit_rate": 0.004523809523809524,
+    "n": 24,
+    "wins": 0.083,
+    "hit_rate": 0.0034583333333333337,
     "current_verdict": "Hold"
    }
   },
@@ -3320,7 +3333,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "HDHPC": {
    "verdict_label": "NEUTRAL",
@@ -3330,10 +3343,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 46,
-    "wins": 0.239,
-    "hit_rate": 0.005195652173913043,
-    "current_verdict": "Hold"
+    "n": 55,
+    "wins": 0.2,
+    "hit_rate": 0.0036363636363636364,
+    "current_verdict": "Strong Exit"
    }
   },
   "HDL": {
@@ -3344,9 +3357,9 @@
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 19,
-    "wins": 0.368,
-    "hit_rate": 0.01936842105263158,
+    "n": 22,
+    "wins": 0.364,
+    "hit_rate": 0.016545454545454544,
     "current_verdict": "Hold"
    }
   },
@@ -3361,7 +3374,7 @@
     "n": 25,
     "wins": 0.04,
     "hit_rate": 0.0016,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "HEIP": {
@@ -3388,10 +3401,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 22,
+    "n": 23,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "HIDCL": {
@@ -3405,7 +3418,7 @@
     "n": 19,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "HIDCLP": {
@@ -3417,13 +3430,12 @@
    "dist_stall_evidence": false
   },
   "HIMSTAR": {
-   "verdict_label": "BOUNCE_SETUP",
+   "verdict_label": "NEUTRAL",
    "flags": [
-    "CLIMAX",
-    "BOUNCE_SETUP"
+    "CLIMAX"
    ],
    "pump_score": 0.143,
-   "opportunity_score": 1,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
@@ -3444,7 +3456,7 @@
     "n": 10,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "HLI": {
@@ -3458,7 +3470,7 @@
     "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "HLICF": {
@@ -3477,7 +3489,7 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 13,
+    "n": 10,
     "wins": 0,
     "hit_rate": 0.0,
     "current_verdict": "Hold"
@@ -3499,9 +3511,9 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 56,
-    "wins": 0.161,
-    "hit_rate": 0.002875,
+    "n": 63,
+    "wins": 0.254,
+    "hit_rate": 0.004031746031746032,
     "current_verdict": "Hold"
    }
   },
@@ -3513,9 +3525,9 @@
    "sector": "Finance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 45,
-    "wins": 0.178,
-    "hit_rate": 0.003955555555555555,
+    "n": 47,
+    "wins": 0.17,
+    "hit_rate": 0.003617021276595745,
     "current_verdict": "Hold"
    }
   },
@@ -3533,7 +3545,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Finance",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "ICFCD89": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -3559,8 +3571,10 @@
   },
   "IHL": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.143,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
@@ -3568,7 +3582,7 @@
     "n": 5,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "ILBS": {
@@ -3579,10 +3593,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 19,
+    "n": 25,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "ILI": {
@@ -3593,10 +3607,10 @@
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 28,
+    "n": 39,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "JBBD87": {
@@ -3615,24 +3629,26 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 55,
-    "wins": 0.073,
-    "hit_rate": 0.0013272727272727273,
-    "current_verdict": "Strong Buy"
+    "n": 57,
+    "wins": 0.07,
+    "hit_rate": 0.0012280701754385965,
+    "current_verdict": "Buy"
    }
   },
   "JBLB": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 27,
-    "wins": 0.222,
-    "hit_rate": 0.008222222222222223,
-    "current_verdict": "Exit / Reduce"
+    "n": 25,
+    "wins": 0.16,
+    "hit_rate": 0.0064,
+    "current_verdict": "Strong Exit"
    }
   },
   "JBLBP": {
@@ -3658,17 +3674,19 @@
    }
   },
   "JHAPA": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
     "n": 26,
     "wins": 0.077,
     "hit_rate": 0.0029615384615384616,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "JOSHI": {
@@ -3688,10 +3706,12 @@
    "dist_stall_evidence": false
   },
   "KAHL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": null,
    "dist_stall_evidence": false
   },
@@ -3703,10 +3723,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 29,
-    "wins": 0.517,
-    "hit_rate": 0.01782758620689655,
-    "current_verdict": "Buy"
+    "n": 35,
+    "wins": 0.429,
+    "hit_rate": 0.012257142857142857,
+    "current_verdict": "Hold"
    }
   },
   "KBLD86": {
@@ -3806,7 +3826,7 @@
     "n": 13,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "KPCL": {
@@ -3820,7 +3840,7 @@
     "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "KSBBL": {
@@ -3831,10 +3851,10 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 45,
-    "wins": 0.044,
-    "hit_rate": 0.0009777777777777777,
-    "current_verdict": "Hold"
+    "n": 46,
+    "wins": 0.043,
+    "hit_rate": 0.0009347826086956521,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "KSBBLD87": {
@@ -3861,9 +3881,9 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 41,
-    "wins": 0.098,
-    "hit_rate": 0.0023902439024390243,
+    "n": 48,
+    "wins": 0.167,
+    "hit_rate": 0.003479166666666667,
     "current_verdict": "Hold"
    }
   },
@@ -3883,10 +3903,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 52,
-    "wins": 0.173,
-    "hit_rate": 0.0033269230769230767,
-    "current_verdict": "Hold"
+    "n": 59,
+    "wins": 0.153,
+    "hit_rate": 0.0025932203389830506,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "LICN": {
@@ -3935,10 +3955,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 66,
-    "wins": 0.167,
-    "hit_rate": 0.0025303030303030303,
-    "current_verdict": "Hold"
+    "n": 71,
+    "wins": 0.225,
+    "hit_rate": 0.0031690140845070424,
+    "current_verdict": "Buy"
    }
   },
   "LUK": {
@@ -3947,7 +3967,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "LVF2": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -3958,37 +3978,33 @@
    "dist_stall_evidence": false
   },
   "MABEL": {
-   "verdict_label": "BOUNCE_SETUP",
-   "flags": [
-    "CLIMAX",
-    "BOUNCE_SETUP"
-   ],
-   "pump_score": 0.143,
-   "opportunity_score": 1,
+   "verdict_label": "NEUTRAL",
+   "flags": [],
+   "pump_score": 0,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
     "n": 7,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "MAKAR": {
-   "verdict_label": "ELEVATED_RISK",
-   "flags": [
-    "WINNER_FADE"
-   ],
-   "pump_score": 0.357,
-   "opportunity_score": 0,
-   "sector": "Hydropower",
-   "dist_stall_evidence": false,
-   "warning_hit_probability": 0.4667069274288289
-  },
-  "MANDU": {
    "verdict_label": "NEUTRAL",
    "flags": [],
    "pump_score": 0,
+   "opportunity_score": 0,
+   "sector": "Hydropower",
+   "dist_stall_evidence": false
+  },
+  "MANDU": {
+   "verdict_label": "NEUTRAL",
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.143,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
@@ -4015,9 +4031,9 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 24,
-    "wins": 0.333,
-    "hit_rate": 0.013875,
+    "n": 35,
+    "wins": 0.4,
+    "hit_rate": 0.011428571428571429,
     "current_verdict": "Hold"
    }
   },
@@ -4029,9 +4045,9 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 53,
-    "wins": 0.245,
-    "hit_rate": 0.004622641509433962,
+    "n": 64,
+    "wins": 0.297,
+    "hit_rate": 0.004640625,
     "current_verdict": "Hold"
    }
   },
@@ -4078,7 +4094,7 @@
     "n": 37,
     "wins": 0.135,
     "hit_rate": 0.0036486486486486487,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "MEHL": {
@@ -4092,7 +4108,7 @@
     "n": 21,
     "wins": 0.048,
     "hit_rate": 0.002285714285714286,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "MEL": {
@@ -4106,7 +4122,7 @@
     "n": 13,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "MEN": {
@@ -4117,17 +4133,19 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 61,
-    "wins": 0.148,
-    "hit_rate": 0.002426229508196721,
+    "n": 64,
+    "wins": 0.141,
+    "hit_rate": 0.002203125,
     "current_verdict": "Strong Exit"
    }
   },
   "MEPDL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": null,
    "dist_stall_evidence": false
   },
@@ -4139,10 +4157,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 13,
+    "n": 9,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "MFIL": {
@@ -4153,9 +4171,9 @@
    "sector": "Finance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 93,
-    "wins": 0.366,
-    "hit_rate": 0.0039354838709677415,
+    "n": 94,
+    "wins": 0.362,
+    "hit_rate": 0.0038510638297872338,
     "current_verdict": "Strong Exit"
    }
   },
@@ -4176,15 +4194,12 @@
    "dist_stall_evidence": false
   },
   "MHL": {
-   "verdict_label": "ELEVATED_RISK",
-   "flags": [
-    "WINNER_FADE"
-   ],
-   "pump_score": 0.357,
+   "verdict_label": "NEUTRAL",
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.46542693284176384,
    "screener_replay": {
     "n": 12,
     "wins": 0,
@@ -4200,10 +4215,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 31,
-    "wins": 0.161,
-    "hit_rate": 0.005193548387096774,
-    "current_verdict": "Hold"
+    "n": 32,
+    "wins": 0.188,
+    "hit_rate": 0.005875,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "MKCL": {
@@ -4225,20 +4240,19 @@
    "dist_stall_evidence": false
   },
   "MKHL": {
-   "verdict_label": "BOUNCE_SETUP",
+   "verdict_label": "NEUTRAL",
    "flags": [
-    "CLIMAX",
-    "BOUNCE_SETUP"
+    "CLIMAX"
    ],
    "pump_score": 0.143,
-   "opportunity_score": 1,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
     "n": 15,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "MKJC": {
@@ -4249,10 +4263,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 10,
+    "n": 7,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "MLBBL": {
@@ -4271,10 +4285,10 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 12,
+    "n": 16,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "MLBLD89": {
@@ -4291,7 +4305,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "MLBS": {
    "verdict_label": "NEUTRAL",
@@ -4333,7 +4347,7 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 20,
+    "n": 18,
     "wins": 0,
     "hit_rate": 0.0,
     "current_verdict": "Hold"
@@ -4355,6 +4369,14 @@
    "sector": null,
    "dist_stall_evidence": false
   },
+  "MNMF2": {
+   "verdict_label": "INSUFFICIENT_DATA",
+   "flags": [],
+   "pump_score": null,
+   "opportunity_score": null,
+   "sector": null,
+   "dist_stall_evidence": null
+  },
   "MPFL": {
    "verdict_label": "NEUTRAL",
    "flags": [],
@@ -4366,7 +4388,7 @@
     "n": 53,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "MSHL": {
@@ -4378,20 +4400,17 @@
    "dist_stall_evidence": false
   },
   "MSLB": {
-   "verdict_label": "BOUNCE_SETUP",
-   "flags": [
-    "CLIMAX",
-    "BOUNCE_SETUP"
-   ],
-   "pump_score": 0.286,
-   "opportunity_score": 1,
+   "verdict_label": "NEUTRAL",
+   "flags": [],
+   "pump_score": 0,
+   "opportunity_score": 0,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
     "n": 27,
     "wins": 0.037,
     "hit_rate": 0.0013703703703703703,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "NABBC": {
@@ -4416,9 +4435,9 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 67,
-    "wins": 0.09,
-    "hit_rate": 0.0013432835820895521,
+    "n": 71,
+    "wins": 0.085,
+    "hit_rate": 0.0011971830985915493,
     "current_verdict": "Buy"
    }
   },
@@ -4436,7 +4455,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "NADEP": {
    "verdict_label": "NEUTRAL",
@@ -4452,7 +4471,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "NBF2": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4460,7 +4479,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "NBF3": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4478,9 +4497,9 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 48,
-    "wins": 0.458,
-    "hit_rate": 0.009541666666666667,
+    "n": 56,
+    "wins": 0.446,
+    "hit_rate": 0.007964285714285714,
     "current_verdict": "Hold"
    }
   },
@@ -4498,7 +4517,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "NBLD87": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4532,9 +4551,7 @@
   },
   "NFS": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
+   "flags": [],
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Finance",
@@ -4543,7 +4560,7 @@
     "n": 16,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "NGPL": {
@@ -4557,7 +4574,7 @@
     "n": 46,
     "wins": 0.304,
     "hit_rate": 0.0066086956521739125,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "NHDL": {
@@ -4576,9 +4593,9 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 61,
-    "wins": 0.295,
-    "hit_rate": 0.004836065573770492,
+    "n": 68,
+    "wins": 0.265,
+    "hit_rate": 0.003897058823529412,
     "current_verdict": "Exit / Reduce"
    }
   },
@@ -4588,7 +4605,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "NIBLGF": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4622,10 +4639,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 35,
-    "wins": 0.143,
-    "hit_rate": 0.004085714285714285,
-    "current_verdict": "Strong Buy"
+    "n": 40,
+    "wins": 0.125,
+    "hit_rate": 0.003125,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "NICAD2091": {
@@ -4634,7 +4651,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "NICAD85/86": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4650,10 +4667,18 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "NICD88": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
+   "flags": [],
+   "pump_score": null,
+   "opportunity_score": null,
+   "sector": null,
+   "dist_stall_evidence": null
+  },
+  "NICEF": {
+   "verdict_label": "INSUFFICIENT_DATA",
    "flags": [],
    "pump_score": null,
    "opportunity_score": null,
@@ -4723,7 +4748,7 @@
     "n": 18,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "NIFRAGED": {
@@ -4732,7 +4757,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Investment",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "NIFRAUR85/86": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -4753,13 +4778,15 @@
     "n": 25,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "NIMB": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
@@ -4802,10 +4829,10 @@
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 35,
-    "wins": 0.086,
-    "hit_rate": 0.002457142857142857,
-    "current_verdict": "Hold"
+    "n": 32,
+    "wins": 0.031,
+    "hit_rate": 0.00096875,
+    "current_verdict": "Strong Exit"
    }
   },
   "NLICL": {
@@ -4816,10 +4843,10 @@
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 14,
+    "n": 17,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "NMB": {
@@ -4887,7 +4914,7 @@
     "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "NMBUR93/94": {
@@ -4900,16 +4927,18 @@
   },
   "NMFBS": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 22,
+    "n": 24,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "NMIC": {
@@ -4920,9 +4949,9 @@
    "sector": "Non Life Insurance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 15,
-    "wins": 0.067,
-    "hit_rate": 0.0044666666666666665,
+    "n": 13,
+    "wins": 0.077,
+    "hit_rate": 0.005923076923076923,
     "current_verdict": "Hold"
    }
   },
@@ -4937,7 +4966,7 @@
     "n": 14,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "NRIC": {
@@ -4951,7 +4980,7 @@
     "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "NRM": {
@@ -4965,7 +4994,7 @@
     "n": 6,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "NRN": {
@@ -4976,9 +5005,9 @@
    "sector": "Investment",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 16,
-    "wins": 0.063,
-    "hit_rate": 0.0039375,
+    "n": 7,
+    "wins": 0,
+    "hit_rate": 0.0,
     "current_verdict": "Strong Exit"
    }
   },
@@ -4988,7 +5017,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "NSY": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5006,16 +5035,18 @@
    "sector": null,
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 38,
-    "wins": 0.026,
-    "hit_rate": 0.0006842105263157894,
+    "n": 45,
+    "wins": 0.178,
+    "hit_rate": 0.003955555555555555,
     "current_verdict": "Hold"
    }
   },
   "NUBL": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Microfinance",
    "dist_stall_evidence": false,
@@ -5023,7 +5054,7 @@
     "n": 22,
     "wins": 0.045,
     "hit_rate": 0.002045454545454545,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "NWCL": {
@@ -5051,7 +5082,7 @@
     "n": 14,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "OHL": {
@@ -5090,7 +5121,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "PBD88": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5116,6 +5147,14 @@
    "sector": null,
    "dist_stall_evidence": false
   },
+  "PBLD86": {
+   "verdict_label": "INSUFFICIENT_DATA",
+   "flags": [],
+   "pump_score": null,
+   "opportunity_score": null,
+   "sector": null,
+   "dist_stall_evidence": null
+  },
   "PBLD87": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
    "flags": [],
@@ -5132,9 +5171,9 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 33,
-    "wins": 0.242,
-    "hit_rate": 0.007333333333333333,
+    "n": 40,
+    "wins": 0.225,
+    "hit_rate": 0.005625,
     "current_verdict": "Hold"
    }
   },
@@ -5152,7 +5191,13 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Manufacturing and Processing",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": false,
+   "screener_replay": {
+    "n": 7,
+    "wins": 0,
+    "hit_rate": 0.0,
+    "current_verdict": "Hold"
+   }
   },
   "PFL": {
    "verdict_label": "NEUTRAL",
@@ -5176,9 +5221,9 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 14,
-    "wins": 0.929,
-    "hit_rate": 0.06635714285714286,
+    "n": 22,
+    "wins": 0.955,
+    "hit_rate": 0.043409090909090904,
     "current_verdict": "Hold"
    }
   },
@@ -5198,10 +5243,8 @@
   },
   "PMLI": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
@@ -5209,7 +5252,7 @@
     "n": 16,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "PMLIP": {
@@ -5245,13 +5288,15 @@
     "n": 10,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "PRIN": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Non Life Insurance",
    "dist_stall_evidence": false,
@@ -5259,7 +5304,7 @@
     "n": 7,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "PROFL": {
@@ -5273,7 +5318,7 @@
     "n": 13,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "PRSF": {
@@ -5292,10 +5337,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 29,
-    "wins": 0.069,
-    "hit_rate": 0.0023793103448275866,
-    "current_verdict": "Hold"
+    "n": 31,
+    "wins": 0.065,
+    "hit_rate": 0.002096774193548387,
+    "current_verdict": "Strong Exit"
    }
   },
   "PSF": {
@@ -5317,21 +5362,21 @@
     "n": 28,
     "wins": 0.5,
     "hit_rate": 0.017857142857142856,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "RADHI": {
    "verdict_label": "NEUTRAL",
    "flags": [],
    "pump_score": 0,
-   "opportunity_score": null,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 34,
-    "wins": 0.265,
-    "hit_rate": 0.007794117647058824,
-    "current_verdict": "Hold"
+    "n": 31,
+    "wins": 0.29,
+    "hit_rate": 0.009354838709677418,
+    "current_verdict": "Strong Exit"
    }
   },
   "RAWA": {
@@ -5345,7 +5390,7 @@
     "n": 5,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "RBBD2088": {
@@ -5358,6 +5403,14 @@
   },
   "RBBD83": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
+   "flags": [],
+   "pump_score": null,
+   "opportunity_score": null,
+   "sector": null,
+   "dist_stall_evidence": false
+  },
+  "RBBD89": {
+   "verdict_label": "INSUFFICIENT_DATA",
    "flags": [],
    "pump_score": null,
    "opportunity_score": null,
@@ -5432,10 +5485,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 53,
-    "wins": 0.208,
-    "hit_rate": 0.0039245283018867925,
-    "current_verdict": "Hold"
+    "n": 59,
+    "wins": 0.186,
+    "hit_rate": 0.003152542372881356,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "RLEL": {
@@ -5463,7 +5516,7 @@
     "n": 32,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "RMF1": {
@@ -5472,7 +5525,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "RMF2": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5490,10 +5543,10 @@
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 18,
+    "n": 23,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "RSDC": {
@@ -5507,7 +5560,7 @@
     "n": 26,
     "wins": 0.038,
     "hit_rate": 0.0014615384615384616,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "RSML": {
@@ -5521,7 +5574,7 @@
     "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "RSY": {
@@ -5542,18 +5595,16 @@
   },
   "RURU": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 9,
+    "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "SABBL": {
@@ -5564,9 +5615,9 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 9,
-    "wins": 0.111,
-    "hit_rate": 0.012333333333333333,
+    "n": 11,
+    "wins": 0.091,
+    "hit_rate": 0.008272727272727272,
     "current_verdict": "Hold"
    }
   },
@@ -5578,10 +5629,10 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 30,
-    "wins": 0.067,
-    "hit_rate": 0.0022333333333333333,
-    "current_verdict": "Exit / Reduce"
+    "n": 33,
+    "wins": 0.061,
+    "hit_rate": 0.0018484848484848484,
+    "current_verdict": "Strong Exit"
    }
   },
   "SAEF2": {
@@ -5603,7 +5654,7 @@
     "n": 22,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "SAGF": {
@@ -5622,9 +5673,9 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 73,
-    "wins": 0.356,
-    "hit_rate": 0.004876712328767123,
+    "n": 75,
+    "wins": 0.493,
+    "hit_rate": 0.006573333333333333,
     "current_verdict": "Buy"
    }
   },
@@ -5672,10 +5723,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 85,
-    "wins": 0.282,
-    "hit_rate": 0.003317647058823529,
-    "current_verdict": "Strong Buy"
+    "n": 92,
+    "wins": 0.315,
+    "hit_rate": 0.0034239130434782607,
+    "current_verdict": "Hold"
    }
   },
   "SANVI": {
@@ -5725,7 +5776,7 @@
     "n": 26,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "SBCF": {
@@ -5760,10 +5811,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 26,
-    "wins": 0,
-    "hit_rate": 0.0,
-    "current_verdict": "Buy"
+    "n": 36,
+    "wins": 0.028,
+    "hit_rate": 0.0007777777777777778,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "SBIBD86": {
@@ -5772,7 +5823,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": null
   },
   "SBID2090": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5788,7 +5839,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": "Commercial Bank",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "SBID89": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -5806,10 +5857,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 98,
-    "wins": 0.327,
-    "hit_rate": 0.003336734693877551,
-    "current_verdict": "Buy"
+    "n": 101,
+    "wins": 0.317,
+    "hit_rate": 0.003138613861386139,
+    "current_verdict": "Strong Buy"
    }
   },
   "SBLD2091": {
@@ -5834,7 +5885,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "SCB": {
    "verdict_label": "NEUTRAL",
@@ -5844,10 +5895,10 @@
    "sector": "Commercial Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 71,
-    "wins": 0.268,
-    "hit_rate": 0.003774647887323944,
-    "current_verdict": "Hold"
+    "n": 82,
+    "wins": 0.232,
+    "hit_rate": 0.002829268292682927,
+    "current_verdict": "Strong Exit"
    }
   },
   "SCBD": {
@@ -5899,15 +5950,16 @@
    "dist_stall_evidence": null
   },
   "SGHC": {
-   "verdict_label": "ELEVATED_RISK",
+   "verdict_label": "DISTRIBUTION_WARNING",
    "flags": [
+    "CLIMAX",
     "WINNER_FADE"
    ],
-   "pump_score": 0.357,
+   "pump_score": 0.5,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.5312644791628589,
+   "warning_hit_probability": 0.2577728481011802,
    "screener_replay": {
     "n": 13,
     "wins": 0,
@@ -5945,10 +5997,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 67,
-    "wins": 0.328,
-    "hit_rate": 0.004895522388059702,
-    "current_verdict": "Hold"
+    "n": 70,
+    "wins": 0.357,
+    "hit_rate": 0.0050999999999999995,
+    "current_verdict": "Strong Exit"
    }
   },
   "SHINE": {
@@ -5959,10 +6011,10 @@
    "sector": "Development Bank",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 42,
-    "wins": 0.119,
-    "hit_rate": 0.002833333333333333,
-    "current_verdict": "Exit / Reduce"
+    "n": 44,
+    "wins": 0.114,
+    "hit_rate": 0.002590909090909091,
+    "current_verdict": "Strong Exit"
    }
   },
   "SHINED": {
@@ -5981,10 +6033,10 @@
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 68,
-    "wins": 0.294,
-    "hit_rate": 0.004323529411764705,
-    "current_verdict": "Hold"
+    "n": 72,
+    "wins": 0.278,
+    "hit_rate": 0.0038611111111111116,
+    "current_verdict": "Exit / Reduce"
    }
   },
   "SHL": {
@@ -5995,9 +6047,9 @@
    "sector": "Hotels and Tourism",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 24,
-    "wins": 0.167,
-    "hit_rate": 0.006958333333333334,
+    "n": 29,
+    "wins": 0.586,
+    "hit_rate": 0.020206896551724137,
     "current_verdict": "Buy"
    }
   },
@@ -6017,18 +6069,16 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 24,
-    "wins": 0,
-    "hit_rate": 0.0,
+    "n": 25,
+    "wins": 0.04,
+    "hit_rate": 0.0016,
     "current_verdict": "Hold"
    }
   },
   "SICL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Non Life Insurance",
    "dist_stall_evidence": false
@@ -6044,7 +6094,7 @@
     "n": 46,
     "wins": 0.109,
     "hit_rate": 0.0023695652173913043,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "SIGS2": {
@@ -6053,7 +6103,7 @@
    "pump_score": null,
    "opportunity_score": null,
    "sector": null,
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "SIGS3": {
    "verdict_label": "EXCLUDED_NON_EQUITY",
@@ -6069,7 +6119,13 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": false,
+   "screener_replay": {
+    "n": 5,
+    "wins": 0,
+    "hit_rate": 0.0,
+    "current_verdict": "Strong Exit"
+   }
   },
   "SINDU": {
    "verdict_label": "NEUTRAL",
@@ -6093,10 +6149,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 6,
+    "n": 7,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Buy"
    }
   },
   "SJCL": {
@@ -6110,21 +6166,23 @@
     "n": 15,
     "wins": 0.267,
     "hit_rate": 0.0178,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "SJLIC": {
    "verdict_label": "NEUTRAL",
-   "flags": [],
-   "pump_score": 0,
+   "flags": [
+    "CLIMAX"
+   ],
+   "pump_score": 0.286,
    "opportunity_score": 0,
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 37,
-    "wins": 0.054,
-    "hit_rate": 0.0014594594594594594,
-    "current_verdict": "Hold"
+    "n": 39,
+    "wins": 0.051,
+    "hit_rate": 0.0013076923076923077,
+    "current_verdict": "Strong Exit"
    }
   },
   "SKBBL": {
@@ -6135,10 +6193,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 13,
+    "n": 14,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "SKHEL": {
@@ -6155,7 +6213,13 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": false,
+   "screener_replay": {
+    "n": 10,
+    "wins": 0,
+    "hit_rate": 0.0,
+    "current_verdict": "Hold"
+   }
   },
   "SLBBL": {
    "verdict_label": "NEUTRAL",
@@ -6165,10 +6229,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 6,
+    "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "SLBSL": {
@@ -6225,10 +6289,8 @@
   },
   "SMH": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false
@@ -6251,19 +6313,11 @@
   },
   "SMPDA": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.286,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
-   "dist_stall_evidence": false,
-   "screener_replay": {
-    "n": 5,
-    "wins": 0,
-    "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
-   }
+   "dist_stall_evidence": false
   },
   "SNLI": {
    "verdict_label": "NEUTRAL",
@@ -6276,16 +6330,14 @@
     "n": 11,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "SNORL": {
-   "verdict_label": "BOUNCE_SETUP",
-   "flags": [
-    "BOUNCE_SETUP"
-   ],
+   "verdict_label": "NEUTRAL",
+   "flags": [],
    "pump_score": 0,
-   "opportunity_score": 1,
+   "opportunity_score": 0,
    "sector": null,
    "dist_stall_evidence": false
   },
@@ -6297,9 +6349,9 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 14,
-    "wins": 0.143,
-    "hit_rate": 0.010214285714285714,
+    "n": 16,
+    "wins": 0.125,
+    "hit_rate": 0.0078125,
     "current_verdict": "Exit / Reduce"
    }
   },
@@ -6311,10 +6363,10 @@
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 33,
-    "wins": 0.182,
-    "hit_rate": 0.005515151515151515,
-    "current_verdict": "Hold"
+    "n": 43,
+    "wins": 0.14,
+    "hit_rate": 0.0032558139534883722,
+    "current_verdict": "Strong Exit"
    }
   },
   "SOPL": {
@@ -6326,17 +6378,15 @@
    "dist_stall_evidence": false
   },
   "SPC": {
-   "verdict_label": "DISTRIBUTION_WARNING",
+   "verdict_label": "ELEVATED_RISK",
    "flags": [
-    "CLIMAX",
-    "WINNER_FADE",
-    "BOUNCE_SETUP"
+    "WINNER_FADE"
    ],
-   "pump_score": 0.5,
-   "opportunity_score": 1,
+   "pump_score": 0.357,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
-   "warning_hit_probability": 0.22531962030871927,
+   "warning_hit_probability": 0.4039596602649625,
    "screener_replay": {
     "n": 18,
     "wins": 0,
@@ -6352,9 +6402,9 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 31,
-    "wins": 0.129,
-    "hit_rate": 0.004161290322580645,
+    "n": 28,
+    "wins": 0.143,
+    "hit_rate": 0.005107142857142857,
     "current_verdict": "Strong Exit"
    }
   },
@@ -6383,7 +6433,7 @@
     "n": 5,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "SPL": {
@@ -6394,7 +6444,7 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 14,
+    "n": 13,
     "wins": 0,
     "hit_rate": 0.0,
     "current_verdict": "Exit / Reduce"
@@ -6416,10 +6466,10 @@
    "sector": "Life Insurance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 34,
+    "n": 36,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "SRLIP": {
@@ -6452,9 +6502,9 @@
    "sector": "Trading",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 61,
-    "wins": 0.18,
-    "hit_rate": 0.0029508196721311475,
+    "n": 66,
+    "wins": 0.242,
+    "hit_rate": 0.0036666666666666666,
     "current_verdict": "Hold"
    }
   },
@@ -6472,7 +6522,13 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
-   "dist_stall_evidence": false
+   "dist_stall_evidence": false,
+   "screener_replay": {
+    "n": 7,
+    "wins": 0,
+    "hit_rate": 0.0,
+    "current_verdict": "Strong Exit"
+   }
   },
   "SWMF": {
    "verdict_label": "NEUTRAL",
@@ -6485,21 +6541,23 @@
     "n": 6,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "SYPNL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 14,
+    "n": 18,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
+    "current_verdict": "Hold"
    }
   },
   "TAMOR": {
@@ -6510,9 +6568,9 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 31,
-    "wins": 0.839,
-    "hit_rate": 0.027064516129032257,
+    "n": 44,
+    "wins": 0.659,
+    "hit_rate": 0.014977272727272728,
     "current_verdict": "Buy"
    }
   },
@@ -6527,7 +6585,7 @@
     "n": 21,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "TPKHL": {
@@ -6549,7 +6607,7 @@
     "n": 10,
     "wins": 0.3,
     "hit_rate": 0.03,
-    "current_verdict": "Buy"
+    "current_verdict": "Hold"
    }
   },
   "TSHL": {
@@ -6560,10 +6618,10 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 23,
-    "wins": 0.043,
-    "hit_rate": 0.0018695652173913043,
-    "current_verdict": "Exit / Reduce"
+    "n": 22,
+    "wins": 0.045,
+    "hit_rate": 0.002045454545454545,
+    "current_verdict": "Strong Exit"
    }
   },
   "TTL": {
@@ -6591,7 +6649,7 @@
     "n": 21,
     "wins": 0.429,
     "hit_rate": 0.020428571428571428,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "UAIL": {
@@ -6605,7 +6663,7 @@
     "n": 10,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "UHEWA": {
@@ -6619,7 +6677,7 @@
     "n": 40,
     "wins": 0.225,
     "hit_rate": 0.005625,
-    "current_verdict": "Buy"
+    "current_verdict": "Hold"
    }
   },
   "ULBSL": {
@@ -6630,10 +6688,10 @@
    "sector": "Microfinance",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 19,
+    "n": 13,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Hold"
    }
   },
   "ULHC": {
@@ -6647,7 +6705,7 @@
     "n": 35,
     "wins": 0.2,
     "hit_rate": 0.005714285714285714,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "UMHL": {
@@ -6675,24 +6733,25 @@
     "n": 8,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "UNHPL": {
-   "verdict_label": "BOUNCE_SETUP",
+   "verdict_label": "DISTRIBUTION_WARNING",
    "flags": [
     "CLIMAX",
-    "BOUNCE_SETUP"
+    "WINNER_FADE"
    ],
-   "pump_score": 0.143,
-   "opportunity_score": 1,
+   "pump_score": 0.5,
+   "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
+   "warning_hit_probability": 0.3404250643067679,
    "screener_replay": {
-    "n": 32,
-    "wins": 0.281,
-    "hit_rate": 0.00878125,
-    "current_verdict": "Exit / Reduce"
+    "n": 29,
+    "wins": 0.31,
+    "hit_rate": 0.010689655172413793,
+    "current_verdict": "Hold"
    }
   },
   "UNL": {
@@ -6703,10 +6762,10 @@
    "sector": "Manufacturing and Processing",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 58,
+    "n": 60,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Hold"
+    "current_verdict": "Exit / Reduce"
    }
   },
   "UNLB": {
@@ -6715,7 +6774,7 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
-   "dist_stall_evidence": null
+   "dist_stall_evidence": false
   },
   "UPCL": {
    "verdict_label": "NEUTRAL",
@@ -6728,7 +6787,7 @@
     "n": 25,
     "wins": 0,
     "hit_rate": 0.0,
-    "current_verdict": "Exit / Reduce"
+    "current_verdict": "Strong Exit"
    }
   },
   "UPPER": {
@@ -6742,7 +6801,7 @@
     "n": 39,
     "wins": 0.026,
     "hit_rate": 0.0006666666666666666,
-    "current_verdict": "Hold"
+    "current_verdict": "Strong Exit"
    }
   },
   "USHEC": {
@@ -6753,18 +6812,16 @@
    "sector": "Hydropower",
    "dist_stall_evidence": false,
    "screener_replay": {
-    "n": 37,
-    "wins": 0.054,
-    "hit_rate": 0.0014594594594594594,
+    "n": 46,
+    "wins": 0.087,
+    "hit_rate": 0.0018913043478260868,
     "current_verdict": "Hold"
    }
   },
   "USHL": {
    "verdict_label": "NEUTRAL",
-   "flags": [
-    "CLIMAX"
-   ],
-   "pump_score": 0.143,
+   "flags": [],
+   "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Hydropower",
    "dist_stall_evidence": false,
@@ -6781,13 +6838,7 @@
    "pump_score": 0,
    "opportunity_score": 0,
    "sector": "Microfinance",
-   "dist_stall_evidence": false,
-   "screener_replay": {
-    "n": 9,
-    "wins": 0,
-    "hit_rate": 0.0,
-    "current_verdict": "Strong Exit"
-   }
+   "dist_stall_evidence": false
   },
   "VLBS": {
    "verdict_label": "NEUTRAL",
@@ -6814,10 +6865,12 @@
    "dist_stall_evidence": false
   },
   "YMHL": {
-   "verdict_label": "NEUTRAL",
-   "flags": [],
+   "verdict_label": "BOUNCE_SETUP",
+   "flags": [
+    "BOUNCE_SETUP"
+   ],
    "pump_score": 0,
-   "opportunity_score": 0,
+   "opportunity_score": 1,
    "sector": null,
    "dist_stall_evidence": false
   }
