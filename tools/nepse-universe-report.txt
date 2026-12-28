@@ -1,64 +1,64 @@
-NEPSE universe build — 2026-12-22T11:59:17.314Z
-duration: 279s
-data asof: 2026-12-22
+NEPSE universe build — 2026-12-28T11:59:02.017Z
+duration: 281s
+data asof: 2026-12-28
 
-universe symbols (currently listed): 433
-  monthly-only historical symbols excluded: 178
-  new listings vs last build: LBLD86, PBLD86
+universe symbols (currently listed): 431
+  monthly-only historical symbols excluded: 180
+  new listings vs last build: LBBLPO
   with scraper OHLC : 394
-  LTP-only fallback : 39 (files in data/ltp: 79)
+  LTP-only fallback : 37 (files in data/ltp: 80)
   no data at all    : 0
 
 by instrument type:
   Debenture: 73
   Equity: 280
   Mutual fund: 61
-  Promoter share: 14
-  null: 5
+  Promoter share: 13
+  null: 4
 
 by verdict:
   Strong Buy: 5
-  Buy: 7
-  Hold: 144
-  Exit / Reduce: 127
-  Strong Exit: 137
+  Buy: 13
+  Hold: 132
+  Exit / Reduce: 126
+  Strong Exit: 142
   Insufficient history: 13
 
 screener fields:
-  symbols with sector (sec) : 340
+  symbols with sector (sec) : 339
   symbols with stop/target (sl/tp): 387
-  symbols with buy-call track record: 214
-  R2-gated daily verdicts (Buy/SB -> Hold): 57
-  symbols with weekly verdict (>=40 weeks): 365
+  symbols with buy-call track record: 212
+  R2-gated daily verdicts (Buy/SB -> Hold): 50
+  symbols with weekly verdict (>=40 weeks): 368
   symbols with monthly verdict (>=36 months): 301
 
 buy-call track record (win = +4xATR before -2xATR within 20 sessions):
-  EVAL (most recent 250 sessions): 214 securities, 6359 decided calls
-    mean hit rate: 11.3% | median: 2.8%
+  EVAL (most recent 250 sessions): 212 securities, 6371 decided calls
+    mean hit rate: 11.3% | median: 3.2%
     42.1%  (57 calls)  Bullish divergence (RSI, hidden)
     40.0%  (10 calls)  Bearish divergence (MACD, hidden)
     23.1%  (13 calls)  Bullish divergence (MACD, hidden)
-    18.3%  (3346 calls)  Double Bottom
-    14.8%  (534 calls)  Head & Shoulders
-    14.3%  (1648 calls)  Double Top
-    13.2%  (38 calls)  Bullish divergence (MACD, regular)
-    10.8%  (610 calls)  Inverse Head & Shoulders
+    18.2%  (3359 calls)  Double Bottom
+    14.7%  (537 calls)  Head & Shoulders
+    14.3%  (1652 calls)  Double Top
+    12.8%  (39 calls)  Bullish divergence (MACD, regular)
+    10.8%  (612 calls)  Inverse Head & Shoulders
     5.6%  (18 calls)  Bearish divergence (RSI, hidden)
     3.1%  (32 calls)  Bullish divergence (RSI, regular)
     0.0%  (26 calls)  Descending Triangle
-  TUNE (250 sessions before eval): 190 securities, 10015 decided calls
-    mean hit rate: 21.9% | median: 19.1%
+  TUNE (250 sessions before eval): 189 securities, 9785 decided calls
+    mean hit rate: 21.4% | median: 18.8%
     35.7%  (14 calls)  Descending Triangle
     35.6%  (45 calls)  Bullish divergence (RSI, hidden)
-    30.2%  (2838 calls)  Double Top
-    27.3%  (6107 calls)  Double Bottom
-    27.1%  (2269 calls)  Inverse Head & Shoulders
-    23.8%  (1262 calls)  Head & Shoulders
+    29.9%  (2837 calls)  Double Top
+    27.2%  (6098 calls)  Double Bottom
+    26.8%  (2267 calls)  Inverse Head & Shoulders
+    23.8%  (1260 calls)  Head & Shoulders
     0.0%  (10 calls)  Bullish divergence (MACD, hidden)
 
-file sizes: universe.json 38.8KB, verdicts.json 215.9KB
+file sizes: universe.json 38.5KB, verdicts.json 215.5KB
 
-LTP-only symbols (39):
+LTP-only symbols (37):
   ADBLB86 (5)
   CSBY (126)
   ELIS (141)
@@ -68,13 +68,13 @@ LTP-only symbols (39):
   KBLD89 (258)
   KSLY (126)
   LBBLD89 (235)
-  LBLD86 (333)
+  LBBLPO (35)
   LSLPO (41)
   MFLD85 (485)
   MND84/85 (196)
   MSIP (126)
   NADDF (129)
-  NBLD85 (568)
+  NBLD85 (570)
   NCCD86 (481)
   NFCF (130)
   NI31 (130)
@@ -87,13 +87,11 @@ LTP-only symbols (39):
   NMFBSP (47)
   NMLBBLP (10)
   PBD84 (206)
-  PBLD86 (330)
   PCBLP (238)
-  PMLIP (53)
   PROFLP (75)
   PSIS (126)
   SBD87 (529)
-  SBD89 (99)
+  SBD89 (100)
   SFF (126)
   SLK (126)
   SRBLD83 (417)
@@ -101,17 +99,17 @@ LTP-only symbols (39):
 
 Insufficient history (13):
   ADBLB86 (5)
-  BENH (39)
+  BENH (41)
   FMDBLP (34)
   JBLBP (28)
-  LSD92 (52)
+  LBBLPO (35)
+  LSD92 (54)
   LSLPO (41)
-  MNMF2 (23)
-  NICEF (17)
+  MNMF2 (25)
+  NICEF (19)
   NMBUR93/94 (49)
   NMFBSP (47)
   NMLBBLP (10)
-  PMLIP (53)
-  RBBD89 (15)
+  RBBD89 (17)
 
 Fetch failures — no OHLC and no monthly data (0):
