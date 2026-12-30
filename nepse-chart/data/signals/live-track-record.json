@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:11:39.458077+05:45",
+  "updated_at": "2026-12-30T19:11:14.362455+05:45",
   "tracking_started": "2026-08-03",
   "method": "Seeded from the engine's verifiable alert history: every distinct BUY alert found in git-committed signal JSONs on origin/main (2026-09-30 commits onward), each traced to its real alert record (system, symbol, signal date, published entry/stop/targets). Exits on real forward OHLC from the owned archive: target 1, stop loss, a trailing stop ratcheted from the stop (never from future-informed levels), or a 20-session time exit. Same-bar precedence is conservative: stop, then trail, then target. P&L net of 0.5% round-trip charges. Ongoing alerts are captured daily by the same logic; nothing here comes from the 2003-2026 backtest replay.",
   "provenance": {
@@ -153,6 +153,24 @@
           "unrealized_pct": -1.4,
           "data_through": "2026-12-29",
           "captured_at": "2026-12-29T18:41:04.194977+05:45"
+        },
+        {
+          "symbol": "BFC",
+          "system": "momentum",
+          "rule": "Donchian-50 breakout + trend filter",
+          "entry_date": "2026-12-29",
+          "entry_price": 545,
+          "qty": 1835,
+          "stop_loss": 495.76,
+          "trail_stop": 495.76,
+          "target_1": 618.86,
+          "target_2": 692.72,
+          "status": "open",
+          "sessions_held": 0,
+          "current_price": 545,
+          "unrealized_pct": 0.0,
+          "data_through": "2026-12-29",
+          "captured_at": "2026-12-30T19:11:13.990406+05:45"
         }
       ],
       "closed": [
@@ -1314,9 +1332,9 @@
       "stats": {
         "tracking_started": "2026-08-03",
         "data_through": "2026-12-29",
-        "open_positions": 8,
+        "open_positions": 9,
         "closed_trades": 41,
-        "total_signals": 49,
+        "total_signals": 50,
         "wins": 16,
         "losses": 25,
         "win_rate_pct": 39.02,
@@ -1339,7 +1357,7 @@
           "exit_date": "2026-10-30",
           "exit_reason": "Time exit (20 sessions)"
         },
-        "last_updated": "2026-12-29T19:11:39.457885+05:45"
+        "last_updated": "2026-12-30T19:11:14.362219+05:45"
       }
     },
     "trend-relay": {
@@ -1900,7 +1918,7 @@
           "exit_date": "2026-11-03",
           "exit_reason": "Stop loss hit"
         },
-        "last_updated": "2026-12-29T19:11:39.458013+05:45"
+        "last_updated": "2026-12-30T19:11:14.362339+05:45"
       }
     },
     "reversal": {
@@ -2030,6 +2048,24 @@
           "unrealized_pct": 0.0,
           "data_through": "2026-12-29",
           "captured_at": "2026-12-29T18:41:04.194977+05:45"
+        },
+        {
+          "symbol": "GBLBS",
+          "system": "reversal",
+          "rule": "RSI(14)<30 + below lower Bollinger Band + bullish rejection",
+          "entry_date": "2026-12-29",
+          "entry_price": 575,
+          "qty": 1739,
+          "stop_loss": 553,
+          "trail_stop": 553,
+          "target_1": 605.27,
+          "target_2": 619,
+          "status": "open",
+          "sessions_held": 0,
+          "current_price": 575,
+          "unrealized_pct": 0.0,
+          "data_through": "2026-12-29",
+          "captured_at": "2026-12-30T19:11:13.990406+05:45"
         }
       ],
       "closed": [
@@ -2651,9 +2687,9 @@
       "stats": {
         "tracking_started": "2026-08-03",
         "data_through": "2026-12-29",
-        "open_positions": 7,
+        "open_positions": 8,
         "closed_trades": 23,
-        "total_signals": 30,
+        "total_signals": 31,
         "wins": 2,
         "losses": 21,
         "win_rate_pct": 8.7,
@@ -2676,7 +2712,7 @@
           "exit_date": "2026-12-28",
           "exit_reason": "Stop loss hit"
         },
-        "last_updated": "2026-12-29T19:11:39.458063+05:45"
+        "last_updated": "2026-12-30T19:11:14.362435+05:45"
       }
     }
   }
