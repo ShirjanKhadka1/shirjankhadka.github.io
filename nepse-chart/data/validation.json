@@ -1,12 +1,12 @@
 {
-  "ran_at_npt": "2027-01-01T12:45:00+05:45",
-  "expected_session": "2026-12-31",
+  "ran_at_npt": "2027-01-02T01:32:00+05:45",
+  "expected_session": "2027-01-01",
   "passed": false,
   "gates": [
     {
       "gate": "manifest-present",
       "pass": true,
-      "detail": "data/manifest.json session=2026-12-31",
+      "detail": "data/manifest.json session=2027-01-01",
       "severity": "fail"
     },
     {
@@ -18,13 +18,13 @@
     {
       "gate": "universe-session-current",
       "pass": false,
-      "detail": "universe=2026-12-28 expected=2026-12-31",
+      "detail": "universe=2026-12-28 expected=2027-01-01",
       "severity": "flag"
     },
     {
       "gate": "security-count-stable",
       "pass": true,
-      "detail": "quotes=355 baseline=348 (last good tag data-2027-01-01-2) drift=2.0% band=±5%",
+      "detail": "quotes=355 baseline=348 (last good tag data-2027-01-02-1) drift=2.0% band=±5%",
       "severity": "fail"
     },
     {
@@ -96,19 +96,19 @@
     {
       "gate": "signals/momentum.json-fresh",
       "pass": true,
-      "detail": "generated=2026-12-31 expected>=2026-12-31",
+      "detail": "generated=2027-01-01 expected>=2027-01-01",
       "severity": "fail"
     },
     {
       "gate": "signals/trend-relay.json-fresh",
       "pass": true,
-      "detail": "generated=2026-12-31 expected>=2026-12-31",
+      "detail": "generated=2027-01-01 expected>=2027-01-01",
       "severity": "fail"
     },
     {
       "gate": "signals/reversal.json-fresh",
       "pass": true,
-      "detail": "generated=2026-12-31 expected>=2026-12-31",
+      "detail": "generated=2027-01-01 expected>=2027-01-01",
       "severity": "fail"
     },
     {
